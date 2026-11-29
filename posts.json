@@ -1,6 +1,45 @@
 {
- "updatedAt": "2026-11-28T23:54:38Z",
+ "updatedAt": "2026-11-29T10:02:05Z",
  "posts": [
+  {
+   "dept": "trans",
+   "kind": "채용",
+   "title": "해외 제휴사 관리(통번역) 모집",
+   "org": "(주)이노블록",
+   "deadline": "2026-12-17",
+   "location": "경기 화성시 만세구",
+   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55597447",
+   "content": "사람인 '통번역' 검색 결과 공고.",
+   "source": "auto",
+   "id": "gh-f8e40022ddbe",
+   "createdAt": "2026-11-29T10:02:05Z"
+  },
+  {
+   "dept": "trans",
+   "kind": "채용",
+   "title": "[인도네시아] 병원통역사&SNS마케터 채용",
+   "org": "(주)이레마케팅",
+   "deadline": "2026-12-17",
+   "location": "서울 강남구",
+   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55599066",
+   "content": "사람인 '의료통역' 검색 결과 공고.",
+   "source": "auto",
+   "id": "gh-0aa983f8c0eb",
+   "createdAt": "2026-11-29T10:02:05Z"
+  },
+  {
+   "dept": "trans",
+   "kind": "채용",
+   "title": "[천안] 몽골 통역사채용(D-2 비자 불가능)",
+   "org": "주식회사이레마케팅화성관리본부",
+   "deadline": "2026-12-21",
+   "location": "충남 천안시 동남구",
+   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55637145",
+   "content": "사람인 '의료통역' 검색 결과 공고.",
+   "source": "auto",
+   "id": "gh-495cd45cdbc8",
+   "createdAt": "2026-11-29T10:02:05Z"
+  },
   {
    "dept": "edu",
    "kind": "채용",
