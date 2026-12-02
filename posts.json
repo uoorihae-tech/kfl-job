@@ -1,6 +1,84 @@
 {
- "updatedAt": "2026-12-01T11:25:42Z",
+ "updatedAt": "2026-12-02T00:50:38Z",
  "posts": [
+  {
+   "dept": "trans",
+   "kind": "채용",
+   "title": "[루시드치과] 영미권 통역 채용",
+   "org": "루시드치과의원",
+   "deadline": "2026-12-31",
+   "location": "서울 강남구",
+   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55718518",
+   "content": "사람인 '의료통역' 검색 결과 공고.",
+   "source": "auto",
+   "id": "gh-40f3db9ac00e",
+   "createdAt": "2026-12-02T00:50:38Z"
+  },
+  {
+   "dept": "all",
+   "kind": "채용",
+   "title": "청암대학교 국제교류원 계약직원 채용 공고",
+   "org": "청암대학교",
+   "deadline": "2026-12-11",
+   "location": "전남광주 순천시",
+   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55724879",
+   "content": "사람인 '국제교류' 검색 결과 공고.",
+   "source": "auto",
+   "id": "gh-7fd2bf013094",
+   "createdAt": "2026-12-02T00:50:38Z"
+  },
+  {
+   "dept": "edu",
+   "kind": "채용",
+   "title": "싱가포르, 한국어 강사 채용 (숙소, 트레이닝 제공)",
+   "org": "",
+   "deadline": "",
+   "location": "",
+   "link": "https://www.jobkorea.co.kr/Recruit/GI_Read/50458951",
+   "content": "잡코리아 '한국어강사' 검색 결과 공고.",
+   "source": "auto",
+   "id": "gh-e2d8992c9363",
+   "createdAt": "2026-12-02T00:50:38Z"
+  },
+  {
+   "dept": "trans",
+   "kind": "채용",
+   "title": "[스튜디오 재미] 애니메이션회사 일본어 통번역 구인",
+   "org": "",
+   "deadline": "",
+   "location": "",
+   "link": "https://www.jobkorea.co.kr/Recruit/GI_Read/50467223",
+   "content": "잡코리아 '통번역' 검색 결과 공고.",
+   "source": "auto",
+   "id": "gh-9889c09f9e42",
+   "createdAt": "2026-12-02T00:50:38Z"
+  },
+  {
+   "dept": "trans",
+   "kind": "채용",
+   "title": "특허 번역 프리랜서 모집(인커밍/아웃고잉)",
+   "org": "",
+   "deadline": "",
+   "location": "",
+   "link": "https://www.jobkorea.co.kr/Recruit/GI_Read/50215357",
+   "content": "잡코리아 '번역' 검색 결과 공고.",
+   "source": "auto",
+   "id": "gh-b24de13d4d45",
+   "createdAt": "2026-12-02T00:50:38Z"
+  },
+  {
+   "dept": "culture",
+   "kind": "채용",
+   "title": "[스타즈호텔 제주] 큐레이터(curator) 경력 채용 공고",
+   "org": "",
+   "deadline": "",
+   "location": "",
+   "link": "https://www.jobkorea.co.kr/Recruit/GI_Read/50462458",
+   "content": "잡코리아 '큐레이터' 검색 결과 공고.",
+   "source": "auto",
+   "id": "gh-c72f3a3e7c1b",
+   "createdAt": "2026-12-02T00:50:38Z"
+  },
   {
    "dept": "culture",
    "kind": "채용",
@@ -3917,19 +3995,6 @@
   {
    "dept": "trans",
    "kind": "채용",
-   "title": "통번역 & 커뮤니케이션 담당-영어 (근무지 성동구)",
-   "org": "(주)메타써치",
-   "deadline": "2026-11-17",
-   "location": "서울 성동구",
-   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55454628",
-   "content": "사람인 '통번역' 검색 결과 공고.",
-   "source": "auto",
-   "id": "gh-e05427690a47",
-   "createdAt": "2026-11-15T09:56:02Z"
-  },
-  {
-   "dept": "trans",
-   "kind": "채용",
    "title": "엠제이그룹 계열사 중국어 통번역/ M&A 프로젝트 지원/경영지원",
    "org": "(주)엠코리아",
    "deadline": "2026-12-10",
@@ -4589,19 +4654,6 @@
    "source": "auto",
    "id": "gh-bf3a158de5b6",
    "createdAt": "2026-11-14T09:55:44Z"
-  },
-  {
-   "dept": "edu",
-   "kind": "채용",
-   "title": "중앙대학교 언어교육원 한국어 강사 모집 공고(다빈치 캠퍼스) _추가모집",
-   "org": "중앙대학교 언어교육원",
-   "deadline": "2026-11-17",
-   "location": "",
-   "link": "https://nuri.iksi.or.kr/front/bbs/korlecturer/layout71/list.do",
-   "content": "누리-세종학당 '한국어 교원 모집' 게시판 공고.",
-   "source": "auto",
-   "id": "gh-3098bf72517a",
-   "createdAt": "2026-11-13T23:49:46Z"
   },
   {
    "dept": "edu",
@@ -6218,19 +6270,6 @@
   {
    "dept": "all",
    "kind": "채용",
-   "title": "한성대학교 국제교류지원팀 임시직 채용 공고",
-   "org": "한성대학교",
-   "deadline": "2026-11-17",
-   "location": "서울 성북구",
-   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55485119",
-   "content": "사람인 '국제교류' 검색 결과 공고.",
-   "source": "auto",
-   "id": "gh-d8f49a5f78b6",
-   "createdAt": "2026-11-13T23:49:46Z"
-  },
-  {
-   "dept": "all",
-   "kind": "채용",
    "title": "경희대학교 국제처 (국제)글로벌교육지원팀 기간제 근로자 채용",
    "org": "경희대학교 국제캠퍼스 국제교류처",
    "deadline": "2026-11-19",
@@ -7672,19 +7711,6 @@
    "createdAt": "2026-11-13T23:49:46Z"
   },
   {
-   "id": "auto-fe879e6070",
-   "dept": "trans",
-   "kind": "채용",
-   "title": "영어·중국어·일본어·광둥어·몽골어 원어민 통·번역가 모집",
-   "org": "라벨라컴퍼니",
-   "deadline": "2026-11-17",
-   "location": "대전 유성구",
-   "link": "https://www.saramin.co.kr/zf_user/search/recruit?searchword=%EB%9D%BC%EB%B2%A8%EB%9D%BC%EC%BB%B4%ED%8D%BC%EB%8B%88%20%ED%86%B5%EB%B2%88%EC%97%AD",
-   "content": "주요 업무: 영어·중국어·일본어·광둥어·몽골어 원어민 통번역\n자격 요건: 경력·학력 무관\n근무 조건: 프리랜서, 대전 유성구 (마감 11/17)",
-   "createdAt": "2026-11-13T09:20:25Z",
-   "source": "auto"
-  },
-  {
    "id": "auto-36d1ecb514",
    "dept": "trans",
    "kind": "채용",
@@ -7829,20 +7855,6 @@
    "content": "주요 업무: 게임 현지화 이탈리아어 번역(영어 기반)\n자격 요건: 경력 2년 이상, 4년제 대졸 이상\n근무 조건: 프리랜서(재택 가능), 서울 마포구",
    "createdAt": "2026-11-13T09:20:25Z",
    "source": "auto"
-  },
-  {
-   "id": "auto-72a40e40a0",
-   "dept": "trans",
-   "kind": "채용",
-   "title": "[통근버스] 삼성물산 본사 영문 통번역 채용",
-   "org": "아이비커리어(주)",
-   "deadline": "2026-11-17",
-   "location": "서울 강동구",
-   "link": "https://www.saramin.co.kr/zf_user/search/recruit?searchword=%EC%95%84%EC%9D%B4%EB%B9%84%EC%BB%A4%EB%A6%AC%EC%96%B4%20%ED%86%B5%EB%B2%88%EC%97%AD",
-   "content": "주요 업무: 삼성물산 본사 영문 통번역\n자격 요건: 경력 무관, 대졸 이상\n근무 조건: 파견직, 서울 강동구, 통근버스 (마감 11/17)",
-   "createdAt": "2026-11-13T09:20:25Z",
-   "source": "auto",
-   "salary": "4,600만원"
   },
   {
    "id": "auto-f6b6173cb0",
@@ -8078,19 +8090,6 @@
    "salary": "월급 260만원 이상"
   },
   {
-   "id": "auto-2ba18e3bcb",
-   "dept": "all",
-   "kind": "채용",
-   "title": "[NAVER] 글로벌 대외협력 담당 (경력)",
-   "org": "네이버(주)",
-   "deadline": "2026-11-17",
-   "location": "경기 성남시",
-   "link": "https://www.saramin.co.kr/zf_user/search/recruit?searchword=%EB%84%A4%EC%9D%B4%EB%B2%84%20%EA%B5%AD%EC%A0%9C",
-   "content": "주요 업무: 글로벌 대외협력(해외시장 개척·시장조사 등)\n자격 요건: 경력직, 학력 무관\n근무 조건: 정규직, 경기 성남시 분당구\n지원 방법: 홈페이지 지원",
-   "createdAt": "2026-11-13T03:22:19Z",
-   "source": "auto"
-  },
-  {
    "id": "auto-8cbbd8d631",
    "dept": "all",
    "kind": "채용",
@@ -8129,20 +8128,6 @@
    "createdAt": "2026-11-13T03:22:14Z",
    "source": "auto",
    "salary": "월 219만원"
-  },
-  {
-   "id": "auto-a470d43326",
-   "dept": "all",
-   "kind": "채용",
-   "title": "국제교류지원팀 임시직 채용",
-   "org": "한성대학교",
-   "deadline": "2026-11-17",
-   "location": "서울 성북구",
-   "link": "https://www.saramin.co.kr/zf_user/search/recruit?searchword=%ED%95%9C%EC%84%B1%EB%8C%80%ED%95%99%EA%B5%90%20%EA%B5%AD%EC%A0%9C",
-   "content": "모집 분야: 국제교류지원팀 임시직\n자격 요건: 경력무관, 대졸 이상\n근무 조건: 계약직, 서울 성북구",
-   "createdAt": "2026-11-13T03:22:12Z",
-   "source": "auto",
-   "salary": "연봉 225만원(공고 표기)"
   },
   {
    "id": "auto-d710514868",
@@ -9981,19 +9966,6 @@
    "createdAt": "2026-11-13T03:07:00Z",
    "source": "auto",
    "salary": "시급 10,320원"
-  },
-  {
-   "id": "edu-cau-davinci-1117",
-   "content": "누리-세종학당 '한국어 교원 모집' 게시판 공고 (모집기간 2026.11.12~11.17).\n세부 자격요건·제출서류는 원문 공고에서 확인하세요.",
-   "createdAt": "2026-11-13T03:05:00Z",
-   "deadline": "2026-11-17",
-   "dept": "edu",
-   "kind": "채용",
-   "link": "https://nuri.iksi.or.kr/front/bbs/korlecturer/layout71/list.do",
-   "location": "경기 안성",
-   "org": "중앙대학교 언어교육원",
-   "source": "auto",
-   "title": "중앙대학교 언어교육원 한국어 강사 모집 (다빈치캠퍼스) 추가모집"
   },
   {
    "id": "edu-yuhan-winter",
