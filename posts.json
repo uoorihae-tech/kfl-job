@@ -1,6 +1,84 @@
 {
- "updatedAt": "2026-12-05T10:06:16Z",
+ "updatedAt": "2026-12-05T23:54:45Z",
  "posts": [
+  {
+   "dept": "trans",
+   "kind": "채용",
+   "title": "[단기계약직] AI번역 중국어, 베트남어 담당자 (충원 시 마감)",
+   "org": "NC",
+   "deadline": "2026-12-31",
+   "location": "경기 성남시 분당구",
+   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55753575",
+   "content": "사람인 '통번역' 검색 결과 공고.",
+   "source": "auto",
+   "id": "gh-a81953a0e86d",
+   "createdAt": "2026-12-05T23:54:45Z"
+  },
+  {
+   "dept": "trans",
+   "kind": "채용",
+   "title": "[글로벌번역] 영어-베트남어 기계·기술 번역사 모집 (재택)",
+   "org": "글로벌씨엔에스",
+   "deadline": "2027-01-04",
+   "location": "서울 서초구",
+   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55765107",
+   "content": "사람인 '통번역' 검색 결과 공고.",
+   "source": "auto",
+   "id": "gh-9fe9e24e4873",
+   "createdAt": "2026-12-05T23:54:45Z"
+  },
+  {
+   "dept": "trans",
+   "kind": "채용",
+   "title": "(병원) 태국 통역사 채용 [D-2 비자 불가능]",
+   "org": "청담맥성형외과피부과",
+   "deadline": "2026-12-21",
+   "location": "충남 천안시 동남구",
+   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55359263",
+   "content": "사람인 '의료통역' 검색 결과 공고.",
+   "source": "auto",
+   "id": "gh-8bd6eb2a7a48",
+   "createdAt": "2026-12-05T23:54:45Z"
+  },
+  {
+   "dept": "trans",
+   "kind": "채용",
+   "title": "[천안]병원 태국 통역사 채용(D-2 비자 불가능)",
+   "org": "주식회사이레마케팅화성관리본부",
+   "deadline": "2026-12-21",
+   "location": "충남 천안시 동남구",
+   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55637142",
+   "content": "사람인 '의료통역' 검색 결과 공고.",
+   "source": "auto",
+   "id": "gh-f986cdcaef37",
+   "createdAt": "2026-12-05T23:54:45Z"
+  },
+  {
+   "dept": "trans",
+   "kind": "인턴",
+   "title": "번역 인턴구함",
+   "org": "",
+   "deadline": "",
+   "location": "",
+   "link": "https://www.jobkorea.co.kr/Recruit/GI_Read/50486804",
+   "content": "잡코리아 '번역' 검색 결과 공고.",
+   "source": "auto",
+   "id": "gh-6e3fceb4b48b",
+   "createdAt": "2026-12-05T23:54:45Z"
+  },
+  {
+   "dept": "trans",
+   "kind": "채용",
+   "title": "[현대모비스/장애인 계약직] 외국임 임원 번역 계약직 채용",
+   "org": "",
+   "deadline": "",
+   "location": "",
+   "link": "https://www.jobkorea.co.kr/Recruit/GI_Read/50488677",
+   "content": "잡코리아 '번역' 검색 결과 공고.",
+   "source": "auto",
+   "id": "gh-12014cac5f00",
+   "createdAt": "2026-12-05T23:54:45Z"
+  },
   {
    "dept": "culture",
    "kind": "채용",
@@ -3449,19 +3527,6 @@
   {
    "dept": "trans",
    "kind": "채용",
-   "title": "통/번역 정규직 채용합니다 - 신입, 경력 수습후연봉협의",
-   "org": "(주)바이크원",
-   "deadline": "2026-11-21",
-   "location": "경북 경주시",
-   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55099793",
-   "content": "사람인 '통번역' 검색 결과 공고.",
-   "source": "auto",
-   "id": "gh-fdca03d21855",
-   "createdAt": "2026-11-18T23:59:07Z"
-  },
-  {
-   "dept": "trans",
-   "kind": "채용",
    "title": "대표님 사무보조 통번역 한국어 잘하는 교표분 환영",
    "org": "(주)지앤큐컴퍼니",
    "deadline": "",
@@ -3886,19 +3951,6 @@
    "content": "사람인 '통번역' 검색 결과 공고.",
    "source": "auto",
    "id": "gh-2d25920ffea4",
-   "createdAt": "2026-11-17T23:58:11Z"
-  },
-  {
-   "dept": "trans",
-   "kind": "채용",
-   "title": "[당진/~월450만/영어/숙소지원]유명 외국계기업 통번역",
-   "org": "템프인(주)",
-   "deadline": "2026-11-21",
-   "location": "충남 당진시",
-   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55364934",
-   "content": "사람인 '통번역' 검색 결과 공고.",
-   "source": "auto",
-   "id": "gh-9df8518d7de8",
    "createdAt": "2026-11-17T23:58:11Z"
   },
   {
@@ -4632,19 +4684,6 @@
   {
    "dept": "trans",
    "kind": "채용",
-   "title": "IR 전문 통번역(계약직) - 초일류 대기업(계열사)",
-   "org": "써치스퀘어",
-   "deadline": "2026-11-21",
-   "location": "서울 중구",
-   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55506978",
-   "content": "사람인 '통번역' 검색 결과 공고.",
-   "source": "auto",
-   "id": "gh-a2ce89d73f91",
-   "createdAt": "2026-11-15T09:56:02Z"
-  },
-  {
-   "dept": "trans",
-   "kind": "채용",
    "title": "㈜ 엠엘텍 일본어 통번역 모집공고",
    "org": "(주)엠엘텍",
    "deadline": "2026-12-02",
@@ -4783,19 +4822,6 @@
    "content": "사람인 '번역가' 검색 결과 공고.",
    "source": "auto",
    "id": "gh-aef4ae564865",
-   "createdAt": "2026-11-15T09:56:02Z"
-  },
-  {
-   "dept": "trans",
-   "kind": "채용",
-   "title": "[프리랜서] 일본어 웹툰 번역사 채용공고",
-   "org": "(주)스텔라앤",
-   "deadline": "2026-11-21",
-   "location": "서울 강남구",
-   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55361417",
-   "content": "사람인 '번역가' 검색 결과 공고.",
-   "source": "auto",
-   "id": "gh-757180cf3c14",
    "createdAt": "2026-11-15T09:56:02Z"
   },
   {
@@ -5659,19 +5685,6 @@
   {
    "dept": "edu",
    "kind": "채용",
-   "title": "[렉시스코리아] 부산 외국인대상 한국어 교육 강사",
-   "org": "(주)렉시스코리아",
-   "deadline": "2026-11-21",
-   "location": "부산 부산진구",
-   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55361363",
-   "content": "사람인 '한국어교원' 검색 결과 공고.",
-   "source": "auto",
-   "id": "gh-a1c56194916a",
-   "createdAt": "2026-11-13T23:49:46Z"
-  },
-  {
-   "dept": "edu",
-   "kind": "채용",
    "title": "[PAGODA/출강] 한국어 강사 상시 모집(수원, 화성, 광교, 동탄)",
    "org": "(주)파고다에스씨에스",
    "deadline": "2026-12-19",
@@ -6036,19 +6049,6 @@
   {
    "dept": "trans",
    "kind": "채용",
-   "title": "[totus/카카오계열사]웹툰 한국어TO스페인어(라틴)프리랜서 번역",
-   "org": "(주)보이스루",
-   "deadline": "2026-11-21",
-   "location": "서울 강남구",
-   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55366299",
-   "content": "사람인 '통번역' 검색 결과 공고.",
-   "source": "auto",
-   "id": "gh-6e89771ede3b",
-   "createdAt": "2026-11-13T23:49:46Z"
-  },
-  {
-   "dept": "trans",
-   "kind": "채용",
    "title": "[신입/경력] 번역 프로젝트 매니저(PM)",
    "org": "(주)라이온코리아",
    "deadline": "2026-12-04",
@@ -6109,19 +6109,6 @@
    "content": "사람인 '번역가' 검색 결과 공고.",
    "source": "auto",
    "id": "gh-b1e213cdb5a5",
-   "createdAt": "2026-11-13T23:49:46Z"
-  },
-  {
-   "dept": "trans",
-   "kind": "채용",
-   "title": "[totus/카카오계열사]한국어to포르투갈어 OTT 번역 프리랜서",
-   "org": "(주)보이스루",
-   "deadline": "2026-11-21",
-   "location": "서울 강남구",
-   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55365525",
-   "content": "사람인 '번역가' 검색 결과 공고.",
-   "source": "auto",
-   "id": "gh-b68fe8cf1161",
    "createdAt": "2026-11-13T23:49:46Z"
   },
   {
@@ -6226,19 +6213,6 @@
    "content": "사람인 '번역가' 검색 결과 공고.",
    "source": "auto",
    "id": "gh-64a4f3a44268",
-   "createdAt": "2026-11-13T23:49:46Z"
-  },
-  {
-   "dept": "trans",
-   "kind": "채용",
-   "title": "(주)월간인물 - 월간인물 기사 번역",
-   "org": "(주)월간인물",
-   "deadline": "2026-11-21",
-   "location": "대전 서구",
-   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55498390",
-   "content": "사람인 '번역가' 검색 결과 공고.",
-   "source": "auto",
-   "id": "gh-3b7a8504c480",
    "createdAt": "2026-11-13T23:49:46Z"
   },
   {
@@ -7115,19 +7089,6 @@
   {
    "dept": "trans",
    "kind": "채용",
-   "title": "[레진코믹스] 영어 웹툰 현지화 및 제작 관리 (PM) (1년 이상)",
-   "org": "(주)레진엔터테인먼트",
-   "deadline": "2026-11-21",
-   "location": "서울 성동구",
-   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55366641",
-   "content": "사람인 '현지화' 검색 결과 공고.",
-   "source": "auto",
-   "id": "gh-fdbaca1e931d",
-   "createdAt": "2026-11-13T23:49:46Z"
-  },
-  {
-   "dept": "trans",
-   "kind": "채용",
    "title": "[다우키움 계열사] 대만어 웹툰 현지화 관리 (PM) (경력 무관)",
    "org": "(주)레진엔터테인먼트",
    "deadline": "2026-12-04",
@@ -7318,19 +7279,6 @@
    "content": "사람인 '현지화' 검색 결과 공고.",
    "source": "auto",
    "id": "gh-0069e1198ae1",
-   "createdAt": "2026-11-13T23:49:46Z"
-  },
-  {
-   "dept": "trans",
-   "kind": "채용",
-   "title": "[툰잉] 프랑스어 에디터",
-   "org": "(주)툰잉",
-   "deadline": "2026-11-21",
-   "location": "서울 종로구",
-   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55365364",
-   "content": "사람인 '현지화' 검색 결과 공고.",
-   "source": "auto",
-   "id": "gh-c27ba62ddd08",
    "createdAt": "2026-11-13T23:49:46Z"
   },
   {
@@ -8313,20 +8261,6 @@
    "salary": "연봉 4,433만원(성과급 별도)"
   },
   {
-   "id": "auto-8387db37cb",
-   "dept": "trans",
-   "kind": "채용",
-   "title": "[당진/영어/숙소지원] 외국계기업 통번역",
-   "org": "템프인(주)",
-   "deadline": "2026-11-21",
-   "location": "충남 당진시",
-   "link": "https://www.saramin.co.kr/zf_user/search/recruit?searchword=%ED%85%9C%ED%94%84%EC%9D%B8%20%ED%86%B5%EB%B2%88%EC%97%AD",
-   "content": "주요 업무: 외국계기업 영어 통번역\n자격 요건: 경력 1년 이상, 고졸 이상\n근무 조건: 기간제·계약직, 충남 당진시, 숙소 지원\n지원 방법: 사람인 입사지원(11월 21일 마감)",
-   "createdAt": "2026-11-13T09:20:25Z",
-   "source": "auto",
-   "salary": "월 450만원"
-  },
-  {
    "id": "auto-314f2979c0",
    "dept": "trans",
    "kind": "채용",
@@ -9286,19 +9220,6 @@
    "source": "auto"
   },
   {
-   "id": "auto-dfdb15dd56",
-   "dept": "trans",
-   "kind": "채용",
-   "title": "[프리랜서] 일본어 웹툰 번역사",
-   "org": "(주)스텔라앤",
-   "deadline": "2026-11-21",
-   "location": "서울 강남구",
-   "link": "https://www.saramin.co.kr/zf_user/search/recruit?searchword=%EC%8A%A4%ED%85%94%EB%9D%BC%EC%95%A4%20%EB%B2%88%EC%97%AD",
-   "content": "주요 업무: 일본어 웹툰 번역\n자격 요건: 경력무관, 학력무관\n근무 조건: 프리랜서, 서울 강남구",
-   "createdAt": "2026-11-13T03:21:12Z",
-   "source": "auto"
-  },
-  {
    "id": "auto-45d7a86a61",
    "dept": "trans",
    "kind": "채용",
@@ -9519,19 +9440,6 @@
    "createdAt": "2026-11-13T03:20:50Z",
    "source": "auto",
    "salary": "4,000만원"
-  },
-  {
-   "id": "auto-1cbee18737",
-   "dept": "trans",
-   "kind": "채용",
-   "title": "풍력사업부문 영어 통번역 담당자 채용",
-   "org": "(주)삼해이앤씨",
-   "deadline": "2026-11-21",
-   "location": "서울 서초구",
-   "link": "https://www.saramin.co.kr/zf_user/search/recruit?searchword=%EC%82%BC%ED%95%B4%EC%9D%B4%EC%95%A4%EC%94%A8%20%EB%B2%88%EC%97%AD",
-   "content": "주요 업무: 풍력사업부문 영어 통번역\n자격 요건: 경력 3년 이상, 대졸 이상\n근무 조건: 정규직, 서울 서초구",
-   "createdAt": "2026-11-13T03:20:49Z",
-   "source": "auto"
   },
   {
    "id": "auto-8e5e36ef89",
@@ -9861,20 +9769,6 @@
    "link": "https://www.jobkorea.co.kr/Recruit/GI_Read/50140040",
    "content": "자격 요건: 신입, 대졸 이상(졸업예정자 가능), 우대: 영어·일본어·중국어 가능자\n근무 조건: 프리랜서, 근무시간 협의, 서울 마포구 동교동\n지원 방법: 잡코리아 즉시지원(잡코리아 이력서 양식)",
    "createdAt": "2026-11-13T03:20:17Z",
-   "source": "auto",
-   "salary": "회사내규에 따름(면접 후 결정)"
-  },
-  {
-   "id": "auto-076f3f861b",
-   "dept": "edu",
-   "kind": "채용",
-   "title": "[평일 오후] 한국어 신입 강사 모집",
-   "org": "윈터한국어교육센터",
-   "deadline": "2026-11-21",
-   "location": "서울 마포구",
-   "link": "https://www.jobkorea.co.kr/Recruit/GI_Read/50022984",
-   "content": "주요 업무: 평일 오후 한국어 신입 강사\n자격 요건: 신입, 대졸 이상·졸업예정자 가능(우대: 영·일·중 가능자, 석사)\n근무 조건: 프리랜서, 13:00~21:00(협의), 서울 마포구 홍대입구역 인근",
-   "createdAt": "2026-11-13T03:20:16Z",
    "source": "auto",
    "salary": "회사내규에 따름(면접 후 결정)"
   },
