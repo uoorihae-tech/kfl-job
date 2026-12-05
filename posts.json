@@ -1,6 +1,71 @@
 {
- "updatedAt": "2026-12-05T00:05:59Z",
+ "updatedAt": "2026-12-05T10:06:16Z",
  "posts": [
+  {
+   "dept": "culture",
+   "kind": "채용",
+   "title": "2026년 국립중앙박물관 전문경력관 나군(전시 디자인) 공무원 경력경쟁채용 공고",
+   "org": "문화체육관광부 소속기관",
+   "deadline": "2026-12-14",
+   "location": "",
+   "link": "https://www.museum.go.kr/MUSEUM/contents/M0701030000.do?catCustomType=post&catId=54&schM=view&arcId=24142",
+   "content": "문화체육관광부 소속기관 채용정보 게시판 공고.",
+   "source": "auto",
+   "id": "gh-c059625d2261",
+   "createdAt": "2026-12-05T10:06:16Z"
+  },
+  {
+   "dept": "edu",
+   "kind": "채용",
+   "title": "한국어 강사 (프리랜서)",
+   "org": "주식회사 케이오알이",
+   "deadline": "2026-12-27",
+   "location": "서울 성북구",
+   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55691707",
+   "content": "사람인 '한국어교원' 검색 결과 공고.",
+   "source": "auto",
+   "id": "gh-e148f09c1e0c",
+   "createdAt": "2026-12-05T10:06:16Z"
+  },
+  {
+   "dept": "trans",
+   "kind": "채용",
+   "title": "중국,대만 - 병원 의료 통역 및 마케터 (부산)",
+   "org": "주식회사 이레마케팅 부산관리본부",
+   "deadline": "2027-01-20",
+   "location": "부산 부산진구",
+   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55637262",
+   "content": "사람인 '의료통역' 검색 결과 공고.",
+   "source": "auto",
+   "id": "gh-359baf488241",
+   "createdAt": "2026-12-05T10:06:16Z"
+  },
+  {
+   "dept": "trans",
+   "kind": "채용",
+   "title": "[경력직]정부사업 번역프리랜서 모집(네덜란드)",
+   "org": "한국아이시스㈜",
+   "deadline": "2026-12-24",
+   "location": "서울 영등포구",
+   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55659135",
+   "content": "사람인 '국제교류' 검색 결과 공고.",
+   "source": "auto",
+   "id": "gh-74654f2e0945",
+   "createdAt": "2026-12-05T10:06:16Z"
+  },
+  {
+   "dept": "trans",
+   "kind": "채용",
+   "title": "[경력직]정부사업 번역프리랜서 모집(핀란드어)",
+   "org": "한국아이시스㈜",
+   "deadline": "2026-12-24",
+   "location": "서울 영등포구",
+   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55659117",
+   "content": "사람인 '국제교류' 검색 결과 공고.",
+   "source": "auto",
+   "id": "gh-090519e83069",
+   "createdAt": "2026-12-05T10:06:16Z"
+  },
   {
    "dept": "trans",
    "kind": "채용",
