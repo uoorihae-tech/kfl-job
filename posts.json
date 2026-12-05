@@ -1,6 +1,110 @@
 {
- "updatedAt": "2026-12-04T10:19:33Z",
+ "updatedAt": "2026-12-05T00:05:59Z",
  "posts": [
+  {
+   "dept": "trans",
+   "kind": "채용",
+   "title": "럭스피아(주)전주지점 중국어 통번역 사원모집",
+   "org": "럭스피아㈜ 전주지점",
+   "deadline": "2027-01-03",
+   "location": "전북 완주군",
+   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55754662",
+   "content": "사람인 '통번역' 검색 결과 공고.",
+   "source": "auto",
+   "id": "gh-c7eb00033c92",
+   "createdAt": "2026-12-05T00:05:59Z"
+  },
+  {
+   "dept": "trans",
+   "kind": "채용",
+   "title": "[투바이트플레이] 게임 로컬라이제이션 일본어 프리랜서 모집",
+   "org": "투바이트(주)",
+   "deadline": "2027-02-02",
+   "location": "경기 안양시 동안구",
+   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55757027",
+   "content": "사람인 '번역가' 검색 결과 공고.",
+   "source": "auto",
+   "id": "gh-68ce713b67e2",
+   "createdAt": "2026-12-05T00:05:59Z"
+  },
+  {
+   "dept": "trans",
+   "kind": "채용",
+   "title": "성형외과&피부과 중국.대만 고객 의료 통역 및 마케터",
+   "org": "갤럭시성형외과",
+   "deadline": "2027-01-03",
+   "location": "부산 부산진구",
+   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55759658",
+   "content": "사람인 '의료통역' 검색 결과 공고.",
+   "source": "auto",
+   "id": "gh-1958b83a21f1",
+   "createdAt": "2026-12-05T00:05:59Z"
+  },
+  {
+   "dept": "all",
+   "kind": "채용",
+   "title": "남서울대학교 단기계약직 직원 모집 공고(유학생관리)",
+   "org": "남서울대학교",
+   "deadline": "2026-12-11",
+   "location": "충남 천안시 서북구",
+   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55754191",
+   "content": "사람인 '국제교류' 검색 결과 공고.",
+   "source": "auto",
+   "id": "gh-d35c54e7d4d7",
+   "createdAt": "2026-12-05T00:05:59Z"
+  },
+  {
+   "dept": "culture",
+   "kind": "채용",
+   "title": "(재)수로문화재단 박물관 시설관리 담당 채용 공고",
+   "org": "(재)수로문화재단",
+   "deadline": "2027-01-02",
+   "location": "경남 양산시",
+   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55743192",
+   "content": "사람인 '학예사' 검색 결과 공고.",
+   "source": "auto",
+   "id": "gh-a788f9c428b0",
+   "createdAt": "2026-12-05T00:05:59Z"
+  },
+  {
+   "dept": "trans",
+   "kind": "채용",
+   "title": "Content Localization Editor (Japanese)",
+   "org": "(주)뤼튼테크놀로지스",
+   "deadline": "2027-01-02",
+   "location": "서울 서초구",
+   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55747413",
+   "content": "사람인 '현지화' 검색 결과 공고.",
+   "source": "auto",
+   "id": "gh-adddb95b6c97",
+   "createdAt": "2026-12-05T00:05:59Z"
+  },
+  {
+   "dept": "trans",
+   "kind": "채용",
+   "title": "중국어 통번역 직원",
+   "org": "",
+   "deadline": "",
+   "location": "",
+   "link": "https://www.jobkorea.co.kr/Recruit/GI_Read/50347680",
+   "content": "잡코리아 '통번역' 검색 결과 공고.",
+   "source": "auto",
+   "id": "gh-cac9788f190e",
+   "createdAt": "2026-12-05T00:05:59Z"
+  },
+  {
+   "dept": "trans",
+   "kind": "채용",
+   "title": "[주3회근무/번역/외신수신/월250이상] 해외기사번역/모니터링/스크립터요약",
+   "org": "",
+   "deadline": "",
+   "location": "",
+   "link": "https://www.jobkorea.co.kr/Recruit/GI_Read/50477940",
+   "content": "잡코리아 '번역' 검색 결과 공고.",
+   "source": "auto",
+   "id": "gh-28c2c368f764",
+   "createdAt": "2026-12-05T00:05:59Z"
+  },
   {
    "dept": "culture",
    "kind": "채용",
@@ -2916,19 +3020,6 @@
   {
    "dept": "trans",
    "kind": "채용",
-   "title": "박동만성형외과 외국어 통번역 가능 선생님 모셔요",
-   "org": "박동만(pdm)성형외과의원",
-   "deadline": "2026-11-20",
-   "location": "서울 서초구",
-   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55090775",
-   "content": "사람인 '통번역' 검색 결과 공고.",
-   "source": "auto",
-   "id": "gh-e05c8453cd8d",
-   "createdAt": "2026-11-20T10:16:10Z"
-  },
-  {
-   "dept": "trans",
-   "kind": "채용",
    "title": "[굿모닝병원] 국제진료센터(영어 통역) 채용 공고",
    "org": "(의)백송의료재단",
    "deadline": "2026-12-16",
@@ -3821,19 +3912,6 @@
    "content": "사람인 '관광통역안내사' 검색 결과 공고.",
    "source": "auto",
    "id": "gh-b4955148ee8a",
-   "createdAt": "2026-11-17T23:58:11Z"
-  },
-  {
-   "dept": "culture",
-   "kind": "채용",
-   "title": "[국립대한민국임시정부기념관] 기간제근로자(학예보조) 채용",
-   "org": "(주)커리어넷",
-   "deadline": "2026-11-20",
-   "location": "서울 서대문구",
-   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55377542",
-   "content": "사람인 '학예사' 검색 결과 공고.",
-   "source": "auto",
-   "id": "gh-553f9cb655fb",
    "createdAt": "2026-11-17T23:58:11Z"
   },
   {
@@ -4786,19 +4864,6 @@
    "createdAt": "2026-11-15T09:56:02Z"
   },
   {
-   "dept": "trans",
-   "kind": "채용",
-   "title": "[오픈병원]남포밴스의원 중국,일본,태국,영어 통역 코디네이터",
-   "org": "밴스의원 남포점",
-   "deadline": "2026-11-20",
-   "location": "부산 중구",
-   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55354790",
-   "content": "사람인 '관광통역안내사' 검색 결과 공고.",
-   "source": "auto",
-   "id": "gh-270f28bdba0d",
-   "createdAt": "2026-11-15T09:56:02Z"
-  },
-  {
    "dept": "all",
    "kind": "채용",
    "title": "영진전문대학교 국제교류처 전담직원(계약직) 채용",
@@ -5161,19 +5226,6 @@
    "source": "auto",
    "id": "gh-bf3a158de5b6",
    "createdAt": "2026-11-14T09:55:44Z"
-  },
-  {
-   "dept": "edu",
-   "kind": "채용",
-   "title": "[유한대학교] 2026학년도 4학기(겨울) 한국어강사 채용 공고",
-   "org": "유한대학교 한국어교육원",
-   "deadline": "2026-11-20",
-   "location": "",
-   "link": "https://nuri.iksi.or.kr/front/bbs/korlecturer/layout71/list.do",
-   "content": "누리-세종학당 '한국어 교원 모집' 게시판 공고.",
-   "source": "auto",
-   "id": "gh-70ed5ea0fa25",
-   "createdAt": "2026-11-13T23:49:46Z"
   },
   {
    "dept": "trans",
@@ -5550,19 +5602,6 @@
    "content": "사람인 '한국어교원' 검색 결과 공고.",
    "source": "auto",
    "id": "gh-a1c56194916a",
-   "createdAt": "2026-11-13T23:49:46Z"
-  },
-  {
-   "dept": "edu",
-   "kind": "채용",
-   "title": "한국어 강사 (프리랜서)",
-   "org": "주식회사 케이오알이",
-   "deadline": "2026-11-20",
-   "location": "서울 성북구",
-   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55355496",
-   "content": "사람인 '한국어교원' 검색 결과 공고.",
-   "source": "auto",
-   "id": "gh-e148f09c1e0c",
    "createdAt": "2026-11-13T23:49:46Z"
   },
   {
@@ -6465,19 +6504,6 @@
   {
    "dept": "trans",
    "kind": "채용",
-   "title": "중국,대만 - 병원 의료 통역 및 마케터 (부산)",
-   "org": "주식회사 이레마케팅 부산관리본부",
-   "deadline": "2026-11-20",
-   "location": "부산 부산진구",
-   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55090256",
-   "content": "사람인 '의료통역' 검색 결과 공고.",
-   "source": "auto",
-   "id": "gh-359baf488241",
-   "createdAt": "2026-11-13T23:49:46Z"
-  },
-  {
-   "dept": "trans",
-   "kind": "채용",
    "title": "일본 - 병원 의료 통역 및 마케터 (부산)",
    "org": "주식회사 이레마케팅 부산관리본부",
    "deadline": "2026-12-09",
@@ -6564,19 +6590,6 @@
    "content": "사람인 '의료통역' 검색 결과 공고.",
    "source": "auto",
    "id": "gh-95ce0dd37e08",
-   "createdAt": "2026-11-13T23:49:46Z"
-  },
-  {
-   "dept": "trans",
-   "kind": "채용",
-   "title": "(병원) 태국 통역사 채용 [D-2 비자 불가능]",
-   "org": "청담맥성형외과피부과",
-   "deadline": "2026-11-20",
-   "location": "충남 천안시 동남구",
-   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55359263",
-   "content": "사람인 '의료통역' 검색 결과 공고.",
-   "source": "auto",
-   "id": "gh-8bd6eb2a7a48",
    "createdAt": "2026-11-13T23:49:46Z"
   },
   {
@@ -6686,19 +6699,6 @@
   {
    "dept": "trans",
    "kind": "채용",
-   "title": "영어 통역",
-   "org": "(주)튜트마",
-   "deadline": "2026-11-20",
-   "location": "서울 용산구",
-   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55094568",
-   "content": "사람인 '관광통역안내사' 검색 결과 공고.",
-   "source": "auto",
-   "id": "gh-4322da96d542",
-   "createdAt": "2026-11-13T23:49:46Z"
-  },
-  {
-   "dept": "trans",
-   "kind": "채용",
    "title": "[최고우대/일본어 통역] 부산서면 롯데호텔 피부과 통역코디",
    "org": "부산서면닥터에버스의원",
    "deadline": "2026-12-12",
@@ -6798,19 +6798,6 @@
    "content": "사람인 '학예사' 검색 결과 공고.",
    "source": "auto",
    "id": "gh-4dd766d92745",
-   "createdAt": "2026-11-13T23:49:46Z"
-  },
-  {
-   "dept": "culture",
-   "kind": "채용",
-   "title": "학예팀 채용(작품 구독·아트테크 서비스/신입~2년 미만 경력)",
-   "org": "(주)오픈갤러리",
-   "deadline": "2026-11-20",
-   "location": "서울 성동구",
-   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55570548",
-   "content": "사람인 '학예사' 검색 결과 공고.",
-   "source": "auto",
-   "id": "gh-731b91446289",
    "createdAt": "2026-11-13T23:49:46Z"
   },
   {
@@ -8958,20 +8945,6 @@
    "salary": "235만원(지급 주기 미표기)"
   },
   {
-   "id": "auto-9a4e3a72ef",
-   "dept": "trans",
-   "kind": "채용",
-   "title": "중국·대만 병원 의료통역 및 마케터 (부산)",
-   "org": "주식회사 이레마케팅",
-   "deadline": "2026-11-20",
-   "location": "부산 부산진구",
-   "link": "https://www.saramin.co.kr/zf_user/search/recruit?searchword=%EC%9D%B4%EB%A0%88%EB%A7%88%EC%BC%80%ED%8C%85%20%ED%86%B5%EC%97%AD",
-   "content": "주요 업무: 중국·대만 환자 병원 의료통역 및 SNS·병원 마케팅\n자격 요건: 경력무관, 학력무관\n근무 조건: 계약직, 부산 부산진구",
-   "createdAt": "2026-11-13T03:21:36Z",
-   "source": "auto",
-   "salary": "월 235만원"
-  },
-  {
    "id": "auto-6b13b9a21c",
    "dept": "trans",
    "kind": "채용",
@@ -9453,33 +9426,6 @@
    "link": "https://www.saramin.co.kr/zf_user/search/recruit?searchword=%EC%9B%90%EC%9D%B5%ED%94%BC%EC%95%A4%EC%9D%B4%20%EB%B2%88%EC%97%AD",
    "content": "주요 업무: 일본어 통번역\n자격 요건: 경력무관, 학력무관\n근무 조건: 계약직 1년, 경기 수원시 권선구",
    "createdAt": "2026-11-13T03:20:54Z",
-   "source": "auto"
-  },
-  {
-   "id": "auto-4a27d5ab76",
-   "dept": "trans",
-   "kind": "채용",
-   "title": "[삼성물산 본사] 영어 통번역사 (ES경영지원팀)",
-   "org": "(주)커리어텍",
-   "deadline": "2026-11-20",
-   "location": "서울 강동구",
-   "link": "https://www.saramin.co.kr/zf_user/search/recruit?searchword=%EC%BB%A4%EB%A6%AC%EC%96%B4%ED%85%8D%20%EB%B2%88%EC%97%AD",
-   "content": "주요 업무: 삼성물산 본사 영어 통번역(국제회의, 동시·순차통역)\n자격 요건: 경력직, 대졸 이상\n근무 조건: 계약직·파견직, 서울 강동구",
-   "createdAt": "2026-11-13T03:20:53Z",
-   "source": "auto",
-   "salary": "3,910만원"
-  },
-  {
-   "id": "auto-c045b9a451",
-   "dept": "trans",
-   "kind": "채용",
-   "title": "[현대계열사] 영어 통번역",
-   "org": "(주)모닝인",
-   "deadline": "2026-11-20",
-   "location": "서울 강남구",
-   "link": "https://www.saramin.co.kr/zf_user/search/recruit?searchword=%EB%AA%A8%EB%8B%9D%EC%9D%B8%20%EB%B2%88%EC%97%AD",
-   "content": "주요 업무: 현대계열사 영어 통번역\n자격 요건: 경력 1년 이상, 석사 이상\n근무 조건: 파견직, 서울 강남구\n지원 마감: 11월 20일(금)",
-   "createdAt": "2026-11-13T03:20:52Z",
    "source": "auto"
   },
   {
@@ -10092,19 +10038,6 @@
    "salary": "연봉 3,000~4,000만원"
   },
   {
-   "id": "edu-seojeong-winter",
-   "dept": "edu",
-   "kind": "채용",
-   "title": "서정대학교 국제교육원 2026학년도 4학기(겨울) 한국어 강사 채용",
-   "org": "서정대학교 국제교육원",
-   "deadline": "2026-11-20",
-   "location": "경기",
-   "link": "https://www.jinhakpro.com/recruit/list?recruitTypeCode=L",
-   "content": "진학프로 강사 채용 목록에 올라온 공고 (이메일 지원, 11월 20일 마감).\n세부 자격요건은 진학프로에서 공고를 검색해 확인하세요.",
-   "createdAt": "2026-11-13T03:12:00Z",
-   "source": "auto"
-  },
-  {
    "id": "culture-kcc-russia",
    "dept": "culture",
    "kind": "채용",
@@ -10221,19 +10154,6 @@
    "createdAt": "2026-11-13T03:07:00Z",
    "source": "auto",
    "salary": "시급 10,320원"
-  },
-  {
-   "id": "edu-yuhan-winter",
-   "content": "모집 기간: 2026.11.09~11.20\n근무 조건: 유한대학교 한국어교육원 겨울학기 한국어강사",
-   "createdAt": "2026-11-13T03:04:50Z",
-   "deadline": "2026-11-20",
-   "dept": "edu",
-   "kind": "채용",
-   "link": "https://nuri.iksi.or.kr/front/bbs/korlecturer/layout71/list.do",
-   "location": "경기 부천",
-   "org": "유한대학교 한국어교육원",
-   "source": "auto",
-   "title": "유한대학교 2026학년도 4학기(겨울) 한국어강사 채용"
   },
   {
    "id": "edu-daumschool",
