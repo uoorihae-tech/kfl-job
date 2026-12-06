@@ -1,6 +1,32 @@
 {
- "updatedAt": "2026-12-05T23:54:45Z",
+ "updatedAt": "2026-12-06T10:03:57Z",
  "posts": [
+  {
+   "dept": "trans",
+   "kind": "채용",
+   "title": "[툰잉] 프랑스어 에디터",
+   "org": "(주)툰잉",
+   "deadline": "2026-12-21",
+   "location": "서울 종로구",
+   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55365364",
+   "content": "사람인 '번역가' 검색 결과 공고.",
+   "source": "auto",
+   "id": "gh-c27ba62ddd08",
+   "createdAt": "2026-12-06T10:03:57Z"
+  },
+  {
+   "dept": "trans",
+   "kind": "채용",
+   "title": "(주)무사이에서 게임 현지화 중국어 리뷰어를 모집합니다",
+   "org": "(주)무사이",
+   "deadline": "2027-01-05",
+   "location": "서울 서초구",
+   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55765799",
+   "content": "사람인 '현지화' 검색 결과 공고.",
+   "source": "auto",
+   "id": "gh-84cbea094351",
+   "createdAt": "2026-12-06T10:03:57Z"
+  },
   {
    "dept": "trans",
    "kind": "채용",
