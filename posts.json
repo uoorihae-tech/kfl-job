@@ -1,6 +1,58 @@
 {
- "updatedAt": "2026-12-06T23:56:49Z",
+ "updatedAt": "2026-12-07T10:32:20Z",
  "posts": [
+  {
+   "dept": "culture",
+   "kind": "채용",
+   "title": "새글 국립한글박물관 기간제 근로자(교육 프로그램) 채용 공고",
+   "org": "문화체육관광부 소속기관",
+   "deadline": "2026-12-14",
+   "location": "",
+   "link": "https://www.hangeul.go.kr/news/newsList.do?curr_menu_cd=0106010600&bbs_id=30&bbs_no=895",
+   "content": "문화체육관광부 소속기관 채용정보 게시판 공고.",
+   "source": "auto",
+   "id": "gh-1a055575fb69",
+   "createdAt": "2026-12-07T10:32:20Z"
+  },
+  {
+   "dept": "trans",
+   "kind": "채용",
+   "title": "한중교류협회 대외업무 통번역 지원팀 인재",
+   "org": "사단법인한중교류협회",
+   "deadline": "2026-12-22",
+   "location": "서울 마포구",
+   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55375998",
+   "content": "사람인 '통번역' 검색 결과 공고.",
+   "source": "auto",
+   "id": "gh-c0c8c7513725",
+   "createdAt": "2026-12-07T10:32:20Z"
+  },
+  {
+   "dept": "trans",
+   "kind": "채용",
+   "title": "아랍어/영어 통역 번역/ 의료코디네이터/리셉션/고객관리",
+   "org": "이문원한의원",
+   "deadline": "2027-01-06",
+   "location": "서울 강남구",
+   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55774295",
+   "content": "사람인 '의료통역' 검색 결과 공고.",
+   "source": "auto",
+   "id": "gh-cf3cfdca339b",
+   "createdAt": "2026-12-07T10:32:20Z"
+  },
+  {
+   "dept": "culture",
+   "kind": "채용",
+   "title": "[사무직] (재)한국문화협회 남한강공원묘원 사원모집",
+   "org": "(재)한국문화협회",
+   "deadline": "2026-12-24",
+   "location": "경기 여주시",
+   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55656666",
+   "content": "사람인 '한국문화' 검색 결과 공고.",
+   "source": "auto",
+   "id": "gh-ce6ecd49abbb",
+   "createdAt": "2026-12-07T10:32:20Z"
+  },
   {
    "dept": "trans",
    "kind": "채용",
