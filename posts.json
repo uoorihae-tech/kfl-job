@@ -1,6 +1,97 @@
 {
- "updatedAt": "2026-12-07T10:32:20Z",
+ "updatedAt": "2026-12-08T00:06:36Z",
  "posts": [
+  {
+   "dept": "trans",
+   "kind": "채용",
+   "title": "언어별 프리랜서 번역사 모집 (스페인어 급구, 재택)",
+   "org": "(주)에이스그룹인터네셔널",
+   "deadline": "",
+   "location": "서울 강남구",
+   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55776561",
+   "content": "사람인 '번역가' 검색 결과 공고.",
+   "source": "auto",
+   "id": "gh-ae7ff968f7ca",
+   "createdAt": "2026-12-08T00:06:36Z"
+  },
+  {
+   "dept": "trans",
+   "kind": "채용",
+   "title": "[급구] 스페인어 프리랜서 번역사 모집 (한국어/스페인어, 재택)",
+   "org": "(주)에이스그룹인터네셔널",
+   "deadline": "",
+   "location": "서울 강남구",
+   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55776555",
+   "content": "사람인 '번역가' 검색 결과 공고.",
+   "source": "auto",
+   "id": "gh-2c2782e2f73b",
+   "createdAt": "2026-12-08T00:06:36Z"
+  },
+  {
+   "dept": "trans",
+   "kind": "채용",
+   "title": "[진저] 외국인환자 영어 의료통역사 풀타임/파트타임 (English)",
+   "org": "진저",
+   "deadline": "2027-01-05",
+   "location": "서울 강남구",
+   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55766270",
+   "content": "사람인 '의료통역' 검색 결과 공고.",
+   "source": "auto",
+   "id": "gh-da70b7314d64",
+   "createdAt": "2026-12-08T00:06:36Z"
+  },
+  {
+   "dept": "trans",
+   "kind": "채용",
+   "title": "프리랜서 러시아어 의료통역사 모집",
+   "org": "아이엔네트웍스",
+   "deadline": "2027-01-06",
+   "location": "서울 종로구",
+   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55779818",
+   "content": "사람인 '의료통역' 검색 결과 공고.",
+   "source": "auto",
+   "id": "gh-69d17e4ca17d",
+   "createdAt": "2026-12-08T00:06:36Z"
+  },
+  {
+   "dept": "culture",
+   "kind": "채용",
+   "title": "[국립새만금간척박물관] 2026년 제2차 직원 채용 공고(휴직대체)",
+   "org": "(주)커리어넷",
+   "deadline": "2026-12-15",
+   "location": "전북 부안군",
+   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55608814",
+   "content": "사람인 '학예사' 검색 결과 공고.",
+   "source": "auto",
+   "id": "gh-0979e4605bc9",
+   "createdAt": "2026-12-08T00:06:36Z"
+  },
+  {
+   "dept": "trans",
+   "kind": "채용",
+   "title": "[신입/경력] 스페인어 통번역 및 중고차수출사무보조",
+   "org": "",
+   "deadline": "",
+   "location": "",
+   "link": "https://www.jobkorea.co.kr/Recruit/GI_Read/50494293",
+   "content": "잡코리아 '통번역' 검색 결과 공고.",
+   "source": "auto",
+   "id": "gh-0d0d17c2f903",
+   "createdAt": "2026-12-08T00:06:36Z"
+  },
+  {
+   "dept": "trans",
+   "kind": "채용",
+   "title": "SEALIFE Busan Curatorial Coordinator 채용 (코디네이터, 통역)",
+   "org": "",
+   "deadline": "",
+   "location": "",
+   "link": "https://www.jobkorea.co.kr/Recruit/GI_Read/50496641",
+   "content": "잡코리아 '큐레이터' 검색 결과 공고.",
+   "source": "auto",
+   "id": "gh-341958700e18",
+   "createdAt": "2026-12-08T00:06:36Z"
+  },
   {
    "dept": "culture",
    "kind": "채용",
@@ -3137,19 +3228,6 @@
   {
    "dept": "trans",
    "kind": "채용",
-   "title": "[강남/재택근무] 유명 뷰티기업 홍콩 번역/녹음담당자 채용",
-   "org": "(주)밸류에이치알",
-   "deadline": "2026-11-23",
-   "location": "서울 강남구",
-   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55479841",
-   "content": "사람인 '현지화' 검색 결과 공고.",
-   "source": "auto",
-   "id": "gh-5c7593fce80b",
-   "createdAt": "2026-11-22T23:53:21Z"
-  },
-  {
-   "dept": "trans",
-   "kind": "채용",
    "title": "[11.26마감/공기업/2명] 한전계열사 대전본사 영어통번역사 채용",
    "org": "",
    "deadline": "",
@@ -3564,19 +3642,6 @@
    "createdAt": "2026-11-19T10:17:42Z"
   },
   {
-   "dept": "culture",
-   "kind": "채용",
-   "title": "국립한글박물관 한시임기제 공무원 면접시험 공고",
-   "org": "문화체육관광부 소속기관",
-   "deadline": "2026-11-23",
-   "location": "",
-   "link": "https://www.hangeul.go.kr/news/newsList.do?curr_menu_cd=0106010600&bbs_id=30&bbs_no=892",
-   "content": "문화체육관광부 소속기관 채용정보 게시판 공고.",
-   "source": "auto",
-   "id": "gh-f9f832ce7918",
-   "createdAt": "2026-11-19T10:17:42Z"
-  },
-  {
    "dept": "edu",
    "kind": "채용",
    "title": "한국어 교사 모집 ICBM 한국어 교육 사업단",
@@ -3863,32 +3928,6 @@
    "createdAt": "2026-11-18T23:59:07Z"
   },
   {
-   "dept": "culture",
-   "kind": "채용",
-   "title": "그룹사 문화재단(신규박물관) 공예전시기획자 모십니다",
-   "org": "퍼스트브레인INT",
-   "deadline": "2026-11-23",
-   "location": "서울 강남구",
-   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55532581",
-   "content": "사람인 '학예사' 검색 결과 공고.",
-   "source": "auto",
-   "id": "gh-48a1b72ad521",
-   "createdAt": "2026-11-18T23:59:07Z"
-  },
-  {
-   "dept": "culture",
-   "kind": "채용",
-   "title": "그룹사 문화재단(신규박물관) 현대미술 전시기획 모십니다",
-   "org": "퍼스트브레인INT",
-   "deadline": "2026-11-23",
-   "location": "서울 강남구",
-   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55532605",
-   "content": "사람인 '학예사' 검색 결과 공고.",
-   "source": "auto",
-   "id": "gh-66515138c194",
-   "createdAt": "2026-11-18T23:59:07Z"
-  },
-  {
    "dept": "trans",
    "kind": "채용",
    "title": "로컬라이제이션 프로젝트 매니저 (신입/경력직)",
@@ -4003,19 +4042,6 @@
    "content": "이화여대 통역번역연구소 채용게시판 공고.",
    "source": "auto",
    "id": "gh-7fe7613e6f71",
-   "createdAt": "2026-11-18T10:16:22Z"
-  },
-  {
-   "dept": "culture",
-   "kind": "채용",
-   "title": "새글 국립한글박물관 한시임기제 공무원 면접시험 공고",
-   "org": "문화체육관광부 소속기관",
-   "deadline": "2026-11-23",
-   "location": "",
-   "link": "https://www.hangeul.go.kr/news/newsList.do?curr_menu_cd=0106010600&bbs_id=30&bbs_no=892",
-   "content": "문화체육관광부 소속기관 채용정보 게시판 공고.",
-   "source": "auto",
-   "id": "gh-ecec79a3448a",
    "createdAt": "2026-11-18T10:16:22Z"
   },
   {
@@ -4788,19 +4814,6 @@
   {
    "dept": "trans",
    "kind": "채용",
-   "title": "[현대자동차] R&D 임원 통번역사(남양) 계약직 채용",
-   "org": "현대자동차(주) 남양연구소",
-   "deadline": "2026-11-23",
-   "location": "경기 화성시 만세구",
-   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55554192",
-   "content": "사람인 '통번역' 검색 결과 공고.",
-   "source": "auto",
-   "id": "gh-1e1c7a4a177f",
-   "createdAt": "2026-11-15T09:56:02Z"
-  },
-  {
-   "dept": "trans",
-   "kind": "채용",
    "title": "[삼성디스플레이(주)/아산] 일본어 통번역 사원 모집",
    "org": "스탭스(주)",
    "deadline": "2026-11-30",
@@ -5529,19 +5542,6 @@
   {
    "dept": "trans",
    "kind": "채용",
-   "title": "[영어]현대자동차(남양) R&D임원 통번역사 채용공고(11월 23일 마감)",
-   "org": "현대자동차",
-   "deadline": "2026-11-23",
-   "location": "",
-   "link": "https://erits.ewha.ac.kr/erits/notice/employment.do?mode=view&articleNo=802962&article.offset=0&articleLimit=10",
-   "content": "이화여대 통역번역연구소 채용게시판 공고.",
-   "source": "auto",
-   "id": "gh-8aff548cf879",
-   "createdAt": "2026-11-13T23:49:46Z"
-  },
-  {
-   "dept": "trans",
-   "kind": "채용",
    "title": "[중국어] 36Kr KOREA 사업PM 채용공고",
    "org": "36Kr",
    "deadline": "",
@@ -5680,19 +5680,6 @@
    "content": "이화여대 통역번역연구소 채용게시판 공고.",
    "source": "auto",
    "id": "gh-92d9d5272cdf",
-   "createdAt": "2026-11-13T23:49:46Z"
-  },
-  {
-   "dept": "culture",
-   "kind": "채용",
-   "title": "주아랍에미리트한국문화원 일반직 행정직원 채용 공고",
-   "org": "주아랍에미리트한국문화원",
-   "deadline": "2026-11-23",
-   "location": "해외",
-   "link": "https://www.korean-culture.org/recruitmentNoti/view.do?seq=1056003&page=1&pageSize=10&photoPageSize=6&totalCount=0&searchType=null&searchText=&searchCondition=1",
-   "content": "문화체육관광부 재외한국문화원 채용 게시판 공고 (마감일은 현지 기준).",
-   "source": "auto",
-   "id": "gh-cc06749c393d",
    "createdAt": "2026-11-13T23:49:46Z"
   },
   {
@@ -7279,19 +7266,6 @@
    "content": "사람인 '현지화' 검색 결과 공고.",
    "source": "auto",
    "id": "gh-3b0382289643",
-   "createdAt": "2026-11-13T23:49:46Z"
-  },
-  {
-   "dept": "trans",
-   "kind": "인턴",
-   "title": "[체험형 인턴] 현지화 인턴 채용",
-   "org": "(주)카카오게임즈",
-   "deadline": "2026-11-23",
-   "location": "경기 성남시 분당구",
-   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55489709",
-   "content": "사람인 '현지화' 검색 결과 공고.",
-   "source": "auto",
-   "id": "gh-d1cf3f8ca380",
    "createdAt": "2026-11-13T23:49:46Z"
   },
   {
@@ -9945,19 +9919,6 @@
    "salary": "연봉 3,000~4,000만원"
   },
   {
-   "id": "culture-kcc-uae",
-   "dept": "culture",
-   "kind": "채용",
-   "title": "주아랍에미리트한국문화원 일반직 행정직원 채용",
-   "org": "주아랍에미리트한국문화원 (문화체육관광부)",
-   "deadline": "2026-11-23",
-   "location": "해외 (UAE)",
-   "link": "https://www.korean-culture.org/recruitmentNoti.do",
-   "content": "주요 업무: 주UAE한국문화원 일반직 행정직원\n지원 방법: 이력서·개인정보 동의서(HWP 양식) 제출, 상세는 첨부 공고문 참고\n마감: 현지 기준 2026.11.23",
-   "createdAt": "2026-11-13T03:11:00Z",
-   "source": "auto"
-  },
-  {
    "id": "trans-lululemon-l10n",
    "dept": "trans",
    "kind": "채용",
@@ -10075,19 +10036,6 @@
    "org": "한국사회적기업진흥원",
    "source": "auto",
    "title": "[영어] 한국사회적기업진흥원 영문에디터 채용"
-  },
-  {
-   "id": "trans-hyundai-en",
-   "content": "이화여대 통역번역연구소 채용게시판 공고 (11월 23일 마감).",
-   "createdAt": "2026-11-13T03:04:00Z",
-   "deadline": "2026-11-23",
-   "dept": "trans",
-   "kind": "채용",
-   "link": "https://erits.ewha.ac.kr/erits/notice/employment.do",
-   "location": "경기 화성(남양)",
-   "org": "현대자동차",
-   "source": "auto",
-   "title": "[영어] 현대자동차(남양) R&D 임원 통번역사 채용"
   },
   {
    "id": "trans-coupang",
