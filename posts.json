@@ -1,6 +1,110 @@
 {
- "updatedAt": "2026-12-09T00:14:09Z",
+ "updatedAt": "2026-12-09T10:57:43Z",
  "posts": [
+  {
+   "dept": "trans",
+   "kind": "채용",
+   "title": "[KREAM] 일본어 통번역사 (계약직) 모집",
+   "org": "크림(주)",
+   "deadline": "2026-12-21",
+   "location": "경기 성남시 분당구",
+   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55796071",
+   "content": "사람인 '통번역' 검색 결과 공고.",
+   "source": "auto",
+   "id": "gh-6289098b59db",
+   "createdAt": "2026-12-09T10:57:43Z"
+  },
+  {
+   "dept": "trans",
+   "kind": "채용",
+   "title": "[경력무관] 게임 번역 전문 회사에서 프로젝트 매니저(PM) 모집",
+   "org": "(주)밥게이트",
+   "deadline": "2027-02-07",
+   "location": "서울 금천구",
+   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55796959",
+   "content": "사람인 '번역가' 검색 결과 공고.",
+   "source": "auto",
+   "id": "gh-632628893121",
+   "createdAt": "2026-12-09T10:57:43Z"
+  },
+  {
+   "dept": "trans",
+   "kind": "채용",
+   "title": "게임 로컬라이제이션 번역 프리랜서 모집 (FR/DE/PT)",
+   "org": "투바이트플레이(주)",
+   "deadline": "2027-02-07",
+   "location": "경기 안양시 동안구",
+   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55798776",
+   "content": "사람인 '번역가' 검색 결과 공고.",
+   "source": "auto",
+   "id": "gh-9b91b618cac1",
+   "createdAt": "2026-12-09T10:57:43Z"
+  },
+  {
+   "dept": "trans",
+   "kind": "채용",
+   "title": "게임 로컬라이제이션 일본어 번역 프리랜서 모집",
+   "org": "투바이트플레이(주)",
+   "deadline": "2027-02-07",
+   "location": "경기 안양시 동안구",
+   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55798890",
+   "content": "사람인 '번역가' 검색 결과 공고.",
+   "source": "auto",
+   "id": "gh-9ad4ee895e3a",
+   "createdAt": "2026-12-09T10:57:43Z"
+  },
+  {
+   "dept": "trans",
+   "kind": "채용",
+   "title": "[마케이션] 일본 마케팅 및 의료 통역 담당자 채용 (신입/경력)",
+   "org": "(주)마케이션",
+   "deadline": "2027-02-07",
+   "location": "서울 강남구",
+   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55798771",
+   "content": "사람인 '의료통역' 검색 결과 공고.",
+   "source": "auto",
+   "id": "gh-716e1f9ac8bc",
+   "createdAt": "2026-12-09T10:57:43Z"
+  },
+  {
+   "dept": "all",
+   "kind": "채용",
+   "title": "한국방송통신대학교 국제협력단 전문계약직 채용 공고",
+   "org": "한국방송통신대학교",
+   "deadline": "2026-12-21",
+   "location": "서울 종로구",
+   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55793863",
+   "content": "사람인 '국제교류' 검색 결과 공고.",
+   "source": "auto",
+   "id": "gh-698581c11c0f",
+   "createdAt": "2026-12-09T10:57:43Z"
+  },
+  {
+   "dept": "culture",
+   "kind": "채용",
+   "title": "[플랫폼엘 아트센터] 학예팀 큐레이터 공고 /학예사(3급)자격증",
+   "org": "재단법인태진문화재단",
+   "deadline": "",
+   "location": "서울 강남구",
+   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55798042",
+   "content": "사람인 '학예사' 검색 결과 공고.",
+   "source": "auto",
+   "id": "gh-176c88c2b56c",
+   "createdAt": "2026-12-09T10:57:43Z"
+  },
+  {
+   "dept": "trans",
+   "kind": "채용",
+   "title": "[엠스토리허브] 웹툰 현지화 영어 식자편집/검수자(내근직) 모집",
+   "org": "㈜엠스토리허브",
+   "deadline": "2027-02-07",
+   "location": "서울 금천구",
+   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55793242",
+   "content": "사람인 '현지화' 검색 결과 공고.",
+   "source": "auto",
+   "id": "gh-49430374a004",
+   "createdAt": "2026-12-09T10:57:43Z"
+  },
   {
    "dept": "trans",
    "kind": "채용",
@@ -10362,19 +10466,6 @@
    "org": "한국학중앙연구원",
    "source": "auto",
    "title": "한국학중앙연구원 2026년도 문화콘텐츠편찬실 청년인턴 채용"
-  },
-  {
-   "id": "all-alio",
-   "content": "세종학당재단, 한국국제교류재단, 한국문학번역원 등 학과 관련 공공기관 채용이 모두 올라오는 통합 채용 사이트입니다.",
-   "createdAt": "2026-11-13T03:02:50Z",
-   "deadline": "",
-   "dept": "all",
-   "kind": "기타",
-   "link": "https://job.alio.go.kr",
-   "location": "",
-   "org": "공공기관 경영정보 공개시스템",
-   "source": "auto",
-   "title": "[안내] 공공기관 채용은 잡알리오에서 한 번에 확인"
   }
  ]
 }
