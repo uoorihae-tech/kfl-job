@@ -1,6 +1,58 @@
 {
- "updatedAt": "2026-12-12T00:12:42Z",
+ "updatedAt": "2026-12-12T10:31:14Z",
  "posts": [
+  {
+   "dept": "trans",
+   "kind": "채용",
+   "title": "한국어-다국어 번역 프리랜서(경력) 모집",
+   "org": "(주)글로벌웨이",
+   "deadline": "2027-01-29",
+   "location": "서울 강남구",
+   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55701233",
+   "content": "사람인 '통번역' 검색 결과 공고.",
+   "source": "auto",
+   "id": "gh-92d6ee2a3cb1",
+   "createdAt": "2026-12-12T10:31:14Z"
+  },
+  {
+   "dept": "trans",
+   "kind": "채용",
+   "title": "게임 로컬라이제이션 인도네시아어 번역 프리랜서 모집",
+   "org": "투바이트플레이(주)",
+   "deadline": "2027-02-07",
+   "location": "경기 안양시 동안구",
+   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55798863",
+   "content": "사람인 '통번역' 검색 결과 공고.",
+   "source": "auto",
+   "id": "gh-31b60f260e60",
+   "createdAt": "2026-12-12T10:31:14Z"
+  },
+  {
+   "dept": "trans",
+   "kind": "채용",
+   "title": "영한 임상시험 번역 재택 프리랜서 모집 - Protocol, ICF 등",
+   "org": "(유)탐윈",
+   "deadline": "2027-01-07",
+   "location": "서울 금천구",
+   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55784812",
+   "content": "사람인 '번역가' 검색 결과 공고.",
+   "source": "auto",
+   "id": "gh-0815efe1747c",
+   "createdAt": "2026-12-12T10:31:14Z"
+  },
+  {
+   "dept": "culture",
+   "kind": "채용",
+   "title": "뮤지엄호두 미술관 학예책임자 구인공고",
+   "org": "뮤지엄호두 주식회사",
+   "deadline": "",
+   "location": "충남 천안시 동남구",
+   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55488198",
+   "content": "사람인 '학예사' 검색 결과 공고.",
+   "source": "auto",
+   "id": "gh-027728947bdd",
+   "createdAt": "2026-12-12T10:31:14Z"
+  },
   {
    "dept": "trans",
    "kind": "채용",
