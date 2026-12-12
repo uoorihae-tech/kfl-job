@@ -1,6 +1,58 @@
 {
- "updatedAt": "2026-12-11T10:52:03Z",
+ "updatedAt": "2026-12-12T00:12:42Z",
  "posts": [
+  {
+   "dept": "trans",
+   "kind": "채용",
+   "title": "현대모비스 영업부문 통번역 계약직 채용(서울역삼)",
+   "org": "현대모비스(주)",
+   "deadline": "2026-12-13",
+   "location": "서울 강남구",
+   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55729948",
+   "content": "사람인 '통번역' 검색 결과 공고.",
+   "source": "auto",
+   "id": "gh-336205117c83",
+   "createdAt": "2026-12-12T00:12:42Z"
+  },
+  {
+   "dept": "trans",
+   "kind": "채용",
+   "title": "[코센] 경북 울진 신한울 3,4 현장 영어 통번역사 모집",
+   "org": "(주)코센",
+   "deadline": "2027-02-09",
+   "location": "경북 울진군",
+   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55813913",
+   "content": "사람인 '번역가' 검색 결과 공고.",
+   "source": "auto",
+   "id": "gh-238018c1e66d",
+   "createdAt": "2026-12-12T00:12:42Z"
+  },
+  {
+   "dept": "trans",
+   "kind": "채용",
+   "title": "영어-한국어 프리랜서 번역가 모집 (게임 분야)",
+   "org": "잡원티드[JOBWANTED]",
+   "deadline": "2026-12-16",
+   "location": "서울 서초구",
+   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55721109",
+   "content": "사람인 '번역가' 검색 결과 공고.",
+   "source": "auto",
+   "id": "gh-5ea33532c96e",
+   "createdAt": "2026-12-12T00:12:42Z"
+  },
+  {
+   "dept": "trans",
+   "kind": "채용",
+   "title": "[패션 제조유통기업]Adaptation(현지화)Designer 과장급",
+   "org": "(주)휴먼트리월드와이드",
+   "deadline": "2026-12-19",
+   "location": "서울 영등포구",
+   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55751370",
+   "content": "사람인 '현지화' 검색 결과 공고.",
+   "source": "auto",
+   "id": "gh-3a5689efede3",
+   "createdAt": "2026-12-12T00:12:42Z"
+  },
   {
    "dept": "edu",
    "kind": "채용",
@@ -4149,19 +4201,6 @@
    "createdAt": "2026-11-22T23:53:21Z"
   },
   {
-   "dept": "trans",
-   "kind": "채용",
-   "title": "[강남] 피부과/성형외과 중국어 통역 채용모집",
-   "org": "주식회사 미앤미",
-   "deadline": "2026-11-27",
-   "location": "서울 광진구",
-   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55136624",
-   "content": "사람인 '의료통역' 검색 결과 공고.",
-   "source": "auto",
-   "id": "gh-5760b8743ae0",
-   "createdAt": "2026-11-22T23:53:21Z"
-  },
-  {
    "dept": "culture",
    "kind": "채용",
    "title": "2027년도 (재)부산남구문화재단 위탁시설 직원(기간제) 채용",
@@ -4328,19 +4367,6 @@
    "content": "사람인 '의료통역' 검색 결과 공고.",
    "source": "auto",
    "id": "gh-79fb662d01a2",
-   "createdAt": "2026-11-20T23:58:07Z"
-  },
-  {
-   "dept": "trans",
-   "kind": "채용",
-   "title": "문화체육관광부 저작권정책과 기간제근로자(통번역원(영어)/국제협력) 채용 공고",
-   "org": "문화체육관광부",
-   "deadline": "2026-11-27",
-   "location": "세종특별자치시",
-   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55624073",
-   "content": "사람인 '국제교류' 검색 결과 공고.",
-   "source": "auto",
-   "id": "gh-f68d112adbca",
    "createdAt": "2026-11-20T23:58:07Z"
   },
   {
@@ -4528,19 +4554,6 @@
   {
    "dept": "trans",
    "kind": "채용",
-   "title": "영상번역 내근 감수자 (영한)",
-   "org": "(주)바른번역미디어",
-   "deadline": "2026-11-27",
-   "location": "서울 마포구",
-   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55618506",
-   "content": "사람인 '번역가' 검색 결과 공고.",
-   "source": "auto",
-   "id": "gh-a6379b79fb7f",
-   "createdAt": "2026-11-19T23:54:52Z"
-  },
-  {
-   "dept": "trans",
-   "kind": "채용",
    "title": "통역 코디네이터 채용(영미,몽골, 태국,인도네시아,러시아)",
    "org": "신상성형외과의원",
    "deadline": "2026-12-10",
@@ -4643,19 +4656,6 @@
    "createdAt": "2026-11-19T10:17:42Z"
   },
   {
-   "dept": "trans",
-   "kind": "채용",
-   "title": "[불한 번역] 법률 분야 전문 프리랜서 번역사 구인",
-   "org": "(주)렉스코드",
-   "deadline": "2026-11-27",
-   "location": "서울 서초구",
-   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55186605",
-   "content": "사람인 '번역가' 검색 결과 공고.",
-   "source": "auto",
-   "id": "gh-ae9e4eea90ca",
-   "createdAt": "2026-11-19T10:17:42Z"
-  },
-  {
    "dept": "culture",
    "kind": "채용",
    "title": "뮤지엄호두 학예사 채용공고",
@@ -4710,19 +4710,6 @@
   {
    "dept": "trans",
    "kind": "채용",
-   "title": "2026년도 제4차 해외원전건설처 기간제근로자(통·번역사) 모집",
-   "org": "한국수력원자력(주)",
-   "deadline": "2026-11-27",
-   "location": "경북 경주시",
-   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55523306",
-   "content": "사람인 '통번역' 검색 결과 공고.",
-   "source": "auto",
-   "id": "gh-81e27c0733a8",
-   "createdAt": "2026-11-18T23:59:07Z"
-  },
-  {
-   "dept": "trans",
-   "kind": "채용",
    "title": "[현대그룹] 영어 통번역 채용 (강남/최대 5천 중반)",
    "org": "(주)헬로서치",
    "deadline": "",
@@ -4770,19 +4757,6 @@
    "content": "사람인 '통번역' 검색 결과 공고.",
    "source": "auto",
    "id": "gh-f5068cd6be1e",
-   "createdAt": "2026-11-18T23:59:07Z"
-  },
-  {
-   "dept": "trans",
-   "kind": "채용",
-   "title": "[원익PNE] 일본어 통/번역 담당자 채용 공고 (계약직 1년)",
-   "org": "(주)원익피앤이",
-   "deadline": "2026-11-27",
-   "location": "경기 수원시 권선구",
-   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55417404",
-   "content": "사람인 '통번역' 검색 결과 공고.",
-   "source": "auto",
-   "id": "gh-41aa5451fe35",
    "createdAt": "2026-11-18T23:59:07Z"
   },
   {
@@ -5108,19 +5082,6 @@
    "content": "사람인 '통번역' 검색 결과 공고.",
    "source": "auto",
    "id": "gh-f8c102239b7b",
-   "createdAt": "2026-11-17T23:58:11Z"
-  },
-  {
-   "dept": "trans",
-   "kind": "채용",
-   "title": "[중한 번역] 법률 분야 전문 프리랜서 번역사 구인",
-   "org": "(주)렉스코드",
-   "deadline": "2026-11-27",
-   "location": "서울 서초구",
-   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55187175",
-   "content": "사람인 '번역가' 검색 결과 공고.",
-   "source": "auto",
-   "id": "gh-9e8006f3a663",
    "createdAt": "2026-11-17T23:58:11Z"
   },
   {
@@ -5602,19 +5563,6 @@
    "content": "사람인 '한국어교원' 검색 결과 공고.",
    "source": "auto",
    "id": "gh-93ec924cafa6",
-   "createdAt": "2026-11-15T09:56:02Z"
-  },
-  {
-   "dept": "trans",
-   "kind": "채용",
-   "title": "[광화문역/대사관] 스페인어 통번역/행정 담당자 채용(경력필수)",
-   "org": "(주)에이젝코리아",
-   "deadline": "2026-11-27",
-   "location": "서울 종로구",
-   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55552705",
-   "content": "사람인 '통번역' 검색 결과 공고.",
-   "source": "auto",
-   "id": "gh-6bffbdefc6ec",
    "createdAt": "2026-11-15T09:56:02Z"
   },
   {
@@ -6244,19 +6192,6 @@
   {
    "dept": "trans",
    "kind": "채용",
-   "title": "[일본어] 삼성전기 중앙연구소 일본어 통번역사 채용공고(11월 27일 마감)",
-   "org": "삼성전기",
-   "deadline": "2026-11-27",
-   "location": "",
-   "link": "https://erits.ewha.ac.kr/erits/notice/employment.do?mode=view&articleNo=802966&article.offset=0&articleLimit=10",
-   "content": "이화여대 통역번역연구소 채용게시판 공고.",
-   "source": "auto",
-   "id": "gh-74f839f3092c",
-   "createdAt": "2026-11-13T23:49:46Z"
-  },
-  {
-   "dept": "trans",
-   "kind": "채용",
    "title": "[일본어] 삼성전기 중앙연구소 일본어 통번역사 채용공고(11월 30일 마감)",
    "org": "삼성전기",
    "deadline": "2026-11-30",
@@ -6512,19 +6447,6 @@
    "content": "사람인 '한국어교원' 검색 결과 공고.",
    "source": "auto",
    "id": "gh-ea2858effe00",
-   "createdAt": "2026-11-13T23:49:46Z"
-  },
-  {
-   "dept": "trans",
-   "kind": "채용",
-   "title": "한국어-다국어 번역 프리랜서(경력) 모집",
-   "org": "(주)글로벌웨이",
-   "deadline": "2026-11-27",
-   "location": "서울 강남구",
-   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55126644",
-   "content": "사람인 '통번역' 검색 결과 공고.",
-   "source": "auto",
-   "id": "gh-92d6ee2a3cb1",
    "createdAt": "2026-11-13T23:49:46Z"
   },
   {
@@ -7058,45 +6980,6 @@
    "content": "사람인 '번역가' 검색 결과 공고.",
    "source": "auto",
    "id": "gh-3c3f47820924",
-   "createdAt": "2026-11-13T23:49:46Z"
-  },
-  {
-   "dept": "trans",
-   "kind": "채용",
-   "title": "영한 임상시험 번역 재택 프리랜서 모집 - Protocol, ICF 등",
-   "org": "(유)탐윈",
-   "deadline": "2026-11-27",
-   "location": "서울 금천구",
-   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55414747",
-   "content": "사람인 '번역가' 검색 결과 공고.",
-   "source": "auto",
-   "id": "gh-0815efe1747c",
-   "createdAt": "2026-11-13T23:49:46Z"
-  },
-  {
-   "dept": "trans",
-   "kind": "채용",
-   "title": "[프리랜서] 언어 전문성을 활용한 의료 통역 파트너 모집",
-   "org": "(주)힐링페이퍼",
-   "deadline": "2026-11-27",
-   "location": "서울 강남구",
-   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55136523",
-   "content": "사람인 '의료통역' 검색 결과 공고.",
-   "source": "auto",
-   "id": "gh-a6be6fa81506",
-   "createdAt": "2026-11-13T23:49:46Z"
-  },
-  {
-   "dept": "trans",
-   "kind": "채용",
-   "title": "일본어 프리랜서 의료통역사 모집 [주중/주말 서울 출근]",
-   "org": "(주)케이메디가이드",
-   "deadline": "2026-11-27",
-   "location": "서울 서초구",
-   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55414150",
-   "content": "사람인 '의료통역' 검색 결과 공고.",
-   "source": "auto",
-   "id": "gh-bbc62af22177",
    "createdAt": "2026-11-13T23:49:46Z"
   },
   {
@@ -8751,20 +8634,6 @@
    "createdAt": "2026-11-13T23:49:46Z"
   },
   {
-   "id": "auto-36d1ecb514",
-   "dept": "trans",
-   "kind": "채용",
-   "title": "[수원] 삼성전기(중앙연구소) 일본어 통번역사 채용",
-   "org": "삼신테크",
-   "deadline": "2026-11-27",
-   "location": "경기 수원시 영통구",
-   "link": "https://www.saramin.co.kr/zf_user/search/recruit?searchword=%EC%82%BC%EC%8B%A0%ED%85%8C%ED%81%AC%20%ED%86%B5%EB%B2%88%EC%97%AD",
-   "content": "주요 업무: 삼성전기 중앙연구소 일본어 통번역, 문서 작성\n자격 요건: 경력 무관, 대졸 이상\n근무 조건: 계약·파견직, 경기 수원시 영통구",
-   "createdAt": "2026-11-13T09:20:25Z",
-   "source": "auto",
-   "salary": "연봉 5,300만원"
-  },
-  {
    "id": "auto-f52dd97725",
    "dept": "trans",
    "kind": "채용",
@@ -8777,19 +8646,6 @@
    "createdAt": "2026-11-13T09:20:25Z",
    "source": "auto",
    "salary": "연봉 평균 5,300만원"
-  },
-  {
-   "id": "auto-a9983342cc",
-   "dept": "trans",
-   "kind": "채용",
-   "title": "[일한 번역] 법률 분야 전문 프리랜서 번역사 구인",
-   "org": "(주)렉스코드",
-   "deadline": "2026-11-27",
-   "location": "서울 서초구",
-   "link": "https://www.saramin.co.kr/zf_user/search/recruit?searchword=%EB%A0%89%EC%8A%A4%EC%BD%94%EB%93%9C%20%EB%B2%88%EC%97%AD%EC%82%AC",
-   "content": "주요 업무: 일→한 법률 분야 번역\n자격 요건: 경력 5년 이상, 석사 이상\n근무 조건: 프리랜서, 서울 서초구",
-   "createdAt": "2026-11-13T09:20:25Z",
-   "source": "auto"
   },
   {
    "id": "auto-658b43faa7",
@@ -8923,20 +8779,6 @@
    "createdAt": "2026-11-13T09:20:25Z",
    "source": "auto",
    "salary": "최대 5천 중반(공고 제목 표기)"
-  },
-  {
-   "id": "auto-ef4515f38d",
-   "dept": "trans",
-   "kind": "채용",
-   "title": "일본 나가노현 한국계 기업 통번역 채용",
-   "org": "株式会社サンウェル",
-   "deadline": "2026-11-27",
-   "location": "일본 나가노",
-   "link": "https://www.saramin.co.kr/zf_user/search/recruit?searchword=%E3%82%B5%E3%83%B3%E3%82%A6%E3%82%A7%E3%83%AB%20%ED%86%B5%EB%B2%88%EC%97%AD",
-   "content": "주요 업무: 일본 나가노현 한국계 기업 한·일 통번역\n자격 요건: 경력 2년 이상, 대졸 이상\n근무 조건: 파견직(정규직 전환 가능), 주거 지원 (마감 11/27)",
-   "createdAt": "2026-11-13T09:20:25Z",
-   "source": "auto",
-   "salary": "3,600만원"
   },
   {
    "id": "auto-aed2c1d557",
@@ -9557,19 +9399,6 @@
    "salary": "235만원"
   },
   {
-   "id": "auto-cd449082cf",
-   "dept": "trans",
-   "kind": "채용",
-   "title": "프리랜서 의료통역 파트너",
-   "org": "(주)힐링페이퍼",
-   "deadline": "2026-11-27",
-   "location": "서울 강남구",
-   "link": "https://www.saramin.co.kr/zf_user/search/recruit?searchword=%ED%9E%90%EB%A7%81%ED%8E%98%EC%9D%B4%ED%8D%BC%20%ED%86%B5%EC%97%AD",
-   "content": "주요 업무: 언어 전문성을 활용한 의료 통역 파트너\n자격 요건: 경력·학력 무관\n근무 조건: 프리랜서, 서울 강남구",
-   "createdAt": "2026-11-13T03:21:33Z",
-   "source": "auto"
-  },
-  {
    "id": "auto-e91b977170",
    "dept": "trans",
    "kind": "채용",
@@ -9700,19 +9529,6 @@
    "source": "auto"
   },
   {
-   "id": "auto-54a9f00cbe",
-   "dept": "trans",
-   "kind": "채용",
-   "title": "일본어 프리랜서 의료통역사 (서울)",
-   "org": "(주)케이메디가이드",
-   "deadline": "2026-11-27",
-   "location": "서울 서초구",
-   "link": "https://www.saramin.co.kr/zf_user/search/recruit?searchword=%EC%BC%80%EC%9D%B4%EB%A9%94%EB%94%94%EA%B0%80%EC%9D%B4%EB%93%9C%20%ED%86%B5%EC%97%AD",
-   "content": "주요 업무: 일본어 의료통역(주중/주말 서울 출근)\n자격 요건: 경력무관, 대졸 이상\n근무 조건: 프리랜서, 서울 서초구\n지원 방법: 사람인 입사지원(11월 27일 마감)",
-   "createdAt": "2026-11-13T03:21:22Z",
-   "source": "auto"
-  },
-  {
    "id": "auto-f657ab7014",
    "dept": "trans",
    "kind": "채용",
@@ -9751,19 +9567,6 @@
    "createdAt": "2026-11-13T03:21:16Z",
    "source": "auto",
    "salary": "257만원"
-  },
-  {
-   "id": "auto-4038fc8bd9",
-   "dept": "trans",
-   "kind": "채용",
-   "title": "해외원전건설처 기간제근로자 (통·번역사)",
-   "org": "한국수력원자력(주)",
-   "deadline": "2026-11-27",
-   "location": "경북 경주시",
-   "link": "https://www.saramin.co.kr/zf_user/search/recruit?searchword=%ED%95%9C%EA%B5%AD%EC%88%98%EB%A0%A5%EC%9B%90%EC%9E%90%EB%A0%A5%20%EB%B2%88%EC%97%AD",
-   "content": "주요 업무: 해외원전건설처 통·번역(기간제)\n자격 요건: 경력무관, 석사 이상\n근무 조건: 기간제·계약직, 경북 경주시\n지원 방법: 홈페이지 지원(11월 27일 마감)",
-   "createdAt": "2026-11-13T03:21:10Z",
-   "source": "auto"
   },
   {
    "id": "auto-6c0acee8dc",
@@ -9896,19 +9699,6 @@
    "source": "auto"
   },
   {
-   "id": "auto-e2c51ee80a",
-   "dept": "trans",
-   "kind": "채용",
-   "title": "일본어 통·번역 담당자 채용 (계약직 1년)",
-   "org": "(주)원익피앤이",
-   "deadline": "2026-11-27",
-   "location": "경기 수원시",
-   "link": "https://www.saramin.co.kr/zf_user/search/recruit?searchword=%EC%9B%90%EC%9D%B5%ED%94%BC%EC%95%A4%EC%9D%B4%20%EB%B2%88%EC%97%AD",
-   "content": "주요 업무: 일본어 통번역\n자격 요건: 경력무관, 학력무관\n근무 조건: 계약직 1년, 경기 수원시 권선구",
-   "createdAt": "2026-11-13T03:20:54Z",
-   "source": "auto"
-  },
-  {
    "id": "auto-7175d72bb7",
    "dept": "trans",
    "kind": "채용",
@@ -9934,32 +9724,6 @@
    "createdAt": "2026-11-13T03:20:50Z",
    "source": "auto",
    "salary": "4,000만원"
-  },
-  {
-   "id": "auto-8e5e36ef89",
-   "dept": "trans",
-   "kind": "채용",
-   "title": "[광화문역/대사관] 스페인어 통번역·행정 담당자 (경력)",
-   "org": "(주)에이젝코리아",
-   "deadline": "2026-11-27",
-   "location": "서울 종로구",
-   "link": "https://www.saramin.co.kr/zf_user/search/recruit?searchword=%EC%97%90%EC%9D%B4%EC%A0%9D%EC%BD%94%EB%A6%AC%EC%95%84%20%EB%B2%88%EC%97%AD",
-   "content": "주요 업무: 대사관 스페인어 통번역 및 행정\n자격 요건: 경력 1년 이상(필수), 석사 이상\n근무 조건: 파견직, 서울 종로구(광화문역)",
-   "createdAt": "2026-11-13T03:20:48Z",
-   "source": "auto"
-  },
-  {
-   "id": "auto-6feb1f517a",
-   "dept": "trans",
-   "kind": "채용",
-   "title": "[Manpower] 한국화웨이 중한 통번역사 채용 (12개월)",
-   "org": "(주)맨파워그룹코리아",
-   "deadline": "2026-11-27",
-   "location": "서울 중구",
-   "link": "https://www.saramin.co.kr/zf_user/search/recruit?searchword=%EB%A7%A8%ED%8C%8C%EC%9B%8C%EA%B7%B8%EB%A3%B9%EC%BD%94%EB%A6%AC%EC%95%84%20%EB%B2%88%EC%97%AD",
-   "content": "주요 업무: 한국화웨이 중한 통번역(12개월), 문서작성·사무 지원\n자격 요건: 경력무관, 석사 이상\n근무 조건: 계약직·파견직, 서울 중구",
-   "createdAt": "2026-11-13T03:20:47Z",
-   "source": "auto"
   },
   {
    "id": "auto-e5c8f22a7a",
@@ -10028,47 +9792,6 @@
    "source": "auto"
   },
   {
-   "id": "auto-3c1c64e593",
-   "dept": "trans",
-   "kind": "채용",
-   "title": "[동탄/외국계] 일본어 통번역 모집",
-   "org": "(주)코리아인",
-   "deadline": "2026-11-27",
-   "location": "경기 화성시",
-   "link": "https://www.saramin.co.kr/zf_user/search/recruit?searchword=%EC%BD%94%EB%A6%AC%EC%95%84%EC%9D%B8%20%EB%B2%88%EC%97%AD",
-   "content": "주요 업무: 외국계 기업 일본어 통번역 (영업관리·지원 연계)\n자격 요건: 경력 무관, 초대졸 이상\n근무 조건: 파견직, 경기 화성시 동탄",
-   "createdAt": "2026-11-13T03:20:38Z",
-   "source": "auto"
-  },
-  {
-   "id": "auto-b854616538",
-   "dept": "trans",
-   "kind": "채용",
-   "title": "[아산] 중국어 통번역사 채용",
-   "org": "스탭스(주)",
-   "deadline": "2026-11-27",
-   "location": "충남 아산시",
-   "link": "https://www.saramin.co.kr/zf_user/search/recruit?searchword=%EC%8A%A4%ED%83%AD%EC%8A%A4%20%EB%B2%88%EC%97%AD",
-   "content": "주요 업무: 중국어 통번역(수출입 관련)\n자격 요건: 경력 1년 이상, 초대졸 이상\n근무 조건: 계약직·파견직, 충남 아산시",
-   "createdAt": "2026-11-13T03:20:37Z",
-   "source": "auto",
-   "salary": "연봉 4,000만원"
-  },
-  {
-   "id": "auto-10c77fdeba",
-   "dept": "trans",
-   "kind": "채용",
-   "title": "[삼성전기 수원] 일본어 통번역사 채용",
-   "org": "스탭스(주)",
-   "deadline": "2026-11-27",
-   "location": "경기 수원시",
-   "link": "https://www.saramin.co.kr/zf_user/search/recruit?searchword=%EC%8A%A4%ED%83%AD%EC%8A%A4%20%EB%B2%88%EC%97%AD",
-   "content": "주요 업무: 삼성전기 수원 사업장 일본어 통번역\n자격 요건: 경력무관, 대졸 이상\n근무 조건: 계약직·파견직, 수원시 영통구, 점심 지원",
-   "createdAt": "2026-11-13T03:20:36Z",
-   "source": "auto",
-   "salary": "연봉 5,300만원"
-  },
-  {
    "id": "auto-abbf497d5c",
    "dept": "trans",
    "kind": "채용",
@@ -10093,19 +9816,6 @@
    "link": "https://www.saramin.co.kr/zf_user/search/recruit?searchword=%EC%97%A0%EC%97%98%ED%85%8D%20%EB%B2%88%EC%97%AD",
    "content": "주요 업무: 일본어 통번역\n자격 요건: 경력무관, 초대졸 이상\n근무 조건: 계약직, 세종특별자치시\n지원 마감: 12월 2일(수)",
    "createdAt": "2026-11-13T03:20:34Z",
-   "source": "auto"
-  },
-  {
-   "id": "auto-18213a5747",
-   "dept": "edu",
-   "kind": "채용",
-   "title": "한국어 교육센터 상담·운영 관리",
-   "org": "윈터 한국어 교육센터",
-   "deadline": "2026-11-27",
-   "location": "서울 마포구",
-   "link": "https://www.saramin.co.kr/zf_user/search/recruit?searchword=%EC%9C%88%ED%84%B0%20%ED%95%9C%EA%B5%AD%EC%96%B4%20%EA%B5%90%EC%9C%A1%EC%84%BC%ED%84%B0%20%ED%95%9C%EA%B5%AD%EC%96%B4",
-   "content": "주요 업무: 한국어 교육센터 학습 상담, 학원생 관리, 교육 운영\n자격 요건: 경력무관, 대졸 이상\n근무 조건: 계약직, 서울 마포구",
-   "createdAt": "2026-11-13T03:20:31Z",
    "source": "auto"
   },
   {
