@@ -1,6 +1,32 @@
 {
- "updatedAt": "2026-12-12T10:31:14Z",
+ "updatedAt": "2026-12-13T00:19:30Z",
  "posts": [
+  {
+   "dept": "culture",
+   "kind": "채용",
+   "title": "삼성전자 구미사업장 스마트갤러리 영어도슨트 모집",
+   "org": "(주)인앤컴",
+   "deadline": "2026-12-31",
+   "location": "경북 구미시",
+   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55730502",
+   "content": "사람인 '학예사' 검색 결과 공고.",
+   "source": "auto",
+   "id": "gh-665ddc9e5724",
+   "createdAt": "2026-12-13T00:19:30Z"
+  },
+  {
+   "dept": "trans",
+   "kind": "채용",
+   "title": "[삼성중공업/기숙사] 인도네시아어 통번역 (성과급 별도)",
+   "org": "",
+   "deadline": "",
+   "location": "",
+   "link": "https://www.jobkorea.co.kr/Recruit/GI_Read/50320158",
+   "content": "잡코리아 '통번역' 검색 결과 공고.",
+   "source": "auto",
+   "id": "gh-ab5b2dc2970d",
+   "createdAt": "2026-12-13T00:19:30Z"
+  },
   {
    "dept": "trans",
    "kind": "채용",
@@ -4866,19 +4892,6 @@
   {
    "dept": "trans",
    "kind": "채용",
-   "title": "[영어] English Interpreter & Coordinator",
-   "org": "링크성형외과의원",
-   "deadline": "2026-11-28",
-   "location": "서울 강남구",
-   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55424335",
-   "content": "사람인 '관광통역안내사' 검색 결과 공고.",
-   "source": "auto",
-   "id": "gh-33dd8809abaf",
-   "createdAt": "2026-11-18T23:59:07Z"
-  },
-  {
-   "dept": "trans",
-   "kind": "채용",
    "title": "로컬라이제이션 프로젝트 매니저 (신입/경력직)",
    "org": "글로지 주식회사 (GloZ Inc.)",
    "deadline": "",
@@ -5581,19 +5594,6 @@
   {
    "dept": "edu",
    "kind": "채용",
-   "title": "외국인 대상 온라인 한국어 강사 모집 (화상수업 / 시급 25,000)",
-   "org": "영어비전스쿨",
-   "deadline": "2026-11-28",
-   "location": "서울 성동구",
-   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55423678",
-   "content": "사람인 '한국어교원' 검색 결과 공고.",
-   "source": "auto",
-   "id": "gh-040bbd238538",
-   "createdAt": "2026-11-15T09:56:02Z"
-  },
-  {
-   "dept": "edu",
-   "kind": "채용",
    "title": "마이코리안과 함께 할 한국어 선생님을 모집합니다.",
    "org": "마이코리안",
    "deadline": "2026-12-09",
@@ -5836,19 +5836,6 @@
    "content": "사람인 '의료통역' 검색 결과 공고.",
    "source": "auto",
    "id": "gh-2f61cb93809c",
-   "createdAt": "2026-11-15T09:56:02Z"
-  },
-  {
-   "dept": "trans",
-   "kind": "채용",
-   "title": "[청주웰치과] 몽골어 통역사 모집 (프리랜서·학력/경력 무관)",
-   "org": "청주웰치과의원",
-   "deadline": "2026-11-28",
-   "location": "충북 청주시 흥덕구",
-   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55424940",
-   "content": "사람인 '의료통역' 검색 결과 공고.",
-   "source": "auto",
-   "id": "gh-e39cac333536",
    "createdAt": "2026-11-15T09:56:02Z"
   },
   {
@@ -6842,19 +6829,6 @@
   {
    "dept": "trans",
    "kind": "채용",
-   "title": "[totus/카카오계열사]웹툰 일본어TO 한국어 프리랜서 번역",
-   "org": "(주)보이스루",
-   "deadline": "2026-11-28",
-   "location": "서울 강남구",
-   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55429725",
-   "content": "사람인 '번역가' 검색 결과 공고.",
-   "source": "auto",
-   "id": "gh-b1e213cdb5a5",
-   "createdAt": "2026-11-13T23:49:46Z"
-  },
-  {
-   "dept": "trans",
-   "kind": "채용",
    "title": "게임 현지화 파트 번역/검수 - 한영/영한 번역 가능자 (계약직)",
    "org": "(주)게임덱스",
    "deadline": "",
@@ -6980,32 +6954,6 @@
    "content": "사람인 '번역가' 검색 결과 공고.",
    "source": "auto",
    "id": "gh-6614baed0789",
-   "createdAt": "2026-11-13T23:49:46Z"
-  },
-  {
-   "dept": "trans",
-   "kind": "채용",
-   "title": "[Renight] 일본어 콘텐츠 번역·검수 프리랜서",
-   "org": "(주)무니스",
-   "deadline": "2026-11-28",
-   "location": "서울 마포구",
-   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55430457",
-   "content": "사람인 '번역가' 검색 결과 공고.",
-   "source": "auto",
-   "id": "gh-2261f0e4ac10",
-   "createdAt": "2026-11-13T23:49:46Z"
-  },
-  {
-   "dept": "trans",
-   "kind": "채용",
-   "title": "[투바이트플레이] 게임 로컬라이제이션 포르투갈/독일어 모집",
-   "org": "투바이트(주)",
-   "deadline": "2026-11-28",
-   "location": "경기 안양시 동안구",
-   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55148855",
-   "content": "사람인 '번역가' 검색 결과 공고.",
-   "source": "auto",
-   "id": "gh-f7754936c2fe",
    "createdAt": "2026-11-13T23:49:46Z"
   },
   {
@@ -8700,19 +8648,6 @@
    "salary": "연봉 평균 5,300만원"
   },
   {
-   "id": "auto-658b43faa7",
-   "dept": "trans",
-   "kind": "채용",
-   "title": "[법률 분야] 다국어 전문 프리랜서 번역사 구인",
-   "org": "(주)렉스코드",
-   "deadline": "2026-11-28",
-   "location": "서울 서초구",
-   "link": "https://www.saramin.co.kr/zf_user/search/recruit?searchword=%EB%A0%89%EC%8A%A4%EC%BD%94%EB%93%9C%20%EB%B2%88%EC%97%AD%EC%82%AC",
-   "content": "주요 업무: 법률 분야 다국어 번역(베트남어·인니어·러시아어 등)\n자격 요건: 경력 5년 이상, 석사 이상\n근무 조건: 프리랜서, 서울 서초구",
-   "createdAt": "2026-11-13T09:20:25Z",
-   "source": "auto"
-  },
-  {
    "id": "auto-0b23080df0",
    "dept": "trans",
    "kind": "채용",
@@ -9988,34 +9923,6 @@
    "createdAt": "2026-11-13T03:20:17Z",
    "source": "auto",
    "salary": "회사내규에 따름(면접 후 결정)"
-  },
-  {
-   "id": "auto-77dc9dd788",
-   "dept": "edu",
-   "kind": "채용",
-   "title": "[상시 모집] 한국어 신입 강사 모집",
-   "org": "윈터한국어교육센터",
-   "deadline": "2026-11-28",
-   "location": "서울 마포구",
-   "link": "https://www.jobkorea.co.kr/Recruit/GI_Read/50059680",
-   "content": "주요 업무: 한국어 강의(신입 강사)\n자격 요건: 신입, 대졸 이상·졸업예정자 가능(우대: 영·일·중 가능자, 석사)\n근무 조건: 프리랜서, 근무시간 협의, 서울 마포구 홍대입구역 인근\n지원 방법: 잡코리아 즉시지원",
-   "createdAt": "2026-11-13T03:20:15Z",
-   "source": "auto",
-   "salary": "회사내규에 따름(면접 후 결정)"
-  },
-  {
-   "id": "auto-6082e8d14e",
-   "dept": "edu",
-   "kind": "채용",
-   "title": "[상시모집] 한국어 경력 강사 모집",
-   "org": "윈터한국어교육센터",
-   "deadline": "2026-11-28",
-   "location": "서울 마포구",
-   "link": "https://www.jobkorea.co.kr/Recruit/GI_Read/50059684",
-   "content": "자격 요건: 한국어 강의 경력 3년 이상, 대졸 이상\n우대: 영·일·중 가능자, 석사 학위, 문서작성 우수자\n근무 조건: 프리랜서(협의), 근무시간 협의, 서울 마포구 동교동",
-   "createdAt": "2026-11-13T03:20:14Z",
-   "source": "auto",
-   "salary": "회사내규에 따름 (면접 후 결정)"
   },
   {
    "id": "auto-8504c09dd2",
