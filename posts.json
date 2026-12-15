@@ -1,6 +1,97 @@
 {
- "updatedAt": "2026-12-15T06:39:27Z",
+ "updatedAt": "2026-12-15T16:49:51Z",
  "posts": [
+  {
+   "dept": "trans",
+   "kind": "채용",
+   "title": "[일본어] LINE 일본어 통번역사 채용공고(1월 14일 마감)",
+   "org": "LINE",
+   "deadline": "2027-01-14",
+   "location": "",
+   "link": "https://erits.ewha.ac.kr/erits/notice/employment.do?mode=view&articleNo=809233&article.offset=0&articleLimit=10",
+   "content": "이화여대 통역번역연구소 채용게시판 공고.",
+   "source": "auto",
+   "id": "gh-ad7cfc9b688f",
+   "createdAt": "2026-12-15T16:49:51Z"
+  },
+  {
+   "dept": "trans",
+   "kind": "채용",
+   "title": "[창원] 현대로템 영어 통번역 담당자 채용",
+   "org": "에스앤에스비(주)",
+   "deadline": "2026-12-22",
+   "location": "경남 창원시",
+   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55843777",
+   "content": "사람인 '통번역' 검색 결과 공고.",
+   "source": "auto",
+   "id": "gh-742c2f708157",
+   "createdAt": "2026-12-15T16:49:51Z"
+  },
+  {
+   "dept": "trans",
+   "kind": "채용",
+   "title": "[창원/통근버스] 현대로템 영어 통번역 담당자 채용",
+   "org": "동호에이치알(주)",
+   "deadline": "2026-12-30",
+   "location": "경남 창원시 성산구",
+   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55846715",
+   "content": "사람인 '통번역' 검색 결과 공고.",
+   "source": "auto",
+   "id": "gh-5ead0e239b94",
+   "createdAt": "2026-12-15T16:49:51Z"
+  },
+  {
+   "dept": "trans",
+   "kind": "채용",
+   "title": "노르웨이어 영상 번역사 모집(재택 프리랜서)",
+   "org": "(주)이화코리아",
+   "deadline": "2027-01-13",
+   "location": "서울 영등포구",
+   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55834172",
+   "content": "사람인 '번역가' 검색 결과 공고.",
+   "source": "auto",
+   "id": "gh-8847fc72531f",
+   "createdAt": "2026-12-15T16:49:51Z"
+  },
+  {
+   "dept": "culture",
+   "kind": "채용",
+   "title": "팝업스토어 공간 큐레이터 및 B2B 세일즈 매니저",
+   "org": "(주)글로벌스카우트",
+   "deadline": "2026-12-25",
+   "location": "서울 서초구",
+   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55831174",
+   "content": "사람인 '학예사' 검색 결과 공고.",
+   "source": "auto",
+   "id": "gh-20d5f2830884",
+   "createdAt": "2026-12-15T16:49:51Z"
+  },
+  {
+   "dept": "trans",
+   "kind": "채용",
+   "title": "[라티스] 게임 현지화 PM 채용",
+   "org": "(주)라티스글로벌커뮤니케이션스",
+   "deadline": "2027-01-05",
+   "location": "서울 송파구",
+   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55505989",
+   "content": "사람인 '현지화' 검색 결과 공고.",
+   "source": "auto",
+   "id": "gh-0c745b6ff877",
+   "createdAt": "2026-12-15T16:49:51Z"
+  },
+  {
+   "dept": "trans",
+   "kind": "채용",
+   "title": "한국어 출발 힌디어, 아랍어, 말레이어 도착 현지화 (프리랜서)",
+   "org": "(주)게임덱스",
+   "deadline": "",
+   "location": "경기 성남시 중원구",
+   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55775799",
+   "content": "사람인 '현지화' 검색 결과 공고.",
+   "source": "auto",
+   "id": "gh-22028b76cc8f",
+   "createdAt": "2026-12-15T16:49:51Z"
+  },
   {
    "dept": "trans",
    "kind": "채용",
@@ -4216,19 +4307,6 @@
   {
    "dept": "trans",
    "kind": "채용",
-   "title": "[전문통역/파견]대기업 ERP 사업 인하우스 영어 통번역사 모집",
-   "org": "에퀴코리아(주)",
-   "deadline": "2026-12-01",
-   "location": "서울 강남구",
-   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55658096",
-   "content": "사람인 '통번역' 검색 결과 공고.",
-   "source": "auto",
-   "id": "gh-598b08834b88",
-   "createdAt": "2026-11-24T10:21:16Z"
-  },
-  {
-   "dept": "trans",
-   "kind": "채용",
    "title": "[경력직]정부사업 번역프리랜서 모집(네덜란드,핀란드,헝가리)",
    "org": "한국아이시스㈜",
    "deadline": "2026-12-24",
@@ -4562,19 +4640,6 @@
    "content": "사람인 '관광통역안내사' 검색 결과 공고.",
    "source": "auto",
    "id": "gh-e388c1cbb797",
-   "createdAt": "2026-11-22T23:53:21Z"
-  },
-  {
-   "dept": "culture",
-   "kind": "채용",
-   "title": "2026년 제6회 재단법인하남문화재단 직원채용(육아휴직대체)",
-   "org": "(주)커리어넷",
-   "deadline": "2026-12-01",
-   "location": "경기 하남시",
-   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55471088",
-   "content": "사람인 '학예사' 검색 결과 공고.",
-   "source": "auto",
-   "id": "gh-4e5308e60bb9",
    "createdAt": "2026-11-22T23:53:21Z"
   },
   {
@@ -5316,19 +5381,6 @@
    "content": "사람인 '통번역' 검색 결과 공고.",
    "source": "auto",
    "id": "gh-06185d12813d",
-   "createdAt": "2026-11-17T23:58:11Z"
-  },
-  {
-   "dept": "trans",
-   "kind": "채용",
-   "title": "[주4일/YTN본사] 외신 뉴스 자료 모니터링/영어 통번역 채용",
-   "org": "아산맨파워(주)",
-   "deadline": "2026-12-01",
-   "location": "서울 마포구",
-   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55586838",
-   "content": "사람인 '통번역' 검색 결과 공고.",
-   "source": "auto",
-   "id": "gh-2d25920ffea4",
    "createdAt": "2026-11-17T23:58:11Z"
   },
   {
