@@ -1,6 +1,45 @@
 {
- "updatedAt": "2026-12-15T16:49:51Z",
+ "updatedAt": "2026-12-16T04:19:47Z",
  "posts": [
+  {
+   "dept": "culture",
+   "kind": "채용",
+   "title": "주헝가리한국문화원 행정직원 채용 공고",
+   "org": "주헝가리한국문화원",
+   "deadline": "2026-12-24",
+   "location": "해외",
+   "link": "https://www.korean-culture.org/recruitmentNoti/view.do?seq=1056377&page=1&pageSize=10&photoPageSize=6&totalCount=0&searchType=null&searchText=&searchCondition=1",
+   "content": "문화체육관광부 재외한국문화원 채용 게시판 공고 (마감일은 현지 기준).",
+   "source": "auto",
+   "id": "gh-f9320bb447fb",
+   "createdAt": "2026-12-16T04:19:47Z"
+  },
+  {
+   "dept": "culture",
+   "kind": "채용",
+   "title": "주태국한국문화원 행정직원 채용 공고(예산·회계 및 총무 등)",
+   "org": "주태국한국문화원",
+   "deadline": "2026-12-30",
+   "location": "해외",
+   "link": "https://www.korean-culture.org/recruitmentNoti/view.do?seq=1056350&page=1&pageSize=10&photoPageSize=6&totalCount=0&searchType=null&searchText=&searchCondition=1",
+   "content": "문화체육관광부 재외한국문화원 채용 게시판 공고 (마감일은 현지 기준).",
+   "source": "auto",
+   "id": "gh-f3c27fa577c0",
+   "createdAt": "2026-12-16T04:19:47Z"
+  },
+  {
+   "dept": "culture",
+   "kind": "채용",
+   "title": "주태국한국문화원 행정직원 채용 공고(홈페이지 및 SNS 홍보 운영관리 등)",
+   "org": "주태국한국문화원",
+   "deadline": "2026-12-30",
+   "location": "해외",
+   "link": "https://www.korean-culture.org/recruitmentNoti/view.do?seq=1056349&page=1&pageSize=10&photoPageSize=6&totalCount=0&searchType=null&searchText=&searchCondition=1",
+   "content": "문화체육관광부 재외한국문화원 채용 게시판 공고 (마감일은 현지 기준).",
+   "source": "auto",
+   "id": "gh-2255f39cba40",
+   "createdAt": "2026-12-16T04:19:47Z"
+  },
   {
    "dept": "trans",
    "kind": "채용",
