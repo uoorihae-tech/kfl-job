@@ -1,6 +1,45 @@
 {
- "updatedAt": "2026-12-17T03:16:11Z",
+ "updatedAt": "2026-12-17T15:48:53Z",
  "posts": [
+  {
+   "dept": "trans",
+   "kind": "채용",
+   "title": "[브라운성형외과] (영어파트)상담실장/컨텐츠기획/(통역)야간당직 채용",
+   "org": "",
+   "deadline": "",
+   "location": "",
+   "link": "https://www.jobkorea.co.kr/Recruit/GI_Read/50532645",
+   "content": "잡코리아 '번역' 검색 결과 공고.",
+   "source": "auto",
+   "id": "gh-7db97ccf109d",
+   "createdAt": "2026-12-17T15:48:53Z"
+  },
+  {
+   "dept": "culture",
+   "kind": "채용",
+   "title": "2027 일민미술관 '예비학예인력' 모집 공고",
+   "org": "",
+   "deadline": "",
+   "location": "",
+   "link": "https://www.jobkorea.co.kr/Recruit/GI_Read/50559975",
+   "content": "잡코리아 '문화해설' 검색 결과 공고.",
+   "source": "auto",
+   "id": "gh-095c71e0c6a0",
+   "createdAt": "2026-12-17T15:48:53Z"
+  },
+  {
+   "dept": "culture",
+   "kind": "채용",
+   "title": "[ 온드림 소사이어티 - 행사공간 ] 도슨트(큐레이터)&안내 모집(주5일)",
+   "org": "",
+   "deadline": "",
+   "location": "",
+   "link": "https://www.jobkorea.co.kr/Recruit/GI_Read/50551511",
+   "content": "잡코리아 '큐레이터' 검색 결과 공고.",
+   "source": "auto",
+   "id": "gh-5fb68b46ae4f",
+   "createdAt": "2026-12-17T15:48:53Z"
+  },
   {
    "dept": "culture",
    "kind": "채용",
@@ -4307,19 +4346,6 @@
   {
    "dept": "trans",
    "kind": "채용",
-   "title": "에이치디씨코리아주식회사에서 슬로바키아어 단기 통역을 모집해요",
-   "org": "에이치디씨코리아주식회사",
-   "deadline": "2026-12-03",
-   "location": "경기 고양시 일산서구",
-   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55668757",
-   "content": "사람인 '관광통역안내사' 검색 결과 공고.",
-   "source": "auto",
-   "id": "gh-d163ff969e4e",
-   "createdAt": "2026-11-27T00:07:23Z"
-  },
-  {
-   "dept": "trans",
-   "kind": "채용",
    "title": "[제이린의원 남포점] 피부과 중국어통역 코디네이터",
    "org": "제이린의원남포점",
    "deadline": "2026-12-26",
@@ -4537,19 +4563,6 @@
    "source": "auto",
    "id": "gh-0987e4852a53",
    "createdAt": "2026-11-25T23:58:51Z"
-  },
-  {
-   "dept": "culture",
-   "kind": "채용",
-   "title": "새글 국립청주박물관 학예연구실 공무직 근로자(학예보조) 채용 공고",
-   "org": "문화체육관광부 소속기관",
-   "deadline": "2026-12-03",
-   "location": "",
-   "link": "https://www.museum.go.kr/MUSEUM/contents/M0701030000.do?catCustomType=post&catId=54&schM=view&arcId=24115",
-   "content": "문화체육관광부 소속기관 채용정보 게시판 공고.",
-   "source": "auto",
-   "id": "gh-4dc8fc963498",
-   "createdAt": "2026-11-25T10:21:51Z"
   },
   {
    "dept": "trans",
@@ -5056,19 +5069,6 @@
    "content": "사람인 '의료통역' 검색 결과 공고.",
    "source": "auto",
    "id": "gh-9396d8e2be56",
-   "createdAt": "2026-11-23T10:23:32Z"
-  },
-  {
-   "dept": "all",
-   "kind": "채용",
-   "title": "서울과학기술대학교 국제교류처 기간제직원(행정원) 채용 공고",
-   "org": "서울과학기술대학교",
-   "deadline": "2026-12-03",
-   "location": "서울 노원구",
-   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55643349",
-   "content": "사람인 '국제교류' 검색 결과 공고.",
-   "source": "auto",
-   "id": "gh-3a5d5eb8ddff",
    "createdAt": "2026-11-23T10:23:32Z"
   },
   {
@@ -7401,19 +7401,6 @@
   {
    "dept": "trans",
    "kind": "채용",
-   "title": "에스에이치컴퍼니 프리랜서 한국어-아시아어 번역가 채용 공고",
-   "org": "에스에이치컴퍼니",
-   "deadline": "2026-12-03",
-   "location": "제주 제주시",
-   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55201346",
-   "content": "사람인 '번역가' 검색 결과 공고.",
-   "source": "auto",
-   "id": "gh-c3c0f3bbd4c4",
-   "createdAt": "2026-11-13T23:49:46Z"
-  },
-  {
-   "dept": "trans",
-   "kind": "채용",
    "title": "[검토/식자 인원 공고] 영어 웹툰 번역 검토 채용 공고",
    "org": "(주)브레인벤쳐스",
    "deadline": "2026-12-12",
@@ -8025,19 +8012,6 @@
   {
    "dept": "culture",
    "kind": "채용",
-   "title": "[제네시스 수지 전시관] 큐레이터 채용(고객 경험 관리/응대)",
-   "org": "(주)지컴",
-   "deadline": "2026-12-03",
-   "location": "경기 용인시 수지구",
-   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55466817",
-   "content": "사람인 '학예사' 검색 결과 공고.",
-   "source": "auto",
-   "id": "gh-392bd60d1e4c",
-   "createdAt": "2026-11-13T23:49:46Z"
-  },
-  {
-   "dept": "culture",
-   "kind": "채용",
    "title": "[제네시스 청주 전시관] 큐레이터 채용(고객 경험 관리/응대)",
    "org": "(주)지컴",
    "deadline": "2026-12-05",
@@ -8059,19 +8033,6 @@
    "content": "사람인 '학예사' 검색 결과 공고.",
    "source": "auto",
    "id": "gh-948cc11b0f00",
-   "createdAt": "2026-11-13T23:49:46Z"
-  },
-  {
-   "dept": "culture",
-   "kind": "채용",
-   "title": "[한국잠사박물관] 운영기획 및 마케팅기획 직원 모집",
-   "org": "한국잠사플레이팜 농업회사법인(주)",
-   "deadline": "2026-12-03",
-   "location": "충북 청주시 흥덕구",
-   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55472976",
-   "content": "사람인 '한국문화' 검색 결과 공고.",
-   "source": "auto",
-   "id": "gh-c34ef01c1626",
    "createdAt": "2026-11-13T23:49:46Z"
   },
   {
@@ -9945,19 +9906,6 @@
    "source": "auto"
   },
   {
-   "id": "auto-80adc1f7f8",
-   "dept": "trans",
-   "kind": "채용",
-   "title": "프리랜서 한국어-아시아어 번역가",
-   "org": "에스에이치컴퍼니",
-   "deadline": "2026-12-03",
-   "location": "제주 제주시",
-   "link": "https://www.saramin.co.kr/zf_user/search/recruit?searchword=%EC%97%90%EC%8A%A4%EC%97%90%EC%9D%B4%EC%B9%98%EC%BB%B4%ED%8D%BC%EB%8B%88%20%EB%B2%88%EC%97%AD",
-   "content": "주요 업무: 한국어-아시아어 번역\n자격 요건: 경력무관, 학력무관\n근무 조건: 프리랜서, 제주 제주시",
-   "createdAt": "2026-11-13T03:21:05Z",
-   "source": "auto"
-  },
-  {
    "id": "auto-7b9f3244b5",
    "dept": "trans",
    "kind": "채용",
@@ -10217,19 +10165,6 @@
    "link": "https://www.saramin.co.kr/zf_user/search/recruit?searchword=%EC%84%B8%EC%9D%B4%EA%B0%80%EC%BF%A0%EC%83%A4%EC%BD%94%EB%A6%AC%EC%95%84%20%ED%95%9C%EA%B5%AD%EC%96%B4",
    "content": "주요 업무: 1:1 오프라인 한국어 수업(수 오후·토 오전, 한국인 강사)\n자격 요건: 경력 3년 이상, 대졸 이상\n근무 조건: 프리랜서, 서울 강남구",
    "createdAt": "2026-11-13T03:20:19Z",
-   "source": "auto"
-  },
-  {
-   "id": "auto-85cf9bd2ed",
-   "dept": "edu",
-   "kind": "채용",
-   "title": "[Carrot Solutions] 한국어 강사 모집",
-   "org": "(주)캐럿솔루션즈",
-   "deadline": "2026-12-03",
-   "location": "서울 서초구",
-   "link": "https://www.saramin.co.kr/zf_user/search/recruit?searchword=%EC%BA%90%EB%9F%BF%EC%86%94%EB%A3%A8%EC%85%98%EC%A6%88%20%ED%95%9C%EA%B5%AD%EC%96%B4",
-   "content": "자격 요건: 대졸 이상\n근무 조건: 프리랜서, 서울 서초구",
-   "createdAt": "2026-11-13T03:20:18Z",
    "source": "auto"
   },
   {
