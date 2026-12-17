@@ -1,6 +1,71 @@
 {
- "updatedAt": "2026-12-16T19:27:28Z",
+ "updatedAt": "2026-12-17T03:16:11Z",
  "posts": [
+  {
+   "dept": "culture",
+   "kind": "채용",
+   "title": "새글 국립한글박물관 공무직 근로자(전시그래픽 디자인, 전시기획) 채용 공고",
+   "org": "문화체육관광부 소속기관",
+   "deadline": "2026-12-17",
+   "location": "",
+   "link": "https://www.hangeul.go.kr/news/newsDetail.do?curr_menu_cd=0106010600&bbs_id=30&bbs_no=896",
+   "content": "문화체육관광부 소속기관 채용정보 게시판 공고.",
+   "source": "auto",
+   "id": "gh-0584cb132685",
+   "createdAt": "2026-12-17T03:16:11Z"
+  },
+  {
+   "dept": "all",
+   "kind": "채용",
+   "title": "(주)아리코퍼레이션 국외여행인솔자(T/C) 및 국제교류 업무 담당자 채용",
+   "org": "(주)아리코퍼레이션",
+   "deadline": "2027-01-15",
+   "location": "경기 김포시",
+   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55860959",
+   "content": "사람인 '관광통역안내사' 검색 결과 공고.",
+   "source": "auto",
+   "id": "gh-acdd067fb085",
+   "createdAt": "2026-12-17T03:16:11Z"
+  },
+  {
+   "dept": "trans",
+   "kind": "채용",
+   "title": "[경력직] 문화 콘텐츠 번역 프리랜서 모집(영중일,러,아랍,불)",
+   "org": "한국아이시스㈜",
+   "deadline": "2026-12-25",
+   "location": "서울 영등포구",
+   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55866595",
+   "content": "사람인 '국제교류' 검색 결과 공고.",
+   "source": "auto",
+   "id": "gh-4ea32814aad0",
+   "createdAt": "2026-12-17T03:16:11Z"
+  },
+  {
+   "dept": "culture",
+   "kind": "채용",
+   "title": "[갤러리벨비] 갤러리 큐레이터 정규직 채용 (서울 강남)",
+   "org": "(주)우현기업",
+   "deadline": "2027-01-16",
+   "location": "서울 강남구",
+   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55866840",
+   "content": "사람인 '학예사' 검색 결과 공고.",
+   "source": "auto",
+   "id": "gh-712d9db5c8ce",
+   "createdAt": "2026-12-17T03:16:11Z"
+  },
+  {
+   "dept": "culture",
+   "kind": "채용",
+   "title": "[사무직] (재)한국문화협회 남한강공원묘원 사원모집[주 4일]",
+   "org": "(재)한국문화협회",
+   "deadline": "2027-01-03",
+   "location": "경기 여주시",
+   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55753278",
+   "content": "사람인 '한국문화' 검색 결과 공고.",
+   "source": "auto",
+   "id": "gh-832ed168889d",
+   "createdAt": "2026-12-17T03:16:11Z"
+  },
   {
    "dept": "culture",
    "kind": "채용",
