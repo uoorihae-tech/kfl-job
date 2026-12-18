@@ -1,6 +1,110 @@
 {
- "updatedAt": "2026-12-18T02:20:52Z",
+ "updatedAt": "2026-12-18T15:46:36Z",
  "posts": [
+  {
+   "dept": "trans",
+   "kind": "채용",
+   "title": "[서울근무 일본기업] 통번역(신입경력,일본어필수)",
+   "org": "주식회사 파소나코리아",
+   "deadline": "2027-01-01",
+   "location": "서울 중구",
+   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55861733",
+   "content": "사람인 '통번역' 검색 결과 공고.",
+   "source": "auto",
+   "id": "gh-2f62c5c3da9e",
+   "createdAt": "2026-12-18T15:46:36Z"
+  },
+  {
+   "dept": "trans",
+   "kind": "채용",
+   "title": "러시아 선박 수리 통역 및 서류번역 업무 가능자 모집합니다.",
+   "org": "(주)월드씨포트엔지니어링",
+   "deadline": "2027-01-15",
+   "location": "부산 영도구",
+   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55853119",
+   "content": "사람인 '통번역' 검색 결과 공고.",
+   "source": "auto",
+   "id": "gh-efe998f15e04",
+   "createdAt": "2026-12-18T15:46:36Z"
+  },
+  {
+   "dept": "trans",
+   "kind": "채용",
+   "title": "PTSGI [게임 분야] 중한(간체, 번체) 프리랜서 번역사 모집",
+   "org": "피티에스그룹인터내셔널(유) 한국지사",
+   "deadline": "2027-01-17",
+   "location": "서울 강남구",
+   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55880822",
+   "content": "사람인 '번역가' 검색 결과 공고.",
+   "source": "auto",
+   "id": "gh-bc72ca8ace71",
+   "createdAt": "2026-12-18T15:46:36Z"
+  },
+  {
+   "dept": "trans",
+   "kind": "채용",
+   "title": "[중국어] 의료관광 병원 통역 프리랜서 모집",
+   "org": "(주)비티메디",
+   "deadline": "2027-01-17",
+   "location": "서울 중구",
+   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55878544",
+   "content": "사람인 '의료통역' 검색 결과 공고.",
+   "source": "auto",
+   "id": "gh-4d2bc4dd15a1",
+   "createdAt": "2026-12-18T15:46:36Z"
+  },
+  {
+   "dept": "trans",
+   "kind": "채용",
+   "title": "외국인환자 유치 마케팅, 홍보 및 통역 [병원 경력 우대]",
+   "org": "강남그랜드안과의원",
+   "deadline": "2026-12-26",
+   "location": "서울 서초구",
+   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55681555",
+   "content": "사람인 '관광통역안내사' 검색 결과 공고.",
+   "source": "auto",
+   "id": "gh-ce68befbd952",
+   "createdAt": "2026-12-18T15:46:36Z"
+  },
+  {
+   "dept": "all",
+   "kind": "채용",
+   "title": "강서대학교 정규직 직원(국제교류) 채용",
+   "org": "강서대학교",
+   "deadline": "2026-12-30",
+   "location": "서울 강서구",
+   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55879064",
+   "content": "사람인 '국제교류' 검색 결과 공고.",
+   "source": "auto",
+   "id": "gh-b17dde592b9f",
+   "createdAt": "2026-12-18T15:46:36Z"
+  },
+  {
+   "dept": "culture",
+   "kind": "인턴",
+   "title": "갤러리빛에서 함께 할 큐레이터 인턴(주2회 근무)을 구합니다.",
+   "org": "VITGALLERY",
+   "deadline": "2027-01-17",
+   "location": "서울 종로구",
+   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55879092",
+   "content": "사람인 '학예사' 검색 결과 공고.",
+   "source": "auto",
+   "id": "gh-ae859c7b48d3",
+   "createdAt": "2026-12-18T15:46:36Z"
+  },
+  {
+   "dept": "culture",
+   "kind": "채용",
+   "title": "[뮤지엄원] 학예팀 단기계약직 모집 공고",
+   "org": "(주)쿤스트원 부산센텀지점",
+   "deadline": "2026-12-27",
+   "location": "부산 해운대구",
+   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55876728",
+   "content": "사람인 '학예사' 검색 결과 공고.",
+   "source": "auto",
+   "id": "gh-915c65c089cf",
+   "createdAt": "2026-12-18T15:46:36Z"
+  },
   {
    "dept": "trans",
    "kind": "채용",
@@ -3163,19 +3267,6 @@
   {
    "dept": "culture",
    "kind": "채용",
-   "title": "학예팀 채용(신입~2년 미만 경력)",
-   "org": "(주)오픈갤러리",
-   "deadline": "2026-12-04",
-   "location": "서울 성동구",
-   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55693829",
-   "content": "사람인 '학예사' 검색 결과 공고.",
-   "source": "auto",
-   "id": "gh-bd1a356c3c62",
-   "createdAt": "2026-12-03T11:33:41Z"
-  },
-  {
-   "dept": "culture",
-   "kind": "채용",
    "title": "청주대학교 직원(학예사) 채용 공고",
    "org": "청주대학교",
    "deadline": "",
@@ -4630,19 +4721,6 @@
    "createdAt": "2026-11-26T10:22:12Z"
   },
   {
-   "dept": "edu",
-   "kind": "채용",
-   "title": "통영시가족센터 한국어교육강사",
-   "org": "통영시가족센터",
-   "deadline": "2026-12-04",
-   "location": "경남 통영시",
-   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55673029",
-   "content": "사람인 '한국어교원' 검색 결과 공고.",
-   "source": "auto",
-   "id": "gh-890d6e4447bd",
-   "createdAt": "2026-11-25T23:58:51Z"
-  },
-  {
    "dept": "trans",
    "kind": "채용",
    "title": "&성과급/숙식제공/해외출장 반도체기업 중국어통번역 직원채용",
@@ -5139,19 +5217,6 @@
   {
    "dept": "trans",
    "kind": "채용",
-   "title": "[군산시가족센터] 직원 채용 공고(통번역전담/이중언어코치)",
-   "org": "(주)국제커리어",
-   "deadline": "2026-12-04",
-   "location": "전북 군산시",
-   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55647487",
-   "content": "사람인 '통번역' 검색 결과 공고.",
-   "source": "auto",
-   "id": "gh-bf9525f9ef37",
-   "createdAt": "2026-11-23T10:23:32Z"
-  },
-  {
-   "dept": "trans",
-   "kind": "채용",
    "title": "[중국·대만팀] 병원 통번역 및 마케팅 신입·경력 채용",
    "org": "주식회사 메디포뮬러",
    "deadline": "2026-12-18",
@@ -5226,19 +5291,6 @@
    "source": "auto",
    "id": "gh-30f4e29d0856",
    "createdAt": "2026-11-23T10:23:32Z"
-  },
-  {
-   "dept": "trans",
-   "kind": "채용",
-   "title": "[해외사업팀]중국어(번체) 능통한 SNS마케팅/통번역 대만인우대",
-   "org": "(주)뷰티파이코리아",
-   "deadline": "2026-12-04",
-   "location": "서울 강남구",
-   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55486142",
-   "content": "사람인 '통번역' 검색 결과 공고.",
-   "source": "auto",
-   "id": "gh-6b7f11023508",
-   "createdAt": "2026-11-22T23:53:21Z"
   },
   {
    "dept": "trans",
@@ -5602,19 +5654,6 @@
    "content": "사람인 '한국어 강사' 검색 결과 공고.",
    "source": "auto",
    "id": "gh-acb134368c68",
-   "createdAt": "2026-11-19T10:17:42Z"
-  },
-  {
-   "dept": "trans",
-   "kind": "채용",
-   "title": "현대제철(주) 당진 통번역 계약직 채용 공고",
-   "org": "현대제철(주)",
-   "deadline": "2026-12-04",
-   "location": "충남 당진시",
-   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55616672",
-   "content": "사람인 '통번역' 검색 결과 공고.",
-   "source": "auto",
-   "id": "gh-fa5c577cd8eb",
    "createdAt": "2026-11-19T10:17:42Z"
   },
   {
@@ -6776,19 +6815,6 @@
   },
   {
    "dept": "culture",
-   "kind": "채용",
-   "title": "[원주] 자동차 브랜드 체험관 도슨트 신입사원 경력직 채용",
-   "org": "(주)투스토리",
-   "deadline": "2026-12-04",
-   "location": "강원 원주시",
-   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55484480",
-   "content": "사람인 '학예사' 검색 결과 공고.",
-   "source": "auto",
-   "id": "gh-6d521ee6fa98",
-   "createdAt": "2026-11-15T09:56:02Z"
-  },
-  {
-   "dept": "culture",
    "kind": "교육·연수",
    "title": "[충남 공주] 한국문화연수원 계약직 종무원 채용",
    "org": "한국문화연수원",
@@ -6915,32 +6941,6 @@
    "content": "사람인 '의료통역' 검색 결과 공고.",
    "source": "auto",
    "id": "gh-6ebb0407ed7e",
-   "createdAt": "2026-11-14T09:55:44Z"
-  },
-  {
-   "dept": "trans",
-   "kind": "채용",
-   "title": "[아르바이트]피부과 중국어 통역 주 2~3회",
-   "org": "디온의원 신사점",
-   "deadline": "2026-12-04",
-   "location": "서울 강남구",
-   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55484932",
-   "content": "사람인 '의료통역' 검색 결과 공고.",
-   "source": "auto",
-   "id": "gh-552516e9003f",
-   "createdAt": "2026-11-14T09:55:44Z"
-  },
-  {
-   "dept": "trans",
-   "kind": "채용",
-   "title": "[루시드치과] (영미권, 중화권, 일본) 통번역 채용",
-   "org": "루시드치과의원",
-   "deadline": "2026-12-04",
-   "location": "서울 강남구",
-   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55479199",
-   "content": "사람인 '의료통역' 검색 결과 공고.",
-   "source": "auto",
-   "id": "gh-fc514fd56637",
    "createdAt": "2026-11-14T09:55:44Z"
   },
   {
@@ -7258,19 +7258,6 @@
   {
    "dept": "trans",
    "kind": "채용",
-   "title": "[통번역] 해외 프로젝트 통/번역 및 문서작성 경력 인재 채용",
-   "org": "(주)사이버텔브릿지",
-   "deadline": "2026-12-04",
-   "location": "서울 구로구",
-   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55483164",
-   "content": "사람인 '통번역' 검색 결과 공고.",
-   "source": "auto",
-   "id": "gh-62b5d3cce009",
-   "createdAt": "2026-11-13T23:49:46Z"
-  },
-  {
-   "dept": "trans",
-   "kind": "채용",
    "title": "[글나무] 독일어 MTPE 번역 프리랜서 모집(한-독)",
    "org": "글나무(주)",
    "deadline": "2026-12-06",
@@ -7479,19 +7466,6 @@
   {
    "dept": "trans",
    "kind": "채용",
-   "title": "[신입/경력] 번역 프로젝트 매니저(PM)",
-   "org": "(주)라이온코리아",
-   "deadline": "2026-12-04",
-   "location": "서울 금천구",
-   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55480785",
-   "content": "사람인 '통번역' 검색 결과 공고.",
-   "source": "auto",
-   "id": "gh-923d840eed4e",
-   "createdAt": "2026-11-13T23:49:46Z"
-  },
-  {
-   "dept": "trans",
-   "kind": "채용",
    "title": "[펄어비스] 게임 번역가 모집",
    "org": "(주)펄어비스",
    "deadline": "2027-01-11",
@@ -7518,19 +7492,6 @@
   {
    "dept": "trans",
    "kind": "채용",
-   "title": "[누빈트] 학술 번역가 모집 (한·일·중 영어 번역 · 프리랜서",
-   "org": "(주)누빈트",
-   "deadline": "2026-12-04",
-   "location": "경기 김포시",
-   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55481566",
-   "content": "사람인 '번역가' 검색 결과 공고.",
-   "source": "auto",
-   "id": "gh-c5cc286191b7",
-   "createdAt": "2026-11-13T23:49:46Z"
-  },
-  {
-   "dept": "trans",
-   "kind": "채용",
    "title": "게임 현지화 파트 번역/검수 - 한영/영한 번역 가능자 (계약직)",
    "org": "(주)게임덱스",
    "deadline": "",
@@ -7552,19 +7513,6 @@
    "content": "사람인 '번역가' 검색 결과 공고.",
    "source": "auto",
    "id": "gh-7ea7a00f9686",
-   "createdAt": "2026-11-13T23:49:46Z"
-  },
-  {
-   "dept": "trans",
-   "kind": "채용",
-   "title": "프리랜서 베트남어 번역가 채용",
-   "org": "(주)파이오컴",
-   "deadline": "2026-12-04",
-   "location": "서울 강남구",
-   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55485067",
-   "content": "사람인 '번역가' 검색 결과 공고.",
-   "source": "auto",
-   "id": "gh-ba3d4cdaab4f",
    "createdAt": "2026-11-13T23:49:46Z"
   },
   {
@@ -8103,19 +8051,6 @@
   {
    "dept": "culture",
    "kind": "채용",
-   "title": "국내 문화유산 & 박물관 해설 도슨트",
-   "org": "투어플레저",
-   "deadline": "2026-12-04",
-   "location": "서울 중구",
-   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55203617",
-   "content": "사람인 '학예사' 검색 결과 공고.",
-   "source": "auto",
-   "id": "gh-32f5630fc298",
-   "createdAt": "2026-11-13T23:49:46Z"
-  },
-  {
-   "dept": "culture",
-   "kind": "채용",
    "title": "(경력) 갤러리CNK(대구) 정규,계약직 큐레이터 모집 공고",
    "org": "갤러리 씨엔케이",
    "deadline": "2026-12-31",
@@ -8176,19 +8111,6 @@
    "content": "사람인 '학예사' 검색 결과 공고.",
    "source": "auto",
    "id": "gh-948cc11b0f00",
-   "createdAt": "2026-11-13T23:49:46Z"
-  },
-  {
-   "dept": "trans",
-   "kind": "채용",
-   "title": "[다우키움 계열사] 대만어 웹툰 현지화 관리 (PM) (경력 무관)",
-   "org": "(주)레진엔터테인먼트",
-   "deadline": "2026-12-04",
-   "location": "서울 성동구",
-   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55484779",
-   "content": "사람인 '현지화' 검색 결과 공고.",
-   "source": "auto",
-   "id": "gh-38b06db7b5fb",
    "createdAt": "2026-11-13T23:49:46Z"
   },
   {
@@ -9342,19 +9264,6 @@
    "salary": "15,000원(단위 미표기)"
   },
   {
-   "id": "auto-3d2a9f6107",
-   "dept": "all",
-   "kind": "채용",
-   "title": "CIEE 서울센터 Center Director 경력 채용",
-   "org": "씨아이이이사우스코리아유한회사",
-   "deadline": "2026-12-04",
-   "location": "서울 종로구",
-   "link": "https://www.saramin.co.kr/zf_user/search/recruit?searchword=CIEE%20%EC%84%9C%EC%9A%B8%EC%84%BC%ED%84%B0",
-   "content": "주요 업무: CIEE 서울센터장 (교육 프로그램 운영 총괄)\n자격 요건: 경력 10년 이상, 석사 이상\n근무 조건: 계약직, 서울 종로구 (마감 12/4)\n지원 방법: 홈페이지 지원",
-   "createdAt": "2026-11-13T09:20:25Z",
-   "source": "auto"
-  },
-  {
    "id": "auto-3c039f9300",
    "dept": "culture",
    "kind": "채용",
@@ -10101,19 +10010,6 @@
    "source": "auto"
   },
   {
-   "id": "auto-475654a73f",
-   "dept": "trans",
-   "kind": "채용",
-   "title": "학술 번역가 (한·일·중·영, 프리랜서)",
-   "org": "(주)누빈트",
-   "deadline": "2026-12-04",
-   "location": "경기 김포시",
-   "link": "https://www.saramin.co.kr/zf_user/search/recruit?searchword=%EB%88%84%EB%B9%88%ED%8A%B8%20%EB%B2%88%EC%97%AD",
-   "content": "주요 업무: 학술 번역(한·일·중·영)\n자격 요건: 경력무관, 학력무관\n근무 조건: 프리랜서, 경기 김포시",
-   "createdAt": "2026-11-13T03:20:59Z",
-   "source": "auto"
-  },
-  {
    "id": "auto-64cf3e4c85",
    "dept": "trans",
    "kind": "채용",
@@ -10124,19 +10020,6 @@
    "link": "https://www.saramin.co.kr/zf_user/search/recruit?searchword=%EA%B2%8C%EC%9E%84%EB%8D%B1%EC%8A%A4%20%EB%B2%88%EC%97%AD",
    "content": "주요 업무: 게임 번역·현지화(영어·중국어·스페인어·포르투갈어 등)\n자격 요건: 경력무관, 학력무관\n근무 조건: 프리랜서, 경기 성남시 중원구\n지원 마감: 상시채용",
    "createdAt": "2026-11-13T03:20:58Z",
-   "source": "auto"
-  },
-  {
-   "id": "auto-65eb57dda3",
-   "dept": "trans",
-   "kind": "채용",
-   "title": "프리랜서 베트남어 번역가",
-   "org": "(주)파이오컴",
-   "deadline": "2026-12-04",
-   "location": "서울 강남구",
-   "link": "https://www.saramin.co.kr/zf_user/search/recruit?searchword=%ED%8C%8C%EC%9D%B4%EC%98%A4%EC%BB%B4%20%EB%B2%88%EC%97%AD",
-   "content": "주요 업무: 베트남어 번역(무역업)\n자격 요건: 경력 무관, 고졸 이상\n근무 조건: 프리랜서, 서울 강남구",
-   "createdAt": "2026-11-13T03:20:57Z",
    "source": "auto"
   },
   {
