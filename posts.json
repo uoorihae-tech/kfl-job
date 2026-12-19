@@ -1,6 +1,58 @@
 {
- "updatedAt": "2026-12-19T02:13:14Z",
+ "updatedAt": "2026-12-19T14:59:15Z",
  "posts": [
+  {
+   "dept": "trans",
+   "kind": "채용",
+   "title": "[치과] 중국 SNS·마케팅 관리 및 환자 통역 담당 선생님",
+   "org": "최앤이치과의원",
+   "deadline": "2026-12-31",
+   "location": "서울 중구",
+   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55876924",
+   "content": "사람인 '한국어 강사' 검색 결과 공고.",
+   "source": "auto",
+   "id": "gh-0ad618b659ff",
+   "createdAt": "2026-12-19T14:59:15Z"
+  },
+  {
+   "dept": "trans",
+   "kind": "채용",
+   "title": "(주)빅크래프트 (일본어)통역/CS 아르바이트",
+   "org": "(주)빅크래프트",
+   "deadline": "2027-01-16",
+   "location": "서울 강남구",
+   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55870794",
+   "content": "사람인 '번역가' 검색 결과 공고.",
+   "source": "auto",
+   "id": "gh-7ce4ec1b4248",
+   "createdAt": "2026-12-19T14:59:15Z"
+  },
+  {
+   "dept": "trans",
+   "kind": "채용",
+   "title": "[중국or일본or영어]외국인고객 담당자(통역/코디/마케터 중선택)",
+   "org": "셀리타의원",
+   "deadline": "2027-01-18",
+   "location": "부산 부산진구",
+   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55885621",
+   "content": "사람인 '의료통역' 검색 결과 공고.",
+   "source": "auto",
+   "id": "gh-83a3f4f4cd89",
+   "createdAt": "2026-12-19T14:59:15Z"
+  },
+  {
+   "dept": "trans",
+   "kind": "채용",
+   "title": "[줌면접가능][기숙사/비자] 성형외과 일본팀 통역/일본어 코디",
+   "org": "기린성형외과의원",
+   "deadline": "2027-01-15",
+   "location": "서울 서초구",
+   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55860049",
+   "content": "사람인 '의료통역' 검색 결과 공고.",
+   "source": "auto",
+   "id": "gh-43858f1e7500",
+   "createdAt": "2026-12-19T14:59:15Z"
+  },
   {
    "dept": "trans",
    "kind": "채용",
