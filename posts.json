@@ -1,6 +1,71 @@
 {
- "updatedAt": "2026-12-18T15:46:36Z",
+ "updatedAt": "2026-12-19T02:13:14Z",
  "posts": [
+  {
+   "dept": "trans",
+   "kind": "채용",
+   "title": "[라벨라컴퍼니]2027년 다국어 통번역사채용(모든 언어 지원가능)",
+   "org": "라벨라컴퍼니",
+   "deadline": "2027-02-17",
+   "location": "대전 유성구",
+   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55884596",
+   "content": "사람인 '통번역' 검색 결과 공고.",
+   "source": "auto",
+   "id": "gh-065b417d0a57",
+   "createdAt": "2026-12-19T02:13:14Z"
+  },
+  {
+   "dept": "trans",
+   "kind": "채용",
+   "title": "태국어 재택 번역프리랜서 모집",
+   "org": "(주)애즈커넥트",
+   "deadline": "",
+   "location": "서울 강서구",
+   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55878924",
+   "content": "사람인 '통번역' 검색 결과 공고.",
+   "source": "auto",
+   "id": "gh-cbbde01d1a8b",
+   "createdAt": "2026-12-19T02:13:14Z"
+  },
+  {
+   "dept": "culture",
+   "kind": "채용",
+   "title": "학예팀 채용(신입~2년 미만 경력)",
+   "org": "(주)오픈갤러리",
+   "deadline": "2026-12-21",
+   "location": "서울 성동구",
+   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55869943",
+   "content": "사람인 '학예사' 검색 결과 공고.",
+   "source": "auto",
+   "id": "gh-bd1a356c3c62",
+   "createdAt": "2026-12-19T02:13:14Z"
+  },
+  {
+   "dept": "culture",
+   "kind": "채용",
+   "title": "영은미술관 '큐레이터' 모집 공고",
+   "org": "(재단법인)대유문화재단(영은미술관)",
+   "deadline": "2026-12-29",
+   "location": "경기 광주시",
+   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55883615",
+   "content": "사람인 '학예사' 검색 결과 공고.",
+   "source": "auto",
+   "id": "gh-78df04f8a9ae",
+   "createdAt": "2026-12-19T02:13:14Z"
+  },
+  {
+   "dept": "culture",
+   "kind": "채용",
+   "title": "영은미술관 '예비학예인력' 모집 공고",
+   "org": "(재단법인)대유문화재단(영은미술관)",
+   "deadline": "2026-12-26",
+   "location": "경기 광주시",
+   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55883616",
+   "content": "사람인 '학예사' 검색 결과 공고.",
+   "source": "auto",
+   "id": "gh-6613277d540e",
+   "createdAt": "2026-12-19T02:13:14Z"
+  },
   {
    "dept": "trans",
    "kind": "채용",
