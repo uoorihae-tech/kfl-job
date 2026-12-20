@@ -1,6 +1,45 @@
 {
- "updatedAt": "2026-12-19T14:59:15Z",
+ "updatedAt": "2026-12-20T01:56:16Z",
  "posts": [
+  {
+   "dept": "trans",
+   "kind": "채용",
+   "title": "[재택/프리랜서] 영어 비즈니스 통역사 모집 (미국 Zoom 미팅)",
+   "org": "라포르르 크리에이티브",
+   "deadline": "2027-01-10",
+   "location": "제주 서귀포시",
+   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55821213",
+   "content": "사람인 '번역가' 검색 결과 공고.",
+   "source": "auto",
+   "id": "gh-c7eda9ad25ae",
+   "createdAt": "2026-12-20T01:56:16Z"
+  },
+  {
+   "dept": "trans",
+   "kind": "채용",
+   "title": "고객안내 및 일본어통역 모집",
+   "org": "라인뷰티",
+   "deadline": "2027-01-18",
+   "location": "서울 서초구",
+   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55886787",
+   "content": "사람인 '의료통역' 검색 결과 공고.",
+   "source": "auto",
+   "id": "gh-31117702bdec",
+   "createdAt": "2026-12-20T01:56:16Z"
+  },
+  {
+   "dept": "trans",
+   "kind": "채용",
+   "title": "[강남역/약국/일본어] 일본어 통역직원 모십니다",
+   "org": "강남레디영약국",
+   "deadline": "2026-12-20",
+   "location": "서울 서초구",
+   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55631787",
+   "content": "사람인 '의료통역' 검색 결과 공고.",
+   "source": "auto",
+   "id": "gh-caa0b846c633",
+   "createdAt": "2026-12-20T01:56:16Z"
+  },
   {
    "dept": "trans",
    "kind": "채용",
@@ -4801,19 +4840,6 @@
   {
    "dept": "culture",
    "kind": "채용",
-   "title": "(재)두양문화재단 이함미술관 학예사 채용공고",
-   "org": "재단법인 두양문화재단",
-   "deadline": "2026-12-05",
-   "location": "경기 양평군",
-   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55680580",
-   "content": "사람인 '학예사' 검색 결과 공고.",
-   "source": "auto",
-   "id": "gh-1d66bd36143f",
-   "createdAt": "2026-11-26T10:22:12Z"
-  },
-  {
-   "dept": "culture",
-   "kind": "채용",
    "title": "[풀짚공예박물관] 2027년 학예인력 채용 공고 (기간제)",
    "org": "풀짚공예박물관",
    "deadline": "",
@@ -8207,19 +8233,6 @@
   {
    "dept": "culture",
    "kind": "채용",
-   "title": "[제네시스 청주 전시관] 큐레이터 채용(고객 경험 관리/응대)",
-   "org": "(주)지컴",
-   "deadline": "2026-12-05",
-   "location": "충북 청주시 흥덕구",
-   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55496442",
-   "content": "사람인 '학예사' 검색 결과 공고.",
-   "source": "auto",
-   "id": "gh-7e0a3a87ff96",
-   "createdAt": "2026-11-13T23:49:46Z"
-  },
-  {
-   "dept": "culture",
-   "kind": "채용",
    "title": "[Perfumer H] 향수 큐레이터(정규직 전환형 계약직)",
    "org": "(주)SIMPAC",
    "deadline": "2026-12-11",
@@ -10435,20 +10448,6 @@
    "createdAt": "2026-11-13T03:20:06Z",
    "source": "auto",
    "salary": "시급 40,000원"
-  },
-  {
-   "id": "auto-a4996baa7f",
-   "dept": "edu",
-   "kind": "채용",
-   "title": "롤링코리아 한국어 캠퍼스 외국인 대상 한국어강사 채용",
-   "org": "㈜롤링",
-   "deadline": "",
-   "location": "서울 마포구",
-   "link": "https://www.jobkorea.co.kr/Recruit/GI_Read/50070668",
-   "content": "자격 요건: 경력무관, 초대졸 이상(졸업예정자 가능)\n근무 조건: 프리랜서, 월~금 09:30~13:30(오후 수업 추가 가능)\n근무지: 서울 마포구 서교동\n지원 방법: 잡코리아 즉시지원(잡코리아 이력서 양식)",
-   "createdAt": "2026-11-13T03:20:05Z",
-   "source": "auto",
-   "salary": "회사내규에 따름(면접 후 결정)"
   }
  ]
 }
