@@ -1,6 +1,45 @@
 {
- "updatedAt": "2026-12-20T01:56:16Z",
+ "updatedAt": "2026-12-20T15:15:08Z",
  "posts": [
+  {
+   "dept": "trans",
+   "kind": "채용",
+   "title": "필리핀어 재택 번역프리랜서 모집",
+   "org": "(주)애즈커넥트",
+   "deadline": "",
+   "location": "서울 강서구",
+   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55632995",
+   "content": "사람인 '통번역' 검색 결과 공고.",
+   "source": "auto",
+   "id": "gh-bd28837abe2f",
+   "createdAt": "2026-12-20T15:15:08Z"
+  },
+  {
+   "dept": "culture",
+   "kind": "채용",
+   "title": "[제네시스 청주 전시관] 큐레이터 채용(고객 경험 관리/응대)",
+   "org": "(주)지컴",
+   "deadline": "2027-01-03",
+   "location": "충북 청주시 흥덕구",
+   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55752028",
+   "content": "사람인 '학예사' 검색 결과 공고.",
+   "source": "auto",
+   "id": "gh-7e0a3a87ff96",
+   "createdAt": "2026-12-20T15:15:08Z"
+  },
+  {
+   "dept": "trans",
+   "kind": "채용",
+   "title": "[NC][단기계약직][AION2] 게임 현지화 포르투갈어(브라질) 번역 / 검수",
+   "org": "",
+   "deadline": "",
+   "location": "",
+   "link": "https://www.jobkorea.co.kr/Recruit/GI_Read/50567415",
+   "content": "잡코리아 '번역' 검색 결과 공고.",
+   "source": "auto",
+   "id": "gh-b07627c4a839",
+   "createdAt": "2026-12-20T15:15:08Z"
+  },
   {
    "dept": "trans",
    "kind": "채용",
@@ -4710,19 +4749,6 @@
   {
    "dept": "trans",
    "kind": "채용",
-   "title": "PTSGI [마케팅 및 미용 분야] 한일 프리랜서 번역사 모집",
-   "org": "피티에스그룹인터내셔널(유) 한국지사",
-   "deadline": "2026-12-06",
-   "location": "서울 강남구",
-   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55508864",
-   "content": "사람인 '번역가' 검색 결과 공고.",
-   "source": "auto",
-   "id": "gh-61f58f001f44",
-   "createdAt": "2026-11-27T00:07:23Z"
-  },
-  {
-   "dept": "trans",
-   "kind": "채용",
    "title": "뷰티스톤의원 합정점 피부과 중어 통역 -시급1.3~",
    "org": "뷰티스톤의원",
    "deadline": "2026-12-26",
@@ -4877,19 +4903,6 @@
    "createdAt": "2026-11-25T23:58:51Z"
   },
   {
-   "dept": "culture",
-   "kind": "채용",
-   "title": "[계약직] 로컬딥다이브 거점 운영매니저&여행큐레이터 채용",
-   "org": "(주)소소로컬",
-   "deadline": "2026-12-06",
-   "location": "제주 서귀포시",
-   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55675183",
-   "content": "사람인 '학예사' 검색 결과 공고.",
-   "source": "auto",
-   "id": "gh-0832f03db922",
-   "createdAt": "2026-11-25T23:58:51Z"
-  },
-  {
    "dept": "trans",
    "kind": "채용",
    "title": "플레저성형외과의원 영어 통역 코디네이터를 찾고 있어요",
@@ -4939,19 +4952,6 @@
    "content": "사람인 '통번역' 검색 결과 공고.",
    "source": "auto",
    "id": "gh-ce1fa9fd3fc6",
-   "createdAt": "2026-11-25T10:21:51Z"
-  },
-  {
-   "dept": "trans",
-   "kind": "인턴",
-   "title": "[플리토] 일본어 번역·리뷰 인턴 채용",
-   "org": "(주)플리토",
-   "deadline": "2026-12-06",
-   "location": "서울 강남구",
-   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55669558",
-   "content": "사람인 '통번역' 검색 결과 공고.",
-   "source": "auto",
-   "id": "gh-c678a5675d73",
    "createdAt": "2026-11-25T10:21:51Z"
   },
   {
@@ -5230,19 +5230,6 @@
   {
    "dept": "culture",
    "kind": "채용",
-   "title": "[한화문화재단 / 퐁피두센터 한화] 어시스턴트 큐레이터 채용",
-   "org": "(재)한화문화재단",
-   "deadline": "2026-12-06",
-   "location": "서울 영등포구",
-   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55657862",
-   "content": "사람인 '학예사' 검색 결과 공고.",
-   "source": "auto",
-   "id": "gh-60c5a134c337",
-   "createdAt": "2026-11-24T10:21:16Z"
-  },
-  {
-   "dept": "culture",
-   "kind": "채용",
    "title": "숭실대 한국기독교박물관 학예팀 계약직원(휴직 대체)모집",
    "org": "(학)숭실대학교",
    "deadline": "",
@@ -5317,32 +5304,6 @@
    "source": "auto",
    "id": "gh-461c3bf22333",
    "createdAt": "2026-11-23T23:59:50Z"
-  },
-  {
-   "dept": "trans",
-   "kind": "채용",
-   "title": "[중국어] 지마켓 중국 통번역사 채용공고(12월 6일 23:59 마감)",
-   "org": "지마켓",
-   "deadline": "2026-12-06",
-   "location": "",
-   "link": "https://erits.ewha.ac.kr/erits/notice/employment.do?mode=view&articleNo=803674&article.offset=0&articleLimit=10",
-   "content": "이화여대 통역번역연구소 채용게시판 공고.",
-   "source": "auto",
-   "id": "gh-f5d2171ec264",
-   "createdAt": "2026-11-23T10:23:32Z"
-  },
-  {
-   "dept": "trans",
-   "kind": "채용",
-   "title": "[영어] 지마켓 영어 통번역사 채용공고(12월 6일 23:59 마감)",
-   "org": "지마켓",
-   "deadline": "2026-12-06",
-   "location": "",
-   "link": "https://erits.ewha.ac.kr/erits/notice/employment.do?mode=view&articleNo=803671&article.offset=0&articleLimit=10",
-   "content": "이화여대 통역번역연구소 채용게시판 공고.",
-   "source": "auto",
-   "id": "gh-f4ef3c4fd6d8",
-   "createdAt": "2026-11-23T10:23:32Z"
   },
   {
    "dept": "edu",
@@ -5997,19 +5958,6 @@
   {
    "dept": "trans",
    "kind": "채용",
-   "title": "[영어 검수] 영어번역 웹소설 검수 프리랜서 채용",
-   "org": "(주)인피닉션",
-   "deadline": "2026-12-06",
-   "location": "서울 마포구",
-   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55508947",
-   "content": "사람인 '현지화' 검색 결과 공고.",
-   "source": "auto",
-   "id": "gh-92225d5f3dbe",
-   "createdAt": "2026-11-18T23:59:07Z"
-  },
-  {
-   "dept": "trans",
-   "kind": "채용",
    "title": "외국인 통번역사 기간제 채용",
    "org": "",
    "deadline": "",
@@ -6174,19 +6122,6 @@
    "content": "사람인 '통번역' 검색 결과 공고.",
    "source": "auto",
    "id": "gh-06185d12813d",
-   "createdAt": "2026-11-17T23:58:11Z"
-  },
-  {
-   "dept": "trans",
-   "kind": "채용",
-   "title": "통번역 비즈니스 미팅 국내해외 및 PJ PM 업무수행 평택근무",
-   "org": "(주)에스엘테크",
-   "deadline": "2026-12-06",
-   "location": "경북 구미시",
-   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55586461",
-   "content": "사람인 '통번역' 검색 결과 공고.",
-   "source": "auto",
-   "id": "gh-f8c102239b7b",
    "createdAt": "2026-11-17T23:58:11Z"
   },
   {
@@ -7396,58 +7331,6 @@
    "content": "사람인 '통번역' 검색 결과 공고.",
    "source": "auto",
    "id": "gh-15e499614242",
-   "createdAt": "2026-11-13T23:49:46Z"
-  },
-  {
-   "dept": "trans",
-   "kind": "채용",
-   "title": "[글나무] 독일어 MTPE 번역 프리랜서 모집(한-독)",
-   "org": "글나무(주)",
-   "deadline": "2026-12-06",
-   "location": "서울 종로구",
-   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55502926",
-   "content": "사람인 '통번역' 검색 결과 공고.",
-   "source": "auto",
-   "id": "gh-e22aaf0cfd70",
-   "createdAt": "2026-11-13T23:49:46Z"
-  },
-  {
-   "dept": "trans",
-   "kind": "채용",
-   "title": "[글나무] 스페인어 MTPE 번역 프리랜서 모집(한-서)",
-   "org": "글나무(주)",
-   "deadline": "2026-12-06",
-   "location": "서울 종로구",
-   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55502591",
-   "content": "사람인 '통번역' 검색 결과 공고.",
-   "source": "auto",
-   "id": "gh-37198cd81fee",
-   "createdAt": "2026-11-13T23:49:46Z"
-  },
-  {
-   "dept": "trans",
-   "kind": "채용",
-   "title": "[글나무] 프랑스어 MTPE 번역 프리랜서 모집(한-불)",
-   "org": "글나무(주)",
-   "deadline": "2026-12-06",
-   "location": "서울 종로구",
-   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55501959",
-   "content": "사람인 '통번역' 검색 결과 공고.",
-   "source": "auto",
-   "id": "gh-042f3f850dab",
-   "createdAt": "2026-11-13T23:49:46Z"
-  },
-  {
-   "dept": "trans",
-   "kind": "채용",
-   "title": "[글나무] 러시아어 MTPE 번역 프리랜서 모집(한-노)",
-   "org": "글나무(주)",
-   "deadline": "2026-12-06",
-   "location": "서울 종로구",
-   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55502837",
-   "content": "사람인 '통번역' 검색 결과 공고.",
-   "source": "auto",
-   "id": "gh-a7f0464ab2d4",
    "createdAt": "2026-11-13T23:49:46Z"
   },
   {
@@ -9272,19 +9155,6 @@
    "source": "auto"
   },
   {
-   "id": "auto-955df14929",
-   "dept": "trans",
-   "kind": "채용",
-   "title": "[게임] 이탈리아어 번역사 모집",
-   "org": "(주)라이온브리지테크놀로지스코리아",
-   "deadline": "2026-12-06",
-   "location": "서울 마포구",
-   "link": "https://www.saramin.co.kr/zf_user/search/recruit?searchword=%EB%9D%BC%EC%9D%B4%EC%98%A8%EB%B8%8C%EB%A6%AC%EC%A7%80%20%EB%B2%88%EC%97%AD%EC%82%AC",
-   "content": "주요 업무: 게임 현지화 이탈리아어 번역(영어 기반)\n자격 요건: 경력 2년 이상, 4년제 대졸 이상\n근무 조건: 프리랜서(재택 가능), 서울 마포구",
-   "createdAt": "2026-11-13T09:20:25Z",
-   "source": "auto"
-  },
-  {
    "id": "auto-f6b6173cb0",
    "dept": "trans",
    "kind": "채용",
@@ -10322,20 +10192,6 @@
    "content": "주요 업무: 1:1 오프라인 한국어 수업(수 오후·토 오전, 한국인 강사)\n자격 요건: 경력 3년 이상, 대졸 이상\n근무 조건: 프리랜서, 서울 강남구",
    "createdAt": "2026-11-13T03:20:19Z",
    "source": "auto"
-  },
-  {
-   "id": "auto-0e13693c28",
-   "dept": "edu",
-   "kind": "채용",
-   "title": "[평일 저녁·토요일] 한국어 신입 강사 모집",
-   "org": "윈터한국어교육센터",
-   "deadline": "2026-12-06",
-   "location": "서울 마포구",
-   "link": "https://www.jobkorea.co.kr/Recruit/GI_Read/50140040",
-   "content": "자격 요건: 신입, 대졸 이상(졸업예정자 가능), 우대: 영어·일본어·중국어 가능자\n근무 조건: 프리랜서, 근무시간 협의, 서울 마포구 동교동\n지원 방법: 잡코리아 즉시지원(잡코리아 이력서 양식)",
-   "createdAt": "2026-11-13T03:20:17Z",
-   "source": "auto",
-   "salary": "회사내규에 따름(면접 후 결정)"
   },
   {
    "id": "auto-8504c09dd2",
