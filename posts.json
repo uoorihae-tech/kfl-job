@@ -1,6 +1,71 @@
 {
- "updatedAt": "2026-12-20T15:15:08Z",
+ "updatedAt": "2026-12-21T02:07:02Z",
  "posts": [
+  {
+   "dept": "edu",
+   "kind": "채용",
+   "title": "경성대학교 계약직 신규채용(언어교육센터 한국어교육 전문직원)",
+   "org": "경성대학교",
+   "deadline": "2026-12-30",
+   "location": "부산 남구",
+   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55890644",
+   "content": "사람인 '한국어교원' 검색 결과 공고.",
+   "source": "auto",
+   "id": "gh-10e11381810b",
+   "createdAt": "2026-12-21T02:07:02Z"
+  },
+  {
+   "dept": "trans",
+   "kind": "채용",
+   "title": "통번역 비즈니스 미팅 국내해외 및 PJ PM 업무수행 평택근무",
+   "org": "(주)에스엘테크",
+   "deadline": "2027-01-15",
+   "location": "경북 구미시",
+   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55586461",
+   "content": "사람인 '통번역' 검색 결과 공고.",
+   "source": "auto",
+   "id": "gh-f8c102239b7b",
+   "createdAt": "2026-12-21T02:07:02Z"
+  },
+  {
+   "dept": "trans",
+   "kind": "채용",
+   "title": "[플랜에스의원 명동점] (주3일) 일본어 통역 코디네이터 채용",
+   "org": "플랜에스의원(명동점)",
+   "deadline": "",
+   "location": "서울 중구",
+   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55757613",
+   "content": "사람인 '의료통역' 검색 결과 공고.",
+   "source": "auto",
+   "id": "gh-a4225dc6cd9a",
+   "createdAt": "2026-12-21T02:07:02Z"
+  },
+  {
+   "dept": "trans",
+   "kind": "채용",
+   "title": "대기업 온라인쇼핑몰(IT시스템)관제 및 중국어 기술 통역사 모집",
+   "org": "(주)테닛",
+   "deadline": "2027-02-05",
+   "location": "서울 성동구",
+   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55778025",
+   "content": "사람인 '관광통역안내사' 검색 결과 공고.",
+   "source": "auto",
+   "id": "gh-d3ab17b6ad14",
+   "createdAt": "2026-12-21T02:07:02Z"
+  },
+  {
+   "dept": "all",
+   "kind": "채용",
+   "title": "명지대학교 국제교류처 계약직원(외국인 학부생 관리)",
+   "org": "명지대학교",
+   "deadline": "2027-01-06",
+   "location": "서울 서대문구",
+   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55869688",
+   "content": "사람인 '국제교류' 검색 결과 공고.",
+   "source": "auto",
+   "id": "gh-5c8f6a3f1bd7",
+   "createdAt": "2026-12-21T02:07:02Z"
+  },
   {
    "dept": "trans",
    "kind": "채용",
