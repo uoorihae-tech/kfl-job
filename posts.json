@@ -1,6 +1,97 @@
 {
- "updatedAt": "2026-12-23T03:20:24Z",
+ "updatedAt": "2026-12-23T16:37:55Z",
  "posts": [
+  {
+   "dept": "edu",
+   "kind": "채용",
+   "title": "[AI한국어 전문가] AI한국어 평가 전문가, 한국어교원",
+   "org": "(주)데이터트리",
+   "deadline": "2027-01-21",
+   "location": "서울 금천구",
+   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55905947",
+   "content": "사람인 '한국어교원' 검색 결과 공고.",
+   "source": "auto",
+   "id": "gh-ee53ff2710ea",
+   "createdAt": "2026-12-23T16:37:55Z"
+  },
+  {
+   "dept": "trans",
+   "kind": "채용",
+   "title": "[대구] 삼성계열사 영어 통번역가 채용",
+   "org": "스탭스(주)",
+   "deadline": "2027-01-06",
+   "location": "대구 수성구",
+   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55906893",
+   "content": "사람인 '통번역' 검색 결과 공고.",
+   "source": "auto",
+   "id": "gh-7883cc14cd29",
+   "createdAt": "2026-12-23T16:37:55Z"
+  },
+  {
+   "dept": "trans",
+   "kind": "채용",
+   "title": "일본어 통번역( 일본계 기업 ) (신입, 경력)",
+   "org": "(주)메타써치",
+   "deadline": "2027-01-06",
+   "location": "서울 마포구",
+   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55911469",
+   "content": "사람인 '통번역' 검색 결과 공고.",
+   "source": "auto",
+   "id": "gh-0446c273fb2b",
+   "createdAt": "2026-12-23T16:37:55Z"
+  },
+  {
+   "dept": "trans",
+   "kind": "채용",
+   "title": "[재택근무] 한국어 - 영어 의료 통역사 모집",
+   "org": "LANGUAGE TALENT SOLUTIONS",
+   "deadline": "2027-01-02",
+   "location": "아시아·중동 말레이시아",
+   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55879820",
+   "content": "사람인 '의료통역' 검색 결과 공고.",
+   "source": "auto",
+   "id": "gh-1b68af2ad6eb",
+   "createdAt": "2026-12-23T16:37:55Z"
+  },
+  {
+   "dept": "trans",
+   "kind": "채용",
+   "title": "[루시드치과의원] 영미권 환자 통역/마케팅 담당자 채용",
+   "org": "루시드치과의원",
+   "deadline": "2027-01-22",
+   "location": "서울 강남구",
+   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55914691",
+   "content": "사람인 '의료통역' 검색 결과 공고.",
+   "source": "auto",
+   "id": "gh-46b3dda5eb87",
+   "createdAt": "2026-12-23T16:37:55Z"
+  },
+  {
+   "dept": "trans",
+   "kind": "채용",
+   "title": "[번역/단기/재택] 베트남어 홈페이지내용 번역 및 감수",
+   "org": "피앤알커뮤니케이션(주)",
+   "deadline": "2026-12-28",
+   "location": "서울 서대문구",
+   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55915099",
+   "content": "사람인 '의료통역' 검색 결과 공고.",
+   "source": "auto",
+   "id": "gh-6bdab6ec82be",
+   "createdAt": "2026-12-23T16:37:55Z"
+  },
+  {
+   "dept": "trans",
+   "kind": "채용",
+   "title": "행정사 사무소 네팔/인도네시아 직원 모집(통번역, 바이럴 마케팅, 상담)",
+   "org": "",
+   "deadline": "",
+   "location": "",
+   "link": "https://www.jobkorea.co.kr/Recruit/GI_Read/50580352",
+   "content": "잡코리아 '통번역' 검색 결과 공고.",
+   "source": "auto",
+   "id": "gh-e4692e6accbe",
+   "createdAt": "2026-12-23T16:37:55Z"
+  },
   {
    "dept": "edu",
    "kind": "채용",
@@ -4410,19 +4501,6 @@
   },
   {
    "dept": "trans",
-   "kind": "인턴",
-   "title": "대만 LINE WORKS 현지화 및 사업 지원 (체험형 인턴)",
-   "org": "네이버클라우드(주)",
-   "deadline": "2026-12-09",
-   "location": "경기 성남시 분당구",
-   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55728999",
-   "content": "사람인 '현지화' 검색 결과 공고.",
-   "source": "auto",
-   "id": "gh-0a223cb3d1c6",
-   "createdAt": "2026-12-03T01:10:12Z"
-  },
-  {
-   "dept": "trans",
    "kind": "채용",
    "title": "시청역 치과 일본환자관련 일본어통번역 일본인만 가능/12월초(단기알바)",
    "org": "",
@@ -4562,19 +4640,6 @@
    "content": "사람인 '국제교류' 검색 결과 공고.",
    "source": "auto",
    "id": "gh-1bca3dcfa8af",
-   "createdAt": "2026-12-02T11:26:59Z"
-  },
-  {
-   "dept": "all",
-   "kind": "채용",
-   "title": "[김해대학교] 국제교류원 신규 직원 채용 공고",
-   "org": "김해대학교",
-   "deadline": "2026-12-09",
-   "location": "경남 김해시",
-   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55731521",
-   "content": "사람인 '국제교류' 검색 결과 공고.",
-   "source": "auto",
-   "id": "gh-9396780e6ae5",
    "createdAt": "2026-12-02T11:26:59Z"
   },
   {
@@ -4929,19 +4994,6 @@
    "createdAt": "2026-12-01T00:02:57Z"
   },
   {
-   "dept": "trans",
-   "kind": "채용",
-   "title": "(주)프로써치코리아에서 중국어 통역·중국 게임 시장 리서치 담당자를 찾아요",
-   "org": "(주)프로써치코리아",
-   "deadline": "2026-12-09",
-   "location": "서울 강남구",
-   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55708250",
-   "content": "사람인 '관광통역안내사' 검색 결과 공고.",
-   "source": "auto",
-   "id": "gh-b743279e5e13",
-   "createdAt": "2026-12-01T00:02:57Z"
-  },
-  {
    "dept": "culture",
    "kind": "채용",
    "title": "[미지의] 바리스타 / 큐레이터 / 홀 서버 / 아르바이트",
@@ -5148,19 +5200,6 @@
    "source": "auto",
    "id": "gh-1b97a1cefa55",
    "createdAt": "2026-11-30T10:36:38Z"
-  },
-  {
-   "dept": "trans",
-   "kind": "채용",
-   "title": "ERP 중국어 통번역 경력 모집",
-   "org": "지음커뮤니스",
-   "deadline": "2026-12-09",
-   "location": "서울 중구",
-   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55525693",
-   "content": "사람인 '통번역' 검색 결과 공고.",
-   "source": "auto",
-   "id": "gh-c1fec9c0b719",
-   "createdAt": "2026-11-29T23:57:52Z"
   },
   {
    "dept": "trans",
@@ -7154,19 +7193,6 @@
   {
    "dept": "all",
    "kind": "채용",
-   "title": "[한국국제교류원] 캐나다 이민·비자 컨설팅 및 고객관리 정규직",
-   "org": "(주)한국국제교류원",
-   "deadline": "2026-12-09",
-   "location": "서울 서초구",
-   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55519939",
-   "content": "사람인 '국제교류' 검색 결과 공고.",
-   "source": "auto",
-   "id": "gh-11e5cd8f8c3c",
-   "createdAt": "2026-11-16T10:45:58Z"
-  },
-  {
-   "dept": "all",
-   "kind": "채용",
    "title": "[한국국제교류원] 법률·행정사무 및 이민수속 지원 담당자 채용",
    "org": "(주)한국국제교류원",
    "deadline": "2026-12-16",
@@ -7319,19 +7345,6 @@
    "source": "auto",
    "id": "gh-522f732b0d67",
    "createdAt": "2026-11-15T23:54:57Z"
-  },
-  {
-   "dept": "edu",
-   "kind": "채용",
-   "title": "마이코리안과 함께 할 한국어 선생님을 모집합니다.",
-   "org": "마이코리안",
-   "deadline": "2026-12-09",
-   "location": "서울 마포구",
-   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55249769",
-   "content": "사람인 '한국어교원' 검색 결과 공고.",
-   "source": "auto",
-   "id": "gh-a8a3c3d67d1f",
-   "createdAt": "2026-11-15T09:56:02Z"
   },
   {
    "dept": "edu",
@@ -7864,19 +7877,6 @@
    "content": "이화여대 통역번역연구소 채용게시판 공고.",
    "source": "auto",
    "id": "gh-f49103cc2dd8",
-   "createdAt": "2026-11-13T23:49:46Z"
-  },
-  {
-   "dept": "trans",
-   "kind": "채용",
-   "title": "[일본어] LINE통번역사 채용공고(12월 9일 자정 마감)",
-   "org": "LINE통번역사",
-   "deadline": "2026-12-09",
-   "location": "",
-   "link": "https://erits.ewha.ac.kr/erits/notice/employment.do?mode=view&articleNo=802839&article.offset=0&articleLimit=10",
-   "content": "이화여대 통역번역연구소 채용게시판 공고.",
-   "source": "auto",
-   "id": "gh-242f16d1e6f3",
    "createdAt": "2026-11-13T23:49:46Z"
   },
   {
@@ -8571,19 +8571,6 @@
   {
    "dept": "trans",
    "kind": "채용",
-   "title": "일본 - 병원 의료 통역 및 마케터 (부산)",
-   "org": "주식회사 이레마케팅 부산관리본부",
-   "deadline": "2026-12-09",
-   "location": "부산 부산진구",
-   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55249792",
-   "content": "사람인 '의료통역' 검색 결과 공고.",
-   "source": "auto",
-   "id": "gh-a9f774d29d5a",
-   "createdAt": "2026-11-13T23:49:46Z"
-  },
-  {
-   "dept": "trans",
-   "kind": "채용",
    "title": "성형 의료 일본인 대상 상담 통역 일본어 상담실장",
    "org": "뮤토",
    "deadline": "",
@@ -8644,19 +8631,6 @@
    "content": "사람인 '의료통역' 검색 결과 공고.",
    "source": "auto",
    "id": "gh-0822f382f5ac",
-   "createdAt": "2026-11-13T23:49:46Z"
-  },
-  {
-   "dept": "trans",
-   "kind": "채용",
-   "title": "[영어/중국어 통역팀] VIP 병원 통역 모집",
-   "org": "(주)제이앤에스홀딩스",
-   "deadline": "2026-12-09",
-   "location": "서울 강남구",
-   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55517793",
-   "content": "사람인 '의료통역' 검색 결과 공고.",
-   "source": "auto",
-   "id": "gh-95ce0dd37e08",
    "createdAt": "2026-11-13T23:49:46Z"
   },
   {
