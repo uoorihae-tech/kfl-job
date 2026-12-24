@@ -1,6 +1,84 @@
 {
- "updatedAt": "2026-12-23T16:37:55Z",
+ "updatedAt": "2026-12-24T03:16:18Z",
  "posts": [
+  {
+   "dept": "edu",
+   "kind": "채용",
+   "title": "[고려대학교 한국어센터] 2027년 2~3월 특별과정 예비 강사 모집(인력풀 등록)",
+   "org": "고려대학교 한국어센터",
+   "deadline": "2027-01-10",
+   "location": "",
+   "link": "https://nuri.iksi.or.kr/front/bbs/korlecturer/layout71/list.do",
+   "content": "누리-세종학당 '한국어 교원 모집' 게시판 공고.",
+   "source": "auto",
+   "id": "gh-e70aba0c6bad",
+   "createdAt": "2026-12-24T03:16:18Z"
+  },
+  {
+   "dept": "trans",
+   "kind": "채용",
+   "title": "ERP 중국어 통번역 경력 모집",
+   "org": "지음커뮤니스",
+   "deadline": "2027-01-08",
+   "location": "서울 중구",
+   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55525693",
+   "content": "사람인 '통번역' 검색 결과 공고.",
+   "source": "auto",
+   "id": "gh-c1fec9c0b719",
+   "createdAt": "2026-12-24T03:16:18Z"
+  },
+  {
+   "dept": "trans",
+   "kind": "채용",
+   "title": "홍보(영업)/통번역/송무/마케팅 담당 중국 직원 채용합니다",
+   "org": "아이엔티(INT)파트너스법률사무소",
+   "deadline": "2027-01-23",
+   "location": "서울 양천구",
+   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55922047",
+   "content": "사람인 '통번역' 검색 결과 공고.",
+   "source": "auto",
+   "id": "gh-7700a6746c4f",
+   "createdAt": "2026-12-24T03:16:18Z"
+  },
+  {
+   "dept": "trans",
+   "kind": "채용",
+   "title": "청담동 프라이빗 피부과 일본인 코디네이터 통역 구인",
+   "org": "청담제이의원",
+   "deadline": "2026-12-27",
+   "location": "서울 강남구",
+   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55920916",
+   "content": "사람인 '관광통역안내사' 검색 결과 공고.",
+   "source": "auto",
+   "id": "gh-d5b19e2ff049",
+   "createdAt": "2026-12-24T03:16:18Z"
+  },
+  {
+   "dept": "culture",
+   "kind": "채용",
+   "title": "[경희대학교] 국제캠퍼스 혜정박물관 학예사 채용",
+   "org": "경희대학교 서울캠퍼스",
+   "deadline": "2027-01-03",
+   "location": "경기 용인시 기흥구",
+   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55920566",
+   "content": "사람인 '학예사' 검색 결과 공고.",
+   "source": "auto",
+   "id": "gh-f6785b5773aa",
+   "createdAt": "2026-12-24T03:16:18Z"
+  },
+  {
+   "dept": "trans",
+   "kind": "채용",
+   "title": "[단기/2일] 영어 관광통역안내사 모집 (서울 1:1 뷰티·미식·역사 투어)",
+   "org": "",
+   "deadline": "",
+   "location": "",
+   "link": "https://www.jobkorea.co.kr/Recruit/GI_Read/50591837",
+   "content": "잡코리아 '문화해설' 검색 결과 공고.",
+   "source": "auto",
+   "id": "gh-2e69336f2063",
+   "createdAt": "2026-12-24T03:16:18Z"
+  },
   {
    "dept": "edu",
    "kind": "채용",
@@ -10348,62 +10426,6 @@
    "createdAt": "2026-11-13T03:21:47Z",
    "source": "auto",
    "salary": "시급 13,000원"
-  },
-  {
-   "id": "auto-8bbdd5bb58",
-   "dept": "trans",
-   "kind": "채용",
-   "title": "한/영 통번역가 (1년 계약직)",
-   "org": "㈜스푼랩스",
-   "deadline": "",
-   "location": "서울 강남구",
-   "link": "https://www.jobkorea.co.kr/Recruit/GI_Read/49871579",
-   "content": "주요 업무: 한/영 통번역\n자격 요건: 경력 1년 이상, 학력무관\n근무 조건: 1년 계약직, 10:00~19:00(탄력근무), 서울 강남구 역삼동",
-   "createdAt": "2026-11-13T03:21:46Z",
-   "source": "auto",
-   "salary": "회사내규에 따름(면접 후 결정)"
-  },
-  {
-   "id": "auto-026dec2d7f",
-   "dept": "trans",
-   "kind": "채용",
-   "title": "중국어 통번역 및 일반 사무직 모집",
-   "org": "㈜해신",
-   "deadline": "",
-   "location": "인천 연수구",
-   "link": "https://www.jobkorea.co.kr/Recruit/GI_Read/49703643",
-   "content": "주요 업무: 중국어 통번역 및 일반 사무\n자격 요건: 경력 1년 이상, 학력 무관\n근무 조건: 정규직(협의), 월~금 09:00~18:00, 인천 연수구 송도",
-   "createdAt": "2026-11-13T03:21:45Z",
-   "source": "auto",
-   "salary": "회사내규에 따름(면접 후 결정)"
-  },
-  {
-   "id": "auto-5d121394c6",
-   "dept": "trans",
-   "kind": "채용",
-   "title": "러시아어 통번역자 모집",
-   "org": "㈜유니포유",
-   "deadline": "",
-   "location": "경기 수원시",
-   "link": "https://www.jobkorea.co.kr/Recruit/GI_Read/50022140",
-   "content": "주요 업무: 러시아어 통번역\n자격 요건: 경력 8년 이상, 학력 무관\n근무 조건: 계약직·프리랜서, 월~금 09:00~18:00, 수원 영통구(삼성전자)\n모집기간 2026.9.18~10.18 (마감됨)",
-   "createdAt": "2026-11-13T03:21:44Z",
-   "source": "auto",
-   "salary": "연봉 8,200만원 (면접 후 결정)"
-  },
-  {
-   "id": "auto-cca5e8eb06",
-   "dept": "trans",
-   "kind": "채용",
-   "title": "일본어 통번역가 계약직 채용",
-   "org": "그라비티",
-   "deadline": "",
-   "location": "서울 마포구",
-   "link": "https://www.jobkorea.co.kr/Recruit/GI_Read/49768548",
-   "content": "주요 업무: 게임사 일본어 통번역(1명)\n자격 요건: 경력 2년 이상, 학력 무관\n근무 조건: 계약직 24개월, 주5일 10:00~19:00, 서울 마포구 상암동",
-   "createdAt": "2026-11-13T03:21:43Z",
-   "source": "auto",
-   "salary": "회사내규에 따름"
   }
  ]
 }
