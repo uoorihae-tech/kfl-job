@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T03:01:45Z",
+ "updatedAt": "2026-12-26T15:42:10Z",
  "posts": [
   {
    "dept": "trans",
@@ -4084,19 +4084,6 @@
    "createdAt": "2026-12-06T23:56:49Z"
   },
   {
-   "dept": "trans",
-   "kind": "채용",
-   "title": "주식회사 셀바리에서 해외 공연 통역·클라이언트 소통 담당중국",
-   "org": "주식회사 셀바리",
-   "deadline": "2026-12-12",
-   "location": "서울 용산구",
-   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55558193",
-   "content": "사람인 '관광통역안내사' 검색 결과 공고.",
-   "source": "auto",
-   "id": "gh-6e60b5cc9189",
-   "createdAt": "2026-12-06T23:56:49Z"
-  },
-  {
    "dept": "culture",
    "kind": "채용",
    "title": "[경기문화재단] 2026년 제11차 기간제 근로자 채용(휴직대체)",
@@ -5631,19 +5618,6 @@
    "createdAt": "2026-11-28T10:01:35Z"
   },
   {
-   "dept": "culture",
-   "kind": "채용",
-   "title": "[사립미술관] 수석 큐레이터 (Chief Curator) 임원급",
-   "org": "(주)에임즈인터내셔널코리아",
-   "deadline": "2026-12-12",
-   "location": "서울 강남구",
-   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55688640",
-   "content": "사람인 '학예사' 검색 결과 공고.",
-   "source": "auto",
-   "id": "gh-3ebb8f49a05f",
-   "createdAt": "2026-11-28T10:01:35Z"
-  },
-  {
    "dept": "trans",
    "kind": "채용",
    "title": "[상시채용] AI Research Engineer · 웹툰 현지화 AI 모델 연구",
@@ -6476,19 +6450,6 @@
    "createdAt": "2026-11-21T09:57:45Z"
   },
   {
-   "dept": "trans",
-   "kind": "채용",
-   "title": "외국어(러시아어) 통역 코디네이터",
-   "org": "연세본사랑병원",
-   "deadline": "2026-12-12",
-   "location": "경기 부천시",
-   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55275350",
-   "content": "사람인 '의료통역' 검색 결과 공고.",
-   "source": "auto",
-   "id": "gh-79fb662d01a2",
-   "createdAt": "2026-11-20T23:58:07Z"
-  },
-  {
    "dept": "edu",
    "kind": "인턴",
    "title": "한국어강사 (외국인유학생 기업인턴십&취업 서포트업무)",
@@ -6837,19 +6798,6 @@
    "content": "사람인 '통번역' 검색 결과 공고.",
    "source": "auto",
    "id": "gh-87f155dfbccc",
-   "createdAt": "2026-11-18T23:59:07Z"
-  },
-  {
-   "dept": "trans",
-   "kind": "채용",
-   "title": "강남역한의원에서 [일본]통역을 모십니다/주3일(주5로 변경可)",
-   "org": "형인재한의원",
-   "deadline": "2026-12-12",
-   "location": "서울 강남구",
-   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55272931",
-   "content": "사람인 '의료통역' 검색 결과 공고.",
-   "source": "auto",
-   "id": "gh-a1d0246dd1ee",
    "createdAt": "2026-11-18T23:59:07Z"
   },
   {
@@ -7331,19 +7279,6 @@
    "content": "사람인 '학예사' 검색 결과 공고.",
    "source": "auto",
    "id": "gh-6cfdb58e268a",
-   "createdAt": "2026-11-16T10:45:58Z"
-  },
-  {
-   "dept": "trans",
-   "kind": "채용",
-   "title": "베트남어 영상 자막 에디터 채용 [경력 3년 이상]",
-   "org": "주식회사오네스트랩",
-   "deadline": "2026-12-12",
-   "location": "서울 강남구",
-   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55559308",
-   "content": "사람인 '현지화' 검색 결과 공고.",
-   "source": "auto",
-   "id": "gh-250e9d3369b0",
    "createdAt": "2026-11-16T10:45:58Z"
   },
   {
@@ -8181,19 +8116,6 @@
   {
    "dept": "trans",
    "kind": "채용",
-   "title": "[툰잉] 번역 프리랜서 (프랑스어)",
-   "org": "(주)툰잉",
-   "deadline": "2026-12-12",
-   "location": "서울 종로구",
-   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55555100",
-   "content": "사람인 '통번역' 검색 결과 공고.",
-   "source": "auto",
-   "id": "gh-1ca6b1dd8fc8",
-   "createdAt": "2026-11-13T23:49:46Z"
-  },
-  {
-   "dept": "trans",
-   "kind": "채용",
    "title": "[게임 번역] '한국어에서 번체(대만어)' 번역 정규직 모집",
    "org": "(주)밥게이트",
    "deadline": "2026-12-18",
@@ -8202,19 +8124,6 @@
    "content": "사람인 '통번역' 검색 결과 공고.",
    "source": "auto",
    "id": "gh-e1fde20649e6",
-   "createdAt": "2026-11-13T23:49:46Z"
-  },
-  {
-   "dept": "trans",
-   "kind": "채용",
-   "title": "[게임 번역] '한국어에서 포르투갈어(브라질)' 번역 작업자 모집",
-   "org": "(주)밥게이트",
-   "deadline": "2026-12-12",
-   "location": "서울 금천구",
-   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55270315",
-   "content": "사람인 '통번역' 검색 결과 공고.",
-   "source": "auto",
-   "id": "gh-e7cd15469b55",
    "createdAt": "2026-11-13T23:49:46Z"
   },
   {
@@ -8324,19 +8233,6 @@
   {
    "dept": "trans",
    "kind": "채용",
-   "title": "[검토/식자 인원 공고] 영어 웹툰 번역 검토 채용 공고",
-   "org": "(주)브레인벤쳐스",
-   "deadline": "2026-12-12",
-   "location": "경기 성남시 수정구",
-   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55556905",
-   "content": "사람인 '번역가' 검색 결과 공고.",
-   "source": "auto",
-   "id": "gh-7ea7a00f9686",
-   "createdAt": "2026-11-13T23:49:46Z"
-  },
-  {
-   "dept": "trans",
-   "kind": "채용",
    "title": "콘텐츠 라이브 일본어번역 담당자 (부산)",
    "org": "(주)더블미디어",
    "deadline": "",
@@ -8441,19 +8337,6 @@
   {
    "dept": "trans",
    "kind": "채용",
-   "title": "중국어 프리랜서 의료통역사 모집 [주중/주말 부산 출근]",
-   "org": "(주)케이메디가이드",
-   "deadline": "2026-12-12",
-   "location": "부산 부산진구",
-   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55559317",
-   "content": "사람인 '의료통역' 검색 결과 공고.",
-   "source": "auto",
-   "id": "gh-1ff023ae83b8",
-   "createdAt": "2026-11-13T23:49:46Z"
-  },
-  {
-   "dept": "trans",
-   "kind": "채용",
    "title": "인도네시아어 프리랜서 의료통역사 모집",
    "org": "(주)케이메디가이드",
    "deadline": "",
@@ -8462,19 +8345,6 @@
    "content": "사람인 '의료통역' 검색 결과 공고.",
    "source": "auto",
    "id": "gh-78efc8568485",
-   "createdAt": "2026-11-13T23:49:46Z"
-  },
-  {
-   "dept": "trans",
-   "kind": "채용",
-   "title": "[로얄코어] 프리랜서 관광통역안내사 일본어 의료통역 채용",
-   "org": "로얄코어컬렉티브주식회사",
-   "deadline": "2026-12-12",
-   "location": "서울 강남구",
-   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55272707",
-   "content": "사람인 '의료통역' 검색 결과 공고.",
-   "source": "auto",
-   "id": "gh-3bf4baa505bf",
    "createdAt": "2026-11-13T23:49:46Z"
   },
   {
@@ -8501,19 +8371,6 @@
    "content": "사람인 '의료통역' 검색 결과 공고.",
    "source": "auto",
    "id": "gh-c79e08afdd67",
-   "createdAt": "2026-11-13T23:49:46Z"
-  },
-  {
-   "dept": "trans",
-   "kind": "채용",
-   "title": "[인도네시아 직원 채용] 의료통역 및 병원마케팅 경력자 구인",
-   "org": "(주)메디컬어드바이스",
-   "deadline": "2026-12-12",
-   "location": "서울 서초구",
-   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55553343",
-   "content": "사람인 '의료통역' 검색 결과 공고.",
-   "source": "auto",
-   "id": "gh-a0a36e4a22c8",
    "createdAt": "2026-11-13T23:49:46Z"
   },
   {
@@ -8553,19 +8410,6 @@
    "content": "사람인 '의료통역' 검색 결과 공고.",
    "source": "auto",
    "id": "gh-35f8b1c58161",
-   "createdAt": "2026-11-13T23:49:46Z"
-  },
-  {
-   "dept": "trans",
-   "kind": "채용",
-   "title": "영어 프리랜서 의료통역사 모집 [주중/주말 부산 출근]",
-   "org": "(주)케이메디가이드",
-   "deadline": "2026-12-12",
-   "location": "부산 부산진구",
-   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55559305",
-   "content": "사람인 '의료통역' 검색 결과 공고.",
-   "source": "auto",
-   "id": "gh-2a122717d4d2",
    "createdAt": "2026-11-13T23:49:46Z"
   },
   {
@@ -8740,19 +8584,6 @@
   {
    "dept": "trans",
    "kind": "채용",
-   "title": "인바운드 여행사 영어 가이드 채용 (관광통역사영어 보유필수)",
-   "org": "(주)코스모진여행사",
-   "deadline": "2026-12-12",
-   "location": "서울 마포구",
-   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55552611",
-   "content": "사람인 '관광통역안내사' 검색 결과 공고.",
-   "source": "auto",
-   "id": "gh-5f8e6ac680e8",
-   "createdAt": "2026-11-13T23:49:46Z"
-  },
-  {
-   "dept": "trans",
-   "kind": "채용",
    "title": "중국어 관광통역 자격증 소지자 모집합니다",
    "org": "(주)에스에이치컴퍼니1",
    "deadline": "",
@@ -8761,19 +8592,6 @@
    "content": "사람인 '관광통역안내사' 검색 결과 공고.",
    "source": "auto",
    "id": "gh-fafe01b8d0af",
-   "createdAt": "2026-11-13T23:49:46Z"
-  },
-  {
-   "dept": "trans",
-   "kind": "채용",
-   "title": "[최고우대/일본어 통역] 부산서면 롯데호텔 피부과 통역코디",
-   "org": "부산서면닥터에버스의원",
-   "deadline": "2026-12-12",
-   "location": "부산 부산진구",
-   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55559674",
-   "content": "사람인 '관광통역안내사' 검색 결과 공고.",
-   "source": "auto",
-   "id": "gh-2b628e1c0f11",
    "createdAt": "2026-11-13T23:49:46Z"
   },
   {
@@ -8826,19 +8644,6 @@
    "content": "사람인 '학예사' 검색 결과 공고.",
    "source": "auto",
    "id": "gh-398a443d3523",
-   "createdAt": "2026-11-13T23:49:46Z"
-  },
-  {
-   "dept": "culture",
-   "kind": "채용",
-   "title": "[카린갤러리] 갤러리 큐레이터 채용 공고",
-   "org": "(주)소림카린지점",
-   "deadline": "2026-12-12",
-   "location": "부산 해운대구",
-   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55555767",
-   "content": "사람인 '학예사' 검색 결과 공고.",
-   "source": "auto",
-   "id": "gh-2862294ddb11",
    "createdAt": "2026-11-13T23:49:46Z"
   },
   {
@@ -9896,19 +9701,6 @@
    "createdAt": "2026-11-13T09:20:25Z",
    "source": "auto",
    "salary": "최대 5천 중반(공고 제목 표기)"
-  },
-  {
-   "id": "auto-aed2c1d557",
-   "dept": "trans",
-   "kind": "채용",
-   "title": "[일본어 통역] 부산서면 롯데호텔 피부과 통역코디",
-   "org": "부산서면닥터에버스의원",
-   "deadline": "2026-12-12",
-   "location": "부산 부산진구",
-   "link": "https://www.saramin.co.kr/zf_user/search/recruit?searchword=%EB%8B%A5%ED%84%B0%EC%97%90%EB%B2%84%EC%8A%A4%20%ED%86%B5%EC%97%AD",
-   "content": "주요 업무: 피부과 일본인 환자 통역 코디네이터\n자격 요건: 경력·학력 무관\n근무 조건: 정규직·계약직, 부산 부산진구(서면)",
-   "createdAt": "2026-11-13T09:20:25Z",
-   "source": "auto"
   },
   {
    "id": "auto-44e2dec250",
