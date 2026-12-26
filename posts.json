@@ -1,6 +1,32 @@
 {
- "updatedAt": "2026-12-25T16:35:57Z",
+ "updatedAt": "2026-12-26T03:01:45Z",
  "posts": [
+  {
+   "dept": "trans",
+   "kind": "채용",
+   "title": "스페인어 재택 번역프리랜서 모집",
+   "org": "(주)애즈커넥트",
+   "deadline": "",
+   "location": "서울 강서구",
+   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55878920",
+   "content": "사람인 '통번역' 검색 결과 공고.",
+   "source": "auto",
+   "id": "gh-864eea10f766",
+   "createdAt": "2026-12-26T03:01:45Z"
+  },
+  {
+   "dept": "culture",
+   "kind": "채용",
+   "title": "[시흥] 한국공예체험박물관 학예사 채용 (준학예사 이상)",
+   "org": "(주)성원그룹",
+   "deadline": "",
+   "location": "경기 시흥시",
+   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55934584",
+   "content": "사람인 '학예사' 검색 결과 공고.",
+   "source": "auto",
+   "id": "gh-f7af45f56899",
+   "createdAt": "2026-12-26T03:01:45Z"
+  },
   {
    "dept": "trans",
    "kind": "채용",
