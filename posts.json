@@ -1,6 +1,201 @@
 {
- "updatedAt": "2026-12-28T02:51:59Z",
+ "updatedAt": "2026-12-28T20:01:30Z",
  "posts": [
+  {
+   "dept": "edu",
+   "kind": "채용",
+   "title": "신라대학교 신라한국어교육원 한국어시간제교사 위촉 공고",
+   "org": "신라대학교",
+   "deadline": "",
+   "location": "부산 사상구",
+   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55941745",
+   "content": "사람인 '한국어 강사' 검색 결과 공고.",
+   "source": "auto",
+   "id": "gh-1f96ff100597",
+   "createdAt": "2026-12-28T20:01:30Z"
+  },
+  {
+   "dept": "trans",
+   "kind": "채용",
+   "title": "디허스코리아(주) 통번역 담당자 채용 (계약직)",
+   "org": "디허스코리아(주)",
+   "deadline": "",
+   "location": "서울 강서구",
+   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55940527",
+   "content": "사람인 '통번역' 검색 결과 공고.",
+   "source": "auto",
+   "id": "gh-c7cbc2f59bf3",
+   "createdAt": "2026-12-28T20:01:30Z"
+  },
+  {
+   "dept": "trans",
+   "kind": "채용",
+   "title": "[라벨라컴퍼니]2027년 몽골어,캄보디아어,암하라어 통번역사",
+   "org": "라벨라컴퍼니",
+   "deadline": "2027-01-24",
+   "location": "대전 유성구",
+   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55932330",
+   "content": "사람인 '통번역' 검색 결과 공고.",
+   "source": "auto",
+   "id": "gh-5a7d2063ceed",
+   "createdAt": "2026-12-28T20:01:30Z"
+  },
+  {
+   "dept": "trans",
+   "kind": "채용",
+   "title": "판타지,무협,로맨스 중국소설 번역업무(재택근무)",
+   "org": "케이오씨엠(주)",
+   "deadline": "2027-01-16",
+   "location": "서울 광진구",
+   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55593956",
+   "content": "사람인 '통번역' 검색 결과 공고.",
+   "source": "auto",
+   "id": "gh-1a60eef09417",
+   "createdAt": "2026-12-28T20:01:30Z"
+  },
+  {
+   "dept": "trans",
+   "kind": "채용",
+   "title": "중국어 번역&글로벌 서비스운영 매니저",
+   "org": "(주)오아이",
+   "deadline": "2027-01-23",
+   "location": "서울 강남구",
+   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55919876",
+   "content": "사람인 '번역가' 검색 결과 공고.",
+   "source": "auto",
+   "id": "gh-bb5fe05272c4",
+   "createdAt": "2026-12-28T20:01:30Z"
+  },
+  {
+   "dept": "trans",
+   "kind": "채용",
+   "title": "외국인환자 의료통역·마케팅 담당자 (러시아어·몽골어 외)",
+   "org": "레이비즈니스그룹(주)",
+   "deadline": "2027-01-24",
+   "location": "서울 강남구",
+   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55944570",
+   "content": "사람인 '의료통역' 검색 결과 공고.",
+   "source": "auto",
+   "id": "gh-ea29a1cb3fba",
+   "createdAt": "2026-12-28T20:01:30Z"
+  },
+  {
+   "dept": "trans",
+   "kind": "채용",
+   "title": "[강남 레픽의원] 피부과 영어 의료통역, 고객 상담(CS) 신입가능",
+   "org": "레픽의원강남본점",
+   "deadline": "2027-01-04",
+   "location": "서울 강남구",
+   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55806344",
+   "content": "사람인 '의료통역' 검색 결과 공고.",
+   "source": "auto",
+   "id": "gh-e2a594476887",
+   "createdAt": "2026-12-28T20:01:30Z"
+  },
+  {
+   "dept": "trans",
+   "kind": "채용",
+   "title": "[기숙사/비자] 성형외과 일본팀 통역, 상담 코디네이터",
+   "org": "기린성형외과의원",
+   "deadline": "2027-01-15",
+   "location": "서울 서초구",
+   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55860049",
+   "content": "사람인 '의료통역' 검색 결과 공고.",
+   "source": "auto",
+   "id": "gh-4b683353501e",
+   "createdAt": "2026-12-28T20:01:30Z"
+  },
+  {
+   "dept": "trans",
+   "kind": "채용",
+   "title": "[밴스의원 부산점] 글로벌 일본/영어/태국통역 코디네이터 채용",
+   "org": "밴스의원부산",
+   "deadline": "2027-01-11",
+   "location": "부산 부산진구",
+   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55825197",
+   "content": "사람인 '관광통역안내사' 검색 결과 공고.",
+   "source": "auto",
+   "id": "gh-58f7d3c4746f",
+   "createdAt": "2026-12-28T20:01:30Z"
+  },
+  {
+   "dept": "trans",
+   "kind": "채용",
+   "title": "[밴스의원 제주글로벌점] 태국 통역 및 코디네이터 모집",
+   "org": "밴스의원 제주점",
+   "deadline": "2027-01-08",
+   "location": "제주 제주시",
+   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55799223",
+   "content": "사람인 '관광통역안내사' 검색 결과 공고.",
+   "source": "auto",
+   "id": "gh-4382ab09a17c",
+   "createdAt": "2026-12-28T20:01:30Z"
+  },
+  {
+   "dept": "trans",
+   "kind": "채용",
+   "title": "[밴스의원 제주점] 중국 통역 및 코디네이터 모집",
+   "org": "밴스의원 제주점",
+   "deadline": "2027-01-08",
+   "location": "제주 제주시",
+   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55799226",
+   "content": "사람인 '관광통역안내사' 검색 결과 공고.",
+   "source": "auto",
+   "id": "gh-af819b08eb08",
+   "createdAt": "2026-12-28T20:01:30Z"
+  },
+  {
+   "dept": "culture",
+   "kind": "채용",
+   "title": "[서울숲 근무]학예팀 채용(신입~2년 미만 경력)",
+   "org": "(주)오픈갤러리",
+   "deadline": "2027-01-04",
+   "location": "서울 성동구",
+   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55945752",
+   "content": "사람인 '학예사' 검색 결과 공고.",
+   "source": "auto",
+   "id": "gh-4b0e6e58d7d4",
+   "createdAt": "2026-12-28T20:01:30Z"
+  },
+  {
+   "dept": "culture",
+   "kind": "채용",
+   "title": "[세종/국립어린이박물관] 전시운영스텝(현장운영스텝) 채용",
+   "org": "째깍악어(주)",
+   "deadline": "",
+   "location": "세종특별자치시",
+   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55903021",
+   "content": "사람인 '학예사' 검색 결과 공고.",
+   "source": "auto",
+   "id": "gh-019fe62e750d",
+   "createdAt": "2026-12-28T20:01:30Z"
+  },
+  {
+   "dept": "trans",
+   "kind": "인턴",
+   "title": "[캐릭터챗] 영문 에디터 인턴 (전환형)",
+   "org": "콘텐츠퍼스트(주)",
+   "deadline": "2027-01-15",
+   "location": "서울 강남구",
+   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55941095",
+   "content": "사람인 '현지화' 검색 결과 공고.",
+   "source": "auto",
+   "id": "gh-95b92fd83420",
+   "createdAt": "2026-12-28T20:01:30Z"
+  },
+  {
+   "dept": "culture",
+   "kind": "채용",
+   "title": "[한국야구위원회 KBO] 강남사옥 학예사 채용 안내",
+   "org": "",
+   "deadline": "",
+   "location": "",
+   "link": "https://www.jobkorea.co.kr/Recruit/GI_Read/50607984",
+   "content": "잡코리아 '큐레이터' 검색 결과 공고.",
+   "source": "auto",
+   "id": "gh-438e4ec3fc15",
+   "createdAt": "2026-12-28T20:01:30Z"
+  },
   {
    "dept": "trans",
    "kind": "채용",
@@ -3902,19 +4097,6 @@
    "createdAt": "2026-12-09T00:14:09Z"
   },
   {
-   "dept": "culture",
-   "kind": "채용",
-   "title": "국립한글박물관 기간제 근로자(교육 프로그램) 채용 공고",
-   "org": "문화체육관광부 소속기관",
-   "deadline": "2026-12-14",
-   "location": "",
-   "link": "https://www.hangeul.go.kr/news/newsList.do?curr_menu_cd=0106010600&bbs_id=30&bbs_no=895",
-   "content": "문화체육관광부 소속기관 채용정보 게시판 공고.",
-   "source": "auto",
-   "id": "gh-af4756c29435",
-   "createdAt": "2026-12-08T10:21:19Z"
-  },
-  {
    "dept": "trans",
    "kind": "채용",
    "title": "[글로벌콘텐츠실] 웹툰 영문 번역 프리랜서 채용(경력/1-3년)",
@@ -4162,19 +4344,6 @@
    "createdAt": "2026-12-08T00:06:36Z"
   },
   {
-   "dept": "culture",
-   "kind": "채용",
-   "title": "새글 국립한글박물관 기간제 근로자(교육 프로그램) 채용 공고",
-   "org": "문화체육관광부 소속기관",
-   "deadline": "2026-12-14",
-   "location": "",
-   "link": "https://www.hangeul.go.kr/news/newsList.do?curr_menu_cd=0106010600&bbs_id=30&bbs_no=895",
-   "content": "문화체육관광부 소속기관 채용정보 게시판 공고.",
-   "source": "auto",
-   "id": "gh-1a055575fb69",
-   "createdAt": "2026-12-07T10:32:20Z"
-  },
-  {
    "dept": "trans",
    "kind": "채용",
    "title": "한중교류협회 대외업무 통번역 지원팀 인재",
@@ -4263,19 +4432,6 @@
    "content": "사람인 '관광통역안내사' 검색 결과 공고.",
    "source": "auto",
    "id": "gh-39fad85c1588",
-   "createdAt": "2026-12-06T23:56:49Z"
-  },
-  {
-   "dept": "culture",
-   "kind": "채용",
-   "title": "[경기문화재단] 2026년 제11차 기간제 근로자 채용(휴직대체)",
-   "org": "(주)커리어넷",
-   "deadline": "2026-12-14",
-   "location": "경기 수원시 팔달구",
-   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55680443",
-   "content": "사람인 '학예사' 검색 결과 공고.",
-   "source": "auto",
-   "id": "gh-270f7aeb6180",
    "createdAt": "2026-12-06T23:56:49Z"
   },
   {
@@ -4435,19 +4591,6 @@
    "createdAt": "2026-12-05T23:54:45Z"
   },
   {
-   "dept": "culture",
-   "kind": "채용",
-   "title": "2026년 국립중앙박물관 전문경력관 나군(전시 디자인) 공무원 경력경쟁채용 공고",
-   "org": "문화체육관광부 소속기관",
-   "deadline": "2026-12-14",
-   "location": "",
-   "link": "https://www.museum.go.kr/MUSEUM/contents/M0701030000.do?catCustomType=post&catId=54&schM=view&arcId=24142",
-   "content": "문화체육관광부 소속기관 채용정보 게시판 공고.",
-   "source": "auto",
-   "id": "gh-c059625d2261",
-   "createdAt": "2026-12-05T10:06:16Z"
-  },
-  {
    "dept": "edu",
    "kind": "채용",
    "title": "한국어 강사 (프리랜서)",
@@ -4589,19 +4732,6 @@
    "source": "auto",
    "id": "gh-28c2c368f764",
    "createdAt": "2026-12-05T00:05:59Z"
-  },
-  {
-   "dept": "culture",
-   "kind": "채용",
-   "title": "새글 2026년 국립중앙박물관 전문경력관 나군(전시 디자인) 공무원 경력경쟁채용 공고",
-   "org": "문화체육관광부 소속기관",
-   "deadline": "2026-12-14",
-   "location": "",
-   "link": "https://www.museum.go.kr/MUSEUM/contents/M0701030000.do?catCustomType=post&catId=54&schM=view&arcId=24142",
-   "content": "문화체육관광부 소속기관 채용정보 게시판 공고.",
-   "source": "auto",
-   "id": "gh-99b48378ae0b",
-   "createdAt": "2026-12-04T10:19:33Z"
   },
   {
    "dept": "edu",
@@ -4887,19 +5017,6 @@
    "content": "사람인 '학예사' 검색 결과 공고.",
    "source": "auto",
    "id": "gh-aafb88247a3c",
-   "createdAt": "2026-12-03T11:33:41Z"
-  },
-  {
-   "dept": "culture",
-   "kind": "채용",
-   "title": "(재)한국정신문화재단 마이스(MICE)본부장 공개채용 공고",
-   "org": "(재)한국정신문화재단",
-   "deadline": "2026-12-14",
-   "location": "경북 안동시",
-   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55744977",
-   "content": "사람인 '한국문화' 검색 결과 공고.",
-   "source": "auto",
-   "id": "gh-879cc8406eb9",
    "createdAt": "2026-12-03T11:33:41Z"
   },
   {
@@ -5215,19 +5332,6 @@
    "createdAt": "2026-12-02T00:50:38Z"
   },
   {
-   "dept": "culture",
-   "kind": "채용",
-   "title": "2027년 국립한글박물관 교육강사 모집 공고",
-   "org": "문화체육관광부 소속기관",
-   "deadline": "2026-12-14",
-   "location": "",
-   "link": "https://www.hangeul.go.kr/news/newsList.do?curr_menu_cd=0106010600&bbs_id=30&bbs_no=893",
-   "content": "문화체육관광부 소속기관 채용정보 게시판 공고.",
-   "source": "auto",
-   "id": "gh-9b09422b0919",
-   "createdAt": "2026-12-01T11:25:42Z"
-  },
-  {
    "dept": "trans",
    "kind": "채용",
    "title": "나우메디뷰티에서 코디선생님(중국 통역 가능)을 모집합니다.",
@@ -5290,19 +5394,6 @@
    "content": "사람인 '학예사' 검색 결과 공고.",
    "source": "auto",
    "id": "gh-c4ca8587e8ec",
-   "createdAt": "2026-12-01T11:25:42Z"
-  },
-  {
-   "dept": "culture",
-   "kind": "채용",
-   "title": "간송미술문화재단 직원 공개경쟁 채용 공고",
-   "org": "(재)간송미술문화재단",
-   "deadline": "2026-12-14",
-   "location": "서울 성북구",
-   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55722173",
-   "content": "사람인 '학예사' 검색 결과 공고.",
-   "source": "auto",
-   "id": "gh-f57d3d17ff0b",
    "createdAt": "2026-12-01T11:25:42Z"
   },
   {
@@ -5436,32 +5527,6 @@
    "createdAt": "2026-12-01T00:02:57Z"
   },
   {
-   "dept": "culture",
-   "kind": "채용",
-   "title": "2026년 (재)한국정신문화재단 제2회 신입직원 공개채용 공고",
-   "org": "(재)한국정신문화재단",
-   "deadline": "2026-12-14",
-   "location": "경북 안동시",
-   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55710548",
-   "content": "사람인 '한국문화' 검색 결과 공고.",
-   "source": "auto",
-   "id": "gh-645ac0f34237",
-   "createdAt": "2026-12-01T00:02:57Z"
-  },
-  {
-   "dept": "culture",
-   "kind": "채용",
-   "title": "2026년 (재)한국정신문화재단 제2회 경력직원 공개채용 공고",
-   "org": "(재)한국정신문화재단",
-   "deadline": "2026-12-14",
-   "location": "경북 안동시",
-   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55710594",
-   "content": "사람인 '한국문화' 검색 결과 공고.",
-   "source": "auto",
-   "id": "gh-3a71a8fd8039",
-   "createdAt": "2026-12-01T00:02:57Z"
-  },
-  {
    "dept": "trans",
    "kind": "채용",
    "title": "강남역치과) 중국어 통역, SNS관리 및 마케팅 직원 채용",
@@ -5499,19 +5564,6 @@
    "source": "auto",
    "id": "gh-a7f4395e9928",
    "createdAt": "2026-12-01T00:02:57Z"
-  },
-  {
-   "dept": "culture",
-   "kind": "채용",
-   "title": "새글 2027년 국립한글박물관 교육강사 모집 공고",
-   "org": "문화체육관광부 소속기관",
-   "deadline": "2026-12-14",
-   "location": "",
-   "link": "https://www.hangeul.go.kr/news/newsList.do?curr_menu_cd=0106010600&bbs_id=30&bbs_no=893",
-   "content": "문화체육관광부 소속기관 채용정보 게시판 공고.",
-   "source": "auto",
-   "id": "gh-0c4f68d48a52",
-   "createdAt": "2026-11-30T10:36:38Z"
   },
   {
    "dept": "trans",
@@ -7932,19 +7984,6 @@
    "createdAt": "2026-11-14T09:55:44Z"
   },
   {
-   "dept": "culture",
-   "kind": "채용",
-   "title": "제네시스 광주 큐레이터 채용 (광주광역시, 연봉 3,700 이상)",
-   "org": "(주)지엠컴",
-   "deadline": "2026-12-14",
-   "location": "전남광주 서구",
-   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55574901",
-   "content": "사람인 '학예사' 검색 결과 공고.",
-   "source": "auto",
-   "id": "gh-3393d56212ab",
-   "createdAt": "2026-11-14T09:55:44Z"
-  },
-  {
    "dept": "trans",
    "kind": "채용",
    "title": "[중국어] 36Kr KOREA 사업PM 채용공고",
@@ -8371,19 +8410,6 @@
    "content": "사람인 '번역가' 검색 결과 공고.",
    "source": "auto",
    "id": "gh-6614baed0789",
-   "createdAt": "2026-11-13T23:49:46Z"
-  },
-  {
-   "dept": "trans",
-   "kind": "채용",
-   "title": "글로벌 콘텐츠 운영 매니저 (한국어 로컬라이징) (계약직)",
-   "org": "(주)패스트뷰",
-   "deadline": "2026-12-14",
-   "location": "서울 서초구",
-   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55300644",
-   "content": "사람인 '번역가' 검색 결과 공고.",
-   "source": "auto",
-   "id": "gh-c9031505c52d",
    "createdAt": "2026-11-13T23:49:46Z"
   },
   {
