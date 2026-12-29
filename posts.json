@@ -1,6 +1,97 @@
 {
- "updatedAt": "2026-12-29T04:39:08Z",
+ "updatedAt": "2026-12-29T17:15:59Z",
  "posts": [
+  {
+   "dept": "trans",
+   "kind": "채용",
+   "title": "[LOCAL INTERP] 다국어 통역사 상시 모집 (프리랜서)",
+   "org": "글로벌씨엔에스",
+   "deadline": "",
+   "location": "서울 서초구",
+   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55948941",
+   "content": "사람인 '번역가' 검색 결과 공고.",
+   "source": "auto",
+   "id": "gh-ebc750a53547",
+   "createdAt": "2026-12-29T17:15:59Z"
+  },
+  {
+   "dept": "trans",
+   "kind": "채용",
+   "title": "[천안] 몽골 통역사채용(D 비자 절대 불가)",
+   "org": "주식회사이레마케팅화성관리본부",
+   "deadline": "2027-01-27",
+   "location": "충남 천안시 동남구",
+   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55940498",
+   "content": "사람인 '의료통역' 검색 결과 공고.",
+   "source": "auto",
+   "id": "gh-eab270614de5",
+   "createdAt": "2026-12-29T17:15:59Z"
+  },
+  {
+   "dept": "trans",
+   "kind": "채용",
+   "title": "[천안]병원 인도네시아 통역사 채용(D 비자 절대 불가)",
+   "org": "주식회사이레마케팅화성관리본부",
+   "deadline": "2027-01-27",
+   "location": "충남 천안시 동남구",
+   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55940787",
+   "content": "사람인 '의료통역' 검색 결과 공고.",
+   "source": "auto",
+   "id": "gh-1e5e2f3c4e71",
+   "createdAt": "2026-12-29T17:15:59Z"
+  },
+  {
+   "dept": "trans",
+   "kind": "채용",
+   "title": "[천안]병원 태국 통역사 채용(D 비자 절대 불가)",
+   "org": "주식회사이레마케팅화성관리본부",
+   "deadline": "2027-01-27",
+   "location": "충남 천안시 동남구",
+   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55940515",
+   "content": "사람인 '의료통역' 검색 결과 공고.",
+   "source": "auto",
+   "id": "gh-7365971e54f9",
+   "createdAt": "2026-12-29T17:15:59Z"
+  },
+  {
+   "dept": "culture",
+   "kind": "채용",
+   "title": "[세종/국립어린이박물관] 전시운영 부매니저 채용 (경력 2년 이",
+   "org": "째깍악어(주)",
+   "deadline": "",
+   "location": "세종특별자치시",
+   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55902725",
+   "content": "사람인 '학예사' 검색 결과 공고.",
+   "source": "auto",
+   "id": "gh-0aace10c9cbd",
+   "createdAt": "2026-12-29T17:15:59Z"
+  },
+  {
+   "dept": "culture",
+   "kind": "채용",
+   "title": "(주)아트숨비 문화예술행사 기획자",
+   "org": "(주)아트숨비",
+   "deadline": "2027-01-28",
+   "location": "서울 은평구",
+   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55955935",
+   "content": "사람인 '학예사' 검색 결과 공고.",
+   "source": "auto",
+   "id": "gh-1ad8a47a1efa",
+   "createdAt": "2026-12-29T17:15:59Z"
+  },
+  {
+   "dept": "edu",
+   "kind": "인턴",
+   "title": "한국어강사 (외국인유학생 입학&인턴십&취업 서포트업무)",
+   "org": "",
+   "deadline": "",
+   "location": "",
+   "link": "https://www.jobkorea.co.kr/Recruit/GI_Read/50614261",
+   "content": "잡코리아 '한국어강사' 검색 결과 공고.",
+   "source": "auto",
+   "id": "gh-7b71e9082e4b",
+   "createdAt": "2026-12-29T17:15:59Z"
+  },
   {
    "dept": "trans",
    "kind": "채용",
@@ -3512,19 +3603,6 @@
    "createdAt": "2026-12-11T10:52:03Z"
   },
   {
-   "dept": "trans",
-   "kind": "채용",
-   "title": "[12/16 하루] 한·중 비즈니스 통역 알바 구합니다",
-   "org": "프라이머 스트레치 강동그란츠점",
-   "deadline": "2026-12-15",
-   "location": "서울 강서구",
-   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55818251",
-   "content": "사람인 '관광통역안내사' 검색 결과 공고.",
-   "source": "auto",
-   "id": "gh-9c3f3bea4210",
-   "createdAt": "2026-12-11T10:52:03Z"
-  },
-  {
    "dept": "culture",
    "kind": "채용",
    "title": "[삼성이노베이션뮤지엄] 도슨트 프리젠터 채용 (영어/스페인어)",
@@ -4279,19 +4357,6 @@
    "createdAt": "2026-12-08T10:21:19Z"
   },
   {
-   "dept": "all",
-   "kind": "채용",
-   "title": "동국대학교WISE캠퍼스 한시계약직 채용공고(국제교류팀)",
-   "org": "동국대WISE(와이즈)캠퍼스",
-   "deadline": "2026-12-15",
-   "location": "경북 경주시",
-   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55782395",
-   "content": "사람인 '국제교류' 검색 결과 공고.",
-   "source": "auto",
-   "id": "gh-dfb3d76bc9c5",
-   "createdAt": "2026-12-08T10:21:19Z"
-  },
-  {
    "dept": "culture",
    "kind": "채용",
    "title": "2027년 (재)한국정신문화재단 제1회 계약직 채용 공고(총 44명)",
@@ -4406,19 +4471,6 @@
    "content": "사람인 '의료통역' 검색 결과 공고.",
    "source": "auto",
    "id": "gh-69d17e4ca17d",
-   "createdAt": "2026-12-08T00:06:36Z"
-  },
-  {
-   "dept": "culture",
-   "kind": "채용",
-   "title": "[국립새만금간척박물관] 2026년 제2차 직원 채용 공고(휴직대체)",
-   "org": "(주)커리어넷",
-   "deadline": "2026-12-15",
-   "location": "전북 부안군",
-   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55608814",
-   "content": "사람인 '학예사' 검색 결과 공고.",
-   "source": "auto",
-   "id": "gh-0979e4605bc9",
    "createdAt": "2026-12-08T00:06:36Z"
   },
   {
@@ -5485,19 +5537,6 @@
    "content": "사람인 '국제교류' 검색 결과 공고.",
    "source": "auto",
    "id": "gh-6182921b7547",
-   "createdAt": "2026-12-01T11:25:42Z"
-  },
-  {
-   "dept": "culture",
-   "kind": "채용",
-   "title": "김해민속박물관 육아휴직(학예사) 대체인력 채용 공고",
-   "org": "사회복지법인김해문화원",
-   "deadline": "2026-12-15",
-   "location": "경남 김해시",
-   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55715705",
-   "content": "사람인 '학예사' 검색 결과 공고.",
-   "source": "auto",
-   "id": "gh-c4ca8587e8ec",
    "createdAt": "2026-12-01T11:25:42Z"
   },
   {
@@ -7256,19 +7295,6 @@
    "createdAt": "2026-11-18T10:16:22Z"
   },
   {
-   "dept": "all",
-   "kind": "채용",
-   "title": "중앙대학교 국제처 국제교류팀 전문연구원 채용공고",
-   "org": "중앙대학교",
-   "deadline": "2026-12-15",
-   "location": "서울 동작구",
-   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55611547",
-   "content": "사람인 '국제교류' 검색 결과 공고.",
-   "source": "auto",
-   "id": "gh-c7401581187d",
-   "createdAt": "2026-11-18T10:16:22Z"
-  },
-  {
    "dept": "culture",
    "kind": "채용",
    "title": "[국토발전전시관] 육아휴직 대체 (학예연구원) 채용 공고",
@@ -8488,19 +8514,6 @@
    "content": "사람인 '번역가' 검색 결과 공고.",
    "source": "auto",
    "id": "gh-7cd61cc39a34",
-   "createdAt": "2026-11-13T23:49:46Z"
-  },
-  {
-   "dept": "trans",
-   "kind": "채용",
-   "title": "[투바이트플레이] 게임 로컬라이제이션 프리랜서 모집(FR/DE/PT)",
-   "org": "투바이트(주)",
-   "deadline": "2026-12-15",
-   "location": "경기 안양시 동안구",
-   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55310287",
-   "content": "사람인 '번역가' 검색 결과 공고.",
-   "source": "auto",
-   "id": "gh-46981ad12d5e",
    "createdAt": "2026-11-13T23:49:46Z"
   },
   {
