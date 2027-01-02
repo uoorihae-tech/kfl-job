@@ -1,6 +1,71 @@
 {
- "updatedAt": "2027-01-01T17:25:21Z",
+ "updatedAt": "2027-01-02T03:30:35Z",
  "posts": [
+  {
+   "dept": "trans",
+   "kind": "채용",
+   "title": "[이레마케팅 대구] 외국인 의료 통역사 채용 (F 비자)",
+   "org": "주식회사이레마케팅대구관리본부",
+   "deadline": "",
+   "location": "대구 중구",
+   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55907821",
+   "content": "사람인 '의료통역' 검색 결과 공고.",
+   "source": "auto",
+   "id": "gh-b8f357008b2b",
+   "createdAt": "2027-01-02T03:30:35Z"
+  },
+  {
+   "dept": "trans",
+   "kind": "채용",
+   "title": "베트남 - 병원 의료 통역 및 마케터 (부산)",
+   "org": "주식회사 이레마케팅 부산관리본부",
+   "deadline": "2027-01-28",
+   "location": "부산 부산진구",
+   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55949917",
+   "content": "사람인 '의료통역' 검색 결과 공고.",
+   "source": "auto",
+   "id": "gh-dde57d90f7a7",
+   "createdAt": "2027-01-02T03:30:35Z"
+  },
+  {
+   "dept": "trans",
+   "kind": "채용",
+   "title": "[기숙사/비자지원]대형성형외과 영어 통역 코디네이터 채용",
+   "org": "기린성형외과의원",
+   "deadline": "2027-01-23",
+   "location": "서울 서초구",
+   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55926728",
+   "content": "사람인 '의료통역' 검색 결과 공고.",
+   "source": "auto",
+   "id": "gh-11a59fe363da",
+   "createdAt": "2027-01-02T03:30:35Z"
+  },
+  {
+   "dept": "culture",
+   "kind": "채용",
+   "title": "대구 박물관 휴르 전문인력 학예사 모집중(학예인정기관)",
+   "org": "박물관 휴르",
+   "deadline": "2027-02-01",
+   "location": "대구 수성구",
+   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55979610",
+   "content": "사람인 '학예사' 검색 결과 공고.",
+   "source": "auto",
+   "id": "gh-7c298b38bdad",
+   "createdAt": "2027-01-02T03:30:35Z"
+  },
+  {
+   "dept": "culture",
+   "kind": "채용",
+   "title": "대구 박물관 휴르 전문인력 예비학예사 모집중-학예경력인정기관",
+   "org": "박물관 휴르",
+   "deadline": "2027-02-01",
+   "location": "대구 수성구",
+   "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55979591",
+   "content": "사람인 '학예사' 검색 결과 공고.",
+   "source": "auto",
+   "id": "gh-f21a518c6f66",
+   "createdAt": "2027-01-02T03:30:35Z"
+  },
   {
    "dept": "trans",
    "kind": "채용",
